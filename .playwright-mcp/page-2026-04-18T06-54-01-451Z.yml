@@ -1,0 +1,307 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay Assist" [ref=e148] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay Assist
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Monitor (Genesis)
+      - img [ref=e733]
+      - generic [ref=e735]: Scenario Library
+    - main [ref=e1037]:
+      - generic [ref=e1038]:
+        - generic [ref=e1039]:
+          - generic [ref=e1040]:
+            - img [ref=e1041]
+            - generic [ref=e1044]: Monitor (Genesis)
+          - heading "Scenario Library" [level=1] [ref=e1045]
+          - paragraph [ref=e1046]: Every replayable attack chain authored by Genesis and tuned by your team. Pick one, clone it, or run it against any asset.
+        - generic [ref=e1047]:
+          - button "Draft with Hay" [ref=e1048] [cursor=pointer]:
+            - img [ref=e1049]
+            - generic [ref=e1053]: Draft with Hay
+          - button "New scenario" [ref=e1054] [cursor=pointer]:
+            - img [ref=e1055]
+            - generic [ref=e1057]: New scenario
+      - generic [ref=e1058]:
+        - generic [ref=e1059]:
+          - article [ref=e1060]:
+            - generic [ref=e1061]:
+              - generic [ref=e1062]: Scenarios available
+              - img [ref=e1063]
+            - generic [ref=e1066]:
+              - strong [ref=e1067]: "214"
+              - generic [ref=e1068]:
+                - img [ref=e1069]
+                - text: "+6"
+            - paragraph [ref=e1072]: 18 new this quarter
+          - article [ref=e1073]:
+            - generic [ref=e1074]:
+              - generic [ref=e1075]: Runs (30d)
+              - img [ref=e1076]
+            - generic [ref=e1079]:
+              - strong [ref=e1080]: 4,218
+              - generic [ref=e1081]:
+                - img [ref=e1082]
+                - text: +12%
+            - paragraph [ref=e1085]: across all teams
+          - article [ref=e1086]:
+            - generic [ref=e1087]:
+              - generic [ref=e1088]: MITRE technique coverage
+              - img [ref=e1089]
+            - generic [ref=e1092]:
+              - strong [ref=e1093]: 81%
+              - generic [ref=e1094]:
+                - img [ref=e1095]
+                - text: +3%
+            - paragraph [ref=e1098]: enterprise matrix
+          - article [ref=e1099]:
+            - generic [ref=e1100]:
+              - generic [ref=e1101]: Authored by Hay Assist
+              - img [ref=e1102]
+            - strong [ref=e1106]: "36"
+            - paragraph [ref=e1107]: reviewer-approved
+        - article [ref=e1108]:
+          - generic [ref=e1109]:
+            - generic [ref=e1110]:
+              - heading "Scenario catalog" [level=3] [ref=e1111]
+              - paragraph [ref=e1112]: Filter by category or MITRE technique
+            - generic [ref=e1113]:
+              - generic [ref=e1114]:
+                - button "All 6" [ref=e1115] [cursor=pointer]:
+                  - generic [ref=e1116]: All
+                  - emphasis [ref=e1117]: "6"
+                - button "Identity" [ref=e1118] [cursor=pointer]:
+                  - generic [ref=e1119]: Identity
+                - button "AppSec" [ref=e1120] [cursor=pointer]:
+                  - generic [ref=e1121]: AppSec
+                - button "Cloud" [ref=e1122] [cursor=pointer]:
+                  - generic [ref=e1123]: Cloud
+                - button "Supply Chain" [ref=e1124] [cursor=pointer]:
+                  - generic [ref=e1125]: Supply Chain
+                - button "Data" [ref=e1126] [cursor=pointer]:
+                  - generic [ref=e1127]: Data
+              - textbox "Search scenario or MITRE ID" [ref=e1129]
+          - generic [ref=e1130]:
+            - article [ref=e1131]:
+              - generic [ref=e1132]:
+                - generic [ref=e1133]:
+                  - strong [ref=e1134]: Credential harvesting chain
+                  - generic [ref=e1135]: SC-0112 · Identity
+                - generic [ref=e1136]: 92%
+              - generic [ref=e1137]:
+                - generic [ref=e1138]: Owner · Identity
+                - generic [ref=e1139]: Last run · 2m ago
+                - generic [ref=e1140]: 30d runs · 412
+              - generic [ref=e1141]:
+                - code [ref=e1142]: T1110
+                - code [ref=e1143]: T1556
+                - code [ref=e1144]: T1078
+              - generic [ref=e1145]:
+                - button "Clone" [ref=e1146] [cursor=pointer]
+                - button "Run now" [ref=e1147] [cursor=pointer]:
+                  - img [ref=e1148]
+                  - generic [ref=e1150]: Run now
+            - article [ref=e1151]:
+              - generic [ref=e1152]:
+                - generic [ref=e1153]:
+                  - strong [ref=e1154]: JWT tampering exploit
+                  - generic [ref=e1155]: SC-0108 · Identity
+                - generic [ref=e1156]: 88%
+              - generic [ref=e1157]:
+                - generic [ref=e1158]: Owner · Identity
+                - generic [ref=e1159]: Last run · 12m ago
+                - generic [ref=e1160]: 30d runs · 286
+              - generic [ref=e1161]:
+                - code [ref=e1162]: T1606
+                - code [ref=e1163]: T1078
+              - generic [ref=e1164]:
+                - button "Clone" [ref=e1165] [cursor=pointer]
+                - button "Run now" [ref=e1166] [cursor=pointer]:
+                  - img [ref=e1167]
+                  - generic [ref=e1169]: Run now
+            - article [ref=e1170]:
+              - generic [ref=e1171]:
+                - generic [ref=e1172]:
+                  - strong [ref=e1173]: Webhook forgery
+                  - generic [ref=e1174]: SC-0104 · AppSec
+                - generic [ref=e1175]: 79%
+              - generic [ref=e1176]:
+                - generic [ref=e1177]: Owner · AppSec
+                - generic [ref=e1178]: Last run · 38m ago
+                - generic [ref=e1179]: 30d runs · 142
+              - generic [ref=e1180]:
+                - code [ref=e1181]: T1071
+                - code [ref=e1182]: T1190
+              - generic [ref=e1183]:
+                - button "Clone" [ref=e1184] [cursor=pointer]
+                - button "Run now" [ref=e1185] [cursor=pointer]:
+                  - img [ref=e1186]
+                  - generic [ref=e1188]: Run now
+            - article [ref=e1189]:
+              - generic [ref=e1190]:
+                - generic [ref=e1191]:
+                  - strong [ref=e1192]: Public S3 exposure
+                  - generic [ref=e1193]: SC-0098 · Cloud
+                - generic [ref=e1194]: 96%
+              - generic [ref=e1195]:
+                - generic [ref=e1196]: Owner · Data Platform
+                - generic [ref=e1197]: Last run · 1h ago
+                - generic [ref=e1198]: 30d runs · 318
+              - code [ref=e1200]: T1530
+              - generic [ref=e1201]:
+                - button "Clone" [ref=e1202] [cursor=pointer]
+                - button "Run now" [ref=e1203] [cursor=pointer]:
+                  - img [ref=e1204]
+                  - generic [ref=e1206]: Run now
+            - article [ref=e1207]:
+              - generic [ref=e1208]:
+                - generic [ref=e1209]:
+                  - strong [ref=e1210]: Log4j dependency abuse
+                  - generic [ref=e1211]: SC-0091 · Supply Chain
+                - generic [ref=e1212]: 84%
+              - generic [ref=e1213]:
+                - generic [ref=e1214]: Owner · AppSec
+                - generic [ref=e1215]: Last run · 2h ago
+                - generic [ref=e1216]: 30d runs · 104
+              - generic [ref=e1217]:
+                - code [ref=e1218]: T1190
+                - code [ref=e1219]: T1059
+              - generic [ref=e1220]:
+                - button "Clone" [ref=e1221] [cursor=pointer]
+                - button "Run now" [ref=e1222] [cursor=pointer]:
+                  - img [ref=e1223]
+                  - generic [ref=e1225]: Run now
+            - article [ref=e1226]:
+              - generic [ref=e1227]:
+                - generic [ref=e1228]:
+                  - strong [ref=e1229]: DB tampering via app layer
+                  - generic [ref=e1230]: SC-0087 · Data
+                - generic [ref=e1231]: 71%
+              - generic [ref=e1232]:
+                - generic [ref=e1233]: Owner · Data Platform
+                - generic [ref=e1234]: Last run · 4h ago
+                - generic [ref=e1235]: 30d runs · 62
+              - code [ref=e1237]: T1565
+              - generic [ref=e1238]:
+                - button "Clone" [ref=e1239] [cursor=pointer]
+                - button "Run now" [ref=e1240] [cursor=pointer]:
+                  - img [ref=e1241]
+                  - generic [ref=e1243]: Run now

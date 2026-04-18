@@ -1,0 +1,242 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay Assist" [ref=e148] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay Assist
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Monitor (Genesis)
+      - img [ref=e175]
+      - generic [ref=e177]: Trends & Drift
+    - main [ref=e178]:
+      - generic [ref=e179]:
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - img [ref=e182]
+            - generic [ref=e185]: Monitor (Genesis)
+          - heading "Trends & Drift" [level=1] [ref=e186]
+          - paragraph [ref=e187]: Week-over-week drift across the posture, with ML-flagged regressions you should care about.
+        - generic [ref=e188]:
+          - button "Timeframe" [ref=e189] [cursor=pointer]:
+            - img [ref=e190]
+            - generic [ref=e192]: Timeframe
+          - button "Export report" [ref=e193] [cursor=pointer]:
+            - img [ref=e194]
+            - generic [ref=e197]: Export report
+      - generic [ref=e198]:
+        - generic [ref=e199]:
+          - article [ref=e200]:
+            - generic [ref=e201]:
+              - generic [ref=e202]: Drift events (7d)
+              - img [ref=e203]
+            - generic [ref=e206]:
+              - strong [ref=e207]: "186"
+              - generic [ref=e208]:
+                - img [ref=e209]
+                - text: "+22"
+            - paragraph [ref=e212]: config + policy
+          - article [ref=e213]:
+            - generic [ref=e214]:
+              - generic [ref=e215]: Unreviewed regressions
+              - img [ref=e216]
+            - generic [ref=e219]:
+              - strong [ref=e220]: "7"
+              - generic [ref=e221]:
+                - img [ref=e222]
+                - text: "+2"
+            - paragraph [ref=e225]: auto-surfaced
+          - article [ref=e226]:
+            - generic [ref=e227]:
+              - generic [ref=e228]: Posture score Δ
+              - img [ref=e229]
+            - generic [ref=e232]:
+              - strong [ref=e233]: "-4.2"
+              - generic [ref=e234]:
+                - img [ref=e235]
+                - text: "-4.2"
+            - paragraph [ref=e238]: vs. last week
+          - article [ref=e239]:
+            - generic [ref=e240]:
+              - generic [ref=e241]: Auto-remediated drift
+              - img [ref=e242]
+            - generic [ref=e245]:
+              - strong [ref=e246]: "42"
+              - generic [ref=e247]:
+                - img [ref=e248]
+                - text: "+11"
+            - paragraph [ref=e251]: Hay Assist
+        - generic [ref=e252]:
+          - article [ref=e253]:
+            - generic [ref=e254]:
+              - strong [ref=e255]: Critical exploit chains
+              - generic [ref=e256]: last 7 days
+            - generic [ref=e257]:
+              - img [ref=e258]
+              - tooltip "Day 4 7 chains":
+                - strong: Day 4
+                - generic: 7 chains
+            - generic [ref=e267]:
+              - generic [ref=e268]: today
+              - strong [ref=e269]: "9"
+          - article [ref=e270]:
+            - generic [ref=e271]:
+              - strong [ref=e272]: Posture score (inverted)
+              - generic [ref=e273]: last 7 days
+            - img [ref=e275]
+            - generic [ref=e284]:
+              - generic [ref=e285]: today
+              - strong [ref=e286]: "41"
+          - article [ref=e287]:
+            - generic [ref=e288]:
+              - strong [ref=e289]: Config drift events
+              - generic [ref=e290]: last 7 days
+            - img [ref=e292]
+            - generic [ref=e301]:
+              - generic [ref=e302]: today
+              - strong [ref=e303]: "31"
+        - article [ref=e304]:
+          - generic [ref=e306]:
+            - heading "Flagged regressions" [level=3] [ref=e307]
+            - paragraph [ref=e308]: Worth a human look this week
+          - list [ref=e309]:
+            - listitem [ref=e310]:
+              - img [ref=e311]
+              - generic [ref=e314]:
+                - strong [ref=e315]: auth-service · critical chain spike
+                - paragraph [ref=e316]: 4 → 9 critical chains surfaced over 48h. Correlation with new ASN spike.
+              - button "Investigate" [ref=e317] [cursor=pointer]:
+                - text: Investigate
+                - img [ref=e318]
+            - listitem [ref=e320]:
+              - img [ref=e321]
+              - generic [ref=e324]:
+                - strong [ref=e325]: analytics-exports · config drift
+                - paragraph [ref=e326]: Public ACL was re-applied twice this week despite revert policy.
+              - button "Investigate" [ref=e327] [cursor=pointer]:
+                - text: Investigate
+                - img [ref=e328]
+            - listitem [ref=e330]:
+              - img [ref=e331]
+              - generic [ref=e334]:
+                - strong [ref=e335]: payments-gateway · latency cliff
+                - paragraph [ref=e336]: 95p latency +230ms after 2026-04-12 deploy — likely affects failover scenarios.
+              - button "Investigate" [ref=e337] [cursor=pointer]:
+                - text: Investigate
+                - img [ref=e338]

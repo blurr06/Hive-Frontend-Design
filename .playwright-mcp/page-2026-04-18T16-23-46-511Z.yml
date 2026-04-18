@@ -1,0 +1,361 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Application & Supply Chain" [ref=e92] [cursor=pointer]
+          - button "All Signals" [ref=e93] [cursor=pointer]
+          - button "Asset Coverage" [ref=e94] [cursor=pointer]
+          - button "Discovery Runs" [ref=e95] [cursor=pointer]
+          - button "Integrations" [ref=e96] [cursor=pointer]
+          - button "BYOS · Ingest History" [ref=e97] [cursor=pointer]
+          - button "Asset Inventory" [ref=e98] [cursor=pointer]
+      - generic [ref=e99]:
+        - button "Monitor (Genesis)" [ref=e100] [cursor=pointer]:
+          - generic [ref=e101]: Monitor (Genesis)
+          - img [ref=e102]
+        - generic [ref=e104]: Genesis
+      - generic [ref=e105]:
+        - button "Decide" [ref=e106] [cursor=pointer]:
+          - generic [ref=e107]: Decide
+          - img [ref=e108]
+        - generic [ref=e110]: Decisions
+      - generic [ref=e111]:
+        - button "Codefabrics" [ref=e112] [cursor=pointer]:
+          - generic [ref=e113]: Codefabrics
+          - img [ref=e114]
+        - generic [ref=e116]: Governance
+      - generic [ref=e117]:
+        - button "Report" [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]: Report
+          - img [ref=e120]
+        - generic [ref=e122]: Exports
+      - button "Account" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Account
+        - img [ref=e126]
+      - button "Notifications" [ref=e129] [cursor=pointer]:
+        - generic [ref=e130]: Notifications
+        - img [ref=e131]
+      - generic [ref=e133]:
+        - generic [ref=e134]: Logout
+        - button "Log out" [ref=e135] [cursor=pointer]:
+          - img [ref=e136]
+          - generic [ref=e138]: Log out
+      - button "Explore" [ref=e139] [cursor=pointer]:
+        - generic [ref=e140]: Explore
+        - img [ref=e141]
+  - generic [ref=e143]:
+    - banner [ref=e144]:
+      - generic [ref=e150]:
+        - img [ref=e151]
+        - textbox "Search" [ref=e154]:
+          - /placeholder: Search workspace...
+      - generic [ref=e155]:
+        - button "Hay AI" [ref=e157] [cursor=pointer]:
+          - img [ref=e158]
+          - generic [ref=e162]: Hay AI
+        - button "Notifications" [ref=e164] [cursor=pointer]:
+          - img [ref=e165]
+        - button "Account avatar Hayrok Inc." [ref=e170] [cursor=pointer]:
+          - generic [ref=e171]:
+            - img "Account avatar" [ref=e172]
+            - generic [ref=e173]: Hayrok Inc.
+          - img [ref=e174]
+    - generic [ref=e177]:
+      - button "Home" [ref=e178] [cursor=pointer]:
+        - img [ref=e179]
+      - generic [ref=e181]:
+        - img [ref=e182]
+        - generic [ref=e626]: Detect
+      - generic [ref=e184]:
+        - img [ref=e185]
+        - generic [ref=e627]: Exposure Signals
+      - generic [ref=e187]:
+        - img [ref=e188]
+        - generic [ref=e628]: Application and Supply Chain
+      - generic [ref=e190]:
+        - img [ref=e191]
+        - generic [ref=e629]: Results
+    - main [ref=e193]:
+      - generic [ref=e194]:
+        - heading "Application & Supply Chain Findings" [level=1] [ref=e195]
+        - button "Export Data" [ref=e196] [cursor=pointer]:
+          - img [ref=e197]
+          - generic [ref=e200]: Export Data
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - img [ref=e204]
+          - generic [ref=e207]:
+            - text: "Total:"
+            - strong [ref=e208]: "947"
+        - generic [ref=e209]:
+          - img [ref=e211]
+          - generic [ref=e214]:
+            - text: "Critical/High:"
+            - strong [ref=e215]: "312"
+        - generic [ref=e216]:
+          - img [ref=e218]
+          - generic [ref=e221]:
+            - text: "Likely Exploitable:"
+            - strong [ref=e222]: "88"
+        - generic [ref=e223]:
+          - img [ref=e225]
+          - generic [ref=e229]:
+            - text: "New:"
+            - strong [ref=e230]: "24"
+        - generic [ref=e231]:
+          - img [ref=e233]
+          - generic [ref=e235]:
+            - text: "Validation Candidates:"
+            - strong [ref=e236]: "9"
+      - generic [ref=e237]:
+        - tablist [ref=e238]:
+          - tab "SCA" [ref=e239] [cursor=pointer]
+          - tab "IaC" [ref=e240] [cursor=pointer]
+          - tab "Secrets" [ref=e241] [cursor=pointer]
+          - tab "Containers & Images" [selected] [ref=e242] [cursor=pointer]
+          - tab "AI/ML/LLM" [ref=e243] [cursor=pointer]
+        - button "View Insights" [ref=e244] [cursor=pointer]
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - img [ref=e247]
+          - textbox "Search CVE, package, image..." [ref=e1023]
+        - generic [ref=e251]:
+          - button "Repo" [ref=e253] [cursor=pointer]:
+            - generic [ref=e254]: Repo
+            - img [ref=e255]
+          - button "Env" [ref=e258] [cursor=pointer]:
+            - generic [ref=e259]: Env
+            - img [ref=e260]
+          - button "Severity (2) Clear Severity" [ref=e263] [cursor=pointer]:
+            - generic [ref=e264]: Severity (2)
+            - button "Clear Severity" [ref=e265]:
+              - img [ref=e266]
+          - button "Confidence" [ref=e269] [cursor=pointer]:
+            - generic [ref=e270]: Confidence
+            - img [ref=e271]
+          - button "Status" [ref=e274] [cursor=pointer]:
+            - generic [ref=e275]: Status
+            - img [ref=e276]
+          - button "Fix Available" [ref=e279] [cursor=pointer]:
+            - generic [ref=e280]: Fix Available
+            - img [ref=e281]
+          - button "Clear All" [ref=e284] [cursor=pointer]
+      - generic [ref=e285]:
+        - table [ref=e287]:
+          - rowgroup [ref=e288]:
+            - row "Select all Finding Image CVE Reachability EPSS Exploit Maturity Severity Confidence Status row actions" [ref=e1024]:
+              - columnheader "Select all" [ref=e290]:
+                - checkbox "Select all" [ref=e291] [cursor=pointer]
+              - columnheader "Finding" [ref=e292]
+              - columnheader "Image" [ref=e1025]
+              - columnheader "CVE" [ref=e1026]
+              - columnheader "Reachability" [ref=e1027]
+              - columnheader "EPSS" [ref=e1028]
+              - columnheader "Exploit Maturity" [ref=e1029]
+              - columnheader "Severity" [ref=e298]
+              - columnheader "Confidence" [ref=e299]
+              - columnheader "Status" [ref=e300]
+              - columnheader "row actions" [ref=e301]
+          - rowgroup [ref=e302]:
+            - row "Select HAY-CON-1 OpenSSL heap buffer overflow (PunyCode) payments-gateway • prod payments-gateway:1.28.4 base · debian-bullseye CVE-2022-3602 Reachable 81% Exploit Available Critical 93% Open Actions for HAY-CON-1" [ref=e1030]:
+              - cell "Select HAY-CON-1" [ref=e1031]:
+                - checkbox "Select HAY-CON-1" [ref=e1032] [cursor=pointer]
+              - cell "OpenSSL heap buffer overflow (PunyCode) payments-gateway • prod" [ref=e1033]:
+                - generic [ref=e1034]:
+                  - strong [ref=e1035]: OpenSSL heap buffer overflow (PunyCode)
+                  - generic [ref=e1036]: payments-gateway • prod
+              - cell "payments-gateway:1.28.4 base · debian-bullseye" [ref=e1037]:
+                - generic [ref=e1038]:
+                  - strong [ref=e1039]: payments-gateway:1.28.4
+                  - generic [ref=e1040]: base · debian-bullseye
+              - cell "CVE-2022-3602" [ref=e1041]:
+                - button "CVE-2022-3602" [ref=e1042] [cursor=pointer]:
+                  - generic [ref=e1043]: CVE-2022-3602
+                  - img [ref=e1044]
+              - cell "Reachable" [ref=e1047]:
+                - generic [ref=e1048]: Reachable
+              - cell "81%" [ref=e1050]:
+                - generic [ref=e1051]: 81%
+              - cell "Exploit Available" [ref=e1052]:
+                - generic [ref=e1053]:
+                  - img [ref=e1054]
+                  - generic [ref=e1057]: Exploit Available
+              - cell "Critical" [ref=e1058]:
+                - generic [ref=e1059]: Critical
+              - cell "93%" [ref=e1060]:
+                - emphasis [ref=e1063]: 93%
+              - cell "Open" [ref=e1064]:
+                - generic [ref=e1067]: Open
+              - cell "Actions for HAY-CON-1" [ref=e1068]:
+                - button "Actions for HAY-CON-1" [ref=e1069] [cursor=pointer]:
+                  - img [ref=e1070]
+            - row "Select HAY-CON-2 glibc getaddrinfo buffer overflow auth-service • prod auth-service:2.14.0 base · alpine-3.18 CVE-2023-4911 Reachable 94% Exploit Available Critical 90% In Progress Actions for HAY-CON-2" [ref=e1074]:
+              - cell "Select HAY-CON-2" [ref=e1075]:
+                - checkbox "Select HAY-CON-2" [ref=e1076] [cursor=pointer]
+              - cell "glibc getaddrinfo buffer overflow auth-service • prod" [ref=e1077]:
+                - generic [ref=e1078]:
+                  - strong [ref=e1079]: glibc getaddrinfo buffer overflow
+                  - generic [ref=e1080]: auth-service • prod
+              - cell "auth-service:2.14.0 base · alpine-3.18" [ref=e1081]:
+                - generic [ref=e1082]:
+                  - strong [ref=e1083]: auth-service:2.14.0
+                  - generic [ref=e1084]: base · alpine-3.18
+              - cell "CVE-2023-4911" [ref=e1085]:
+                - button "CVE-2023-4911" [ref=e1086] [cursor=pointer]:
+                  - generic [ref=e1087]: CVE-2023-4911
+                  - img [ref=e1088]
+              - cell "Reachable" [ref=e1091]:
+                - generic [ref=e1092]: Reachable
+              - cell "94%" [ref=e1094]:
+                - generic [ref=e1095]: 94%
+              - cell "Exploit Available" [ref=e1096]:
+                - generic [ref=e1097]:
+                  - img [ref=e1098]
+                  - generic [ref=e1101]: Exploit Available
+              - cell "Critical" [ref=e1102]:
+                - generic [ref=e1103]: Critical
+              - cell "90%" [ref=e1104]:
+                - emphasis [ref=e1107]: 90%
+              - cell "In Progress" [ref=e1108]:
+                - generic [ref=e1111]: In Progress
+              - cell "Actions for HAY-CON-2" [ref=e1112]:
+                - button "Actions for HAY-CON-2" [ref=e1113] [cursor=pointer]:
+                  - img [ref=e1114]
+            - row "Select HAY-CON-3 curl SOCKS5 heap buffer overflow orders-api • prod orders-api:4.0.1 runtime · curl-7.68 CVE-2023-38545 Not in path 67% PoC Validated High 76% Open Actions for HAY-CON-3" [ref=e1118]:
+              - cell "Select HAY-CON-3" [ref=e1119]:
+                - checkbox "Select HAY-CON-3" [ref=e1120] [cursor=pointer]
+              - cell "curl SOCKS5 heap buffer overflow orders-api • prod" [ref=e1121]:
+                - generic [ref=e1122]:
+                  - strong [ref=e1123]: curl SOCKS5 heap buffer overflow
+                  - generic [ref=e1124]: orders-api • prod
+              - cell "orders-api:4.0.1 runtime · curl-7.68" [ref=e1125]:
+                - generic [ref=e1126]:
+                  - strong [ref=e1127]: orders-api:4.0.1
+                  - generic [ref=e1128]: runtime · curl-7.68
+              - cell "CVE-2023-38545" [ref=e1129]:
+                - button "CVE-2023-38545" [ref=e1130] [cursor=pointer]:
+                  - generic [ref=e1131]: CVE-2023-38545
+                  - img [ref=e1132]
+              - cell "Not in path" [ref=e1135]:
+                - generic [ref=e1136]: Not in path
+              - cell "67%" [ref=e1138]:
+                - generic [ref=e1139]: 67%
+              - cell "PoC Validated" [ref=e1140]:
+                - generic [ref=e1141]:
+                  - img [ref=e1142]
+                  - generic [ref=e1145]: PoC Validated
+              - cell "High" [ref=e1146]:
+                - generic [ref=e1147]: High
+              - cell "76%" [ref=e1148]:
+                - emphasis [ref=e1151]: 76%
+              - cell "Open" [ref=e1152]:
+                - generic [ref=e1155]: Open
+              - cell "Actions for HAY-CON-3" [ref=e1156]:
+                - button "Actions for HAY-CON-3" [ref=e1157] [cursor=pointer]:
+                  - img [ref=e1158]
+            - row "Select HAY-CON-4 zlib double-free in inflate analytics-pipeline • prod analytics-pipeline:3.7.2 base · ubuntu-22.04 CVE-2022-37434 Unknown 32% PoC Validated High 64% Open Actions for HAY-CON-4" [ref=e1162]:
+              - cell "Select HAY-CON-4" [ref=e1163]:
+                - checkbox "Select HAY-CON-4" [ref=e1164] [cursor=pointer]
+              - cell "zlib double-free in inflate analytics-pipeline • prod" [ref=e1165]:
+                - generic [ref=e1166]:
+                  - strong [ref=e1167]: zlib double-free in inflate
+                  - generic [ref=e1168]: analytics-pipeline • prod
+              - cell "analytics-pipeline:3.7.2 base · ubuntu-22.04" [ref=e1169]:
+                - generic [ref=e1170]:
+                  - strong [ref=e1171]: analytics-pipeline:3.7.2
+                  - generic [ref=e1172]: base · ubuntu-22.04
+              - cell "CVE-2022-37434" [ref=e1173]:
+                - button "CVE-2022-37434" [ref=e1174] [cursor=pointer]:
+                  - generic [ref=e1175]: CVE-2022-37434
+                  - img [ref=e1176]
+              - cell "Unknown" [ref=e1179]:
+                - generic [ref=e1180]: Unknown
+              - cell "32%" [ref=e1182]:
+                - generic [ref=e1183]: 32%
+              - cell "PoC Validated" [ref=e1184]:
+                - generic [ref=e1185]:
+                  - img [ref=e1186]
+                  - generic [ref=e1189]: PoC Validated
+              - cell "High" [ref=e1190]:
+                - generic [ref=e1191]: High
+              - cell "64%" [ref=e1192]:
+                - emphasis [ref=e1195]: 64%
+              - cell "Open" [ref=e1196]:
+                - generic [ref=e1199]: Open
+              - cell "Actions for HAY-CON-4" [ref=e1200]:
+                - button "Actions for HAY-CON-4" [ref=e1201] [cursor=pointer]:
+                  - img [ref=e1202]
+        - generic [ref=e613]:
+          - generic [ref=e614]: Showing 1-10 of 947 findings
+          - generic [ref=e615]:
+            - button "Previous page" [disabled] [ref=e616]:
+              - img [ref=e617]
+            - button "1" [ref=e619] [cursor=pointer]
+            - button "2" [ref=e620] [cursor=pointer]
+            - generic [ref=e621]: …
+            - button "95" [ref=e1206] [cursor=pointer]
+            - button "Next page" [ref=e623] [cursor=pointer]:
+              - img [ref=e624]

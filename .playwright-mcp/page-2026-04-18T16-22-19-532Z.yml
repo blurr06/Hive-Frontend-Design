@@ -1,0 +1,460 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Application & Supply Chain" [ref=e92] [cursor=pointer]
+          - button "All Signals" [ref=e93] [cursor=pointer]
+          - button "Asset Coverage" [ref=e94] [cursor=pointer]
+          - button "Discovery Runs" [ref=e95] [cursor=pointer]
+          - button "Integrations" [ref=e96] [cursor=pointer]
+          - button "BYOS · Ingest History" [ref=e97] [cursor=pointer]
+          - button "Asset Inventory" [ref=e98] [cursor=pointer]
+      - generic [ref=e99]:
+        - button "Monitor (Genesis)" [ref=e100] [cursor=pointer]:
+          - generic [ref=e101]: Monitor (Genesis)
+          - img [ref=e102]
+        - generic [ref=e104]: Genesis
+      - generic [ref=e105]:
+        - button "Decide" [ref=e106] [cursor=pointer]:
+          - generic [ref=e107]: Decide
+          - img [ref=e108]
+        - generic [ref=e110]: Decisions
+      - generic [ref=e111]:
+        - button "Codefabrics" [ref=e112] [cursor=pointer]:
+          - generic [ref=e113]: Codefabrics
+          - img [ref=e114]
+        - generic [ref=e116]: Governance
+      - generic [ref=e117]:
+        - button "Report" [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]: Report
+          - img [ref=e120]
+        - generic [ref=e122]: Exports
+      - button "Account" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Account
+        - img [ref=e126]
+      - button "Notifications" [ref=e129] [cursor=pointer]:
+        - generic [ref=e130]: Notifications
+        - img [ref=e131]
+      - generic [ref=e133]:
+        - generic [ref=e134]: Logout
+        - button "Log out" [ref=e135] [cursor=pointer]:
+          - img [ref=e136]
+          - generic [ref=e138]: Log out
+      - button "Explore" [ref=e139] [cursor=pointer]:
+        - generic [ref=e140]: Explore
+        - img [ref=e141]
+  - generic [ref=e143]:
+    - banner [ref=e144]:
+      - button "Open sidebar" [ref=e145] [cursor=pointer]
+      - generic [ref=e150]:
+        - img [ref=e151]
+        - textbox "Search" [ref=e154]:
+          - /placeholder: Search workspace...
+      - generic [ref=e155]:
+        - button "Hay AI" [ref=e157] [cursor=pointer]:
+          - img [ref=e158]
+          - generic [ref=e162]: Hay AI
+        - button "Notifications" [ref=e164] [cursor=pointer]:
+          - img [ref=e165]
+        - button "Account avatar Hayrok Inc." [ref=e170] [cursor=pointer]:
+          - generic [ref=e171]:
+            - img "Account avatar" [ref=e172]
+            - generic [ref=e173]: Hayrok Inc.
+          - img [ref=e174]
+    - generic [ref=e177]:
+      - button "Home" [ref=e178] [cursor=pointer]:
+        - img [ref=e179]
+      - generic [ref=e181]:
+        - img [ref=e182]
+        - generic [ref=e626]: Detect
+      - generic [ref=e184]:
+        - img [ref=e185]
+        - generic [ref=e627]: Exposure Signals
+      - generic [ref=e187]:
+        - img [ref=e188]
+        - generic [ref=e628]: Application and Supply Chain
+      - generic [ref=e190]:
+        - img [ref=e191]
+        - generic [ref=e629]: Results
+    - main [ref=e193]:
+      - generic [ref=e194]:
+        - heading "Application & Supply Chain Findings" [level=1] [ref=e195]
+        - button "Export Data" [ref=e196] [cursor=pointer]:
+          - img [ref=e197]
+          - generic [ref=e200]: Export Data
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - img [ref=e204]
+          - generic [ref=e207]:
+            - text: "Total:"
+            - strong [ref=e208]: 1,240
+        - generic [ref=e209]:
+          - img [ref=e211]
+          - generic [ref=e214]:
+            - text: "Critical/High:"
+            - strong [ref=e215]: "450"
+        - generic [ref=e216]:
+          - img [ref=e218]
+          - generic [ref=e221]:
+            - text: "Likely Exploitable:"
+            - strong [ref=e222]: "120"
+        - generic [ref=e223]:
+          - img [ref=e225]
+          - generic [ref=e229]:
+            - text: "New:"
+            - strong [ref=e230]: "35"
+        - generic [ref=e231]:
+          - img [ref=e233]
+          - generic [ref=e235]:
+            - text: "Validation Candidates:"
+            - strong [ref=e236]: "12"
+      - generic [ref=e237]:
+        - tablist [ref=e238]:
+          - tab "SCA" [selected] [ref=e239] [cursor=pointer]
+          - tab "IaC" [ref=e240] [cursor=pointer]
+          - tab "Secrets" [ref=e241] [cursor=pointer]
+          - tab "Containers & Images" [ref=e242] [cursor=pointer]
+          - tab "AI/ML/LLM" [ref=e243] [cursor=pointer]
+        - button "View Insights" [ref=e244] [cursor=pointer]
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - img [ref=e247]
+          - textbox "Search CVE, package, image..." [ref=e250]
+        - generic [ref=e251]:
+          - button "Repo" [ref=e253] [cursor=pointer]:
+            - generic [ref=e254]: Repo
+            - img [ref=e255]
+          - button "Env" [ref=e258] [cursor=pointer]:
+            - generic [ref=e259]: Env
+            - img [ref=e260]
+          - button "Severity (2) Clear Severity" [ref=e263] [cursor=pointer]:
+            - generic [ref=e264]: Severity (2)
+            - button "Clear Severity" [ref=e265]:
+              - img [ref=e266]
+          - button "Confidence" [ref=e269] [cursor=pointer]:
+            - generic [ref=e270]: Confidence
+            - img [ref=e271]
+          - button "Status" [ref=e274] [cursor=pointer]:
+            - generic [ref=e275]: Status
+            - img [ref=e276]
+          - button "Fix Available" [ref=e279] [cursor=pointer]:
+            - generic [ref=e280]: Fix Available
+            - img [ref=e281]
+          - button "Clear All" [ref=e284] [cursor=pointer]
+      - generic [ref=e285]:
+        - table [ref=e287]:
+          - rowgroup [ref=e288]:
+            - row "Select all Finding Package CVE Reachability EPSS Score Exploit Maturity Severity Confidence Status row actions" [ref=e289]:
+              - columnheader "Select all" [ref=e290]:
+                - checkbox "Select all" [ref=e291] [cursor=pointer]
+              - columnheader "Finding" [ref=e292]
+              - columnheader "Package" [ref=e293]
+              - columnheader "CVE" [ref=e294]
+              - columnheader "Reachability" [ref=e295]
+              - columnheader "EPSS Score" [ref=e296]
+              - columnheader "Exploit Maturity" [ref=e297]
+              - columnheader "Severity" [ref=e298]
+              - columnheader "Confidence" [ref=e299]
+              - columnheader "Status" [ref=e300]
+              - columnheader "row actions" [ref=e301]
+          - rowgroup [ref=e302]:
+            - row "Select HAY-SCA-1 Prototype Pollution in lodash sca-backend-service • main lodash v4.17.15 CVE-2019-10744 Reachable 72% Exploit Available Critical 95% Open Actions for HAY-SCA-1" [ref=e303]:
+              - cell "Select HAY-SCA-1" [ref=e304]:
+                - checkbox "Select HAY-SCA-1" [ref=e305] [cursor=pointer]
+              - cell "Prototype Pollution in lodash sca-backend-service • main" [ref=e306]:
+                - generic [ref=e307]:
+                  - strong [ref=e308]: Prototype Pollution in lodash
+                  - generic [ref=e309]: sca-backend-service • main
+              - cell "lodash v4.17.15" [ref=e310]:
+                - generic [ref=e311]:
+                  - strong [ref=e312]: lodash
+                  - generic [ref=e313]: v4.17.15
+              - cell "CVE-2019-10744" [ref=e314]:
+                - button "CVE-2019-10744" [ref=e315] [cursor=pointer]:
+                  - generic [ref=e316]: CVE-2019-10744
+                  - img [ref=e317]
+              - cell "Reachable" [ref=e320]:
+                - generic [ref=e321]: Reachable
+              - cell "72%" [ref=e323]:
+                - generic [ref=e324]: 72%
+              - cell "Exploit Available" [ref=e325]:
+                - generic [ref=e326]:
+                  - img [ref=e327]
+                  - generic [ref=e330]: Exploit Available
+              - cell "Critical" [ref=e331]:
+                - generic [ref=e332]: Critical
+              - cell "95%" [ref=e333]:
+                - emphasis [ref=e336]: 95%
+              - cell "Open" [ref=e337]:
+                - generic [ref=e340]: Open
+              - cell "Actions for HAY-SCA-1" [ref=e341]:
+                - button "Actions for HAY-SCA-1" [ref=e342] [cursor=pointer]:
+                  - img [ref=e343]
+            - row "Select HAY-SCA-2 Regular Expression Denial of Service (ReDoS) hayrok-ui • production moment v2.24.0 CVE-2022-24785 Not in path 24% PoC Validated High 70% In Progress Actions for HAY-SCA-2" [ref=e347]:
+              - cell "Select HAY-SCA-2" [ref=e348]:
+                - checkbox "Select HAY-SCA-2" [ref=e349] [cursor=pointer]
+              - cell "Regular Expression Denial of Service (ReDoS) hayrok-ui • production" [ref=e350]:
+                - generic [ref=e351]:
+                  - strong [ref=e352]: Regular Expression Denial of Service (ReDoS)
+                  - generic [ref=e353]: hayrok-ui • production
+              - cell "moment v2.24.0" [ref=e354]:
+                - generic [ref=e355]:
+                  - strong [ref=e356]: moment
+                  - generic [ref=e357]: v2.24.0
+              - cell "CVE-2022-24785" [ref=e358]:
+                - button "CVE-2022-24785" [ref=e359] [cursor=pointer]:
+                  - generic [ref=e360]: CVE-2022-24785
+                  - img [ref=e361]
+              - cell "Not in path" [ref=e364]:
+                - generic [ref=e365]: Not in path
+              - cell "24%" [ref=e367]:
+                - generic [ref=e368]: 24%
+              - cell "PoC Validated" [ref=e369]:
+                - generic [ref=e370]:
+                  - img [ref=e371]
+                  - generic [ref=e374]: PoC Validated
+              - cell "High" [ref=e375]:
+                - generic [ref=e376]: High
+              - cell "70%" [ref=e377]:
+                - emphasis [ref=e380]: 70%
+              - cell "In Progress" [ref=e381]:
+                - generic [ref=e384]: In Progress
+              - cell "Actions for HAY-SCA-2" [ref=e385]:
+                - button "Actions for HAY-SCA-2" [ref=e386] [cursor=pointer]:
+                  - img [ref=e387]
+            - row "Select HAY-SCA-3 Deserialization of Untrusted Data auth-gateway • staging jackson-databind v2.9.8 CVE-2019-14379 Reachable 50% Proof-of-concept High 85% Open Actions for HAY-SCA-3" [ref=e391]:
+              - cell "Select HAY-SCA-3" [ref=e392]:
+                - checkbox "Select HAY-SCA-3" [ref=e393] [cursor=pointer]
+              - cell "Deserialization of Untrusted Data auth-gateway • staging" [ref=e394]:
+                - generic [ref=e395]:
+                  - strong [ref=e396]: Deserialization of Untrusted Data
+                  - generic [ref=e397]: auth-gateway • staging
+              - cell "jackson-databind v2.9.8" [ref=e398]:
+                - generic [ref=e399]:
+                  - strong [ref=e400]: jackson-databind
+                  - generic [ref=e401]: v2.9.8
+              - cell "CVE-2019-14379" [ref=e402]:
+                - button "CVE-2019-14379" [ref=e403] [cursor=pointer]:
+                  - generic [ref=e404]: CVE-2019-14379
+                  - img [ref=e405]
+              - cell "Reachable" [ref=e408]:
+                - generic [ref=e409]: Reachable
+              - cell "50%" [ref=e411]:
+                - generic [ref=e412]: 50%
+              - cell "Proof-of-concept" [ref=e413]:
+                - generic [ref=e414]:
+                  - img [ref=e415]
+                  - generic [ref=e419]: Proof-of-concept
+              - cell "High" [ref=e420]:
+                - generic [ref=e421]: High
+              - cell "85%" [ref=e422]:
+                - emphasis [ref=e425]: 85%
+              - cell "Open" [ref=e426]:
+                - generic [ref=e429]: Open
+              - cell "Actions for HAY-SCA-3" [ref=e430]:
+                - button "Actions for HAY-SCA-3" [ref=e431] [cursor=pointer]:
+                  - img [ref=e432]
+            - row "Select HAY-SCA-6 Remote Code Execution in spring-core payments-gateway • release/4.2 spring-core v5.2.3 CVE-2022-22965 Reachable 97% Exploit Available Critical 92% Open Actions for HAY-SCA-6" [ref=e436]:
+              - cell "Select HAY-SCA-6" [ref=e437]:
+                - checkbox "Select HAY-SCA-6" [ref=e438] [cursor=pointer]
+              - cell "Remote Code Execution in spring-core payments-gateway • release/4.2" [ref=e439]:
+                - generic [ref=e440]:
+                  - strong [ref=e441]: Remote Code Execution in spring-core
+                  - generic [ref=e442]: payments-gateway • release/4.2
+              - cell "spring-core v5.2.3" [ref=e443]:
+                - generic [ref=e444]:
+                  - strong [ref=e445]: spring-core
+                  - generic [ref=e446]: v5.2.3
+              - cell "CVE-2022-22965" [ref=e447]:
+                - button "CVE-2022-22965" [ref=e448] [cursor=pointer]:
+                  - generic [ref=e449]: CVE-2022-22965
+                  - img [ref=e450]
+              - cell "Reachable" [ref=e453]:
+                - generic [ref=e454]: Reachable
+              - cell "97%" [ref=e456]:
+                - generic [ref=e457]: 97%
+              - cell "Exploit Available" [ref=e458]:
+                - generic [ref=e459]:
+                  - img [ref=e460]
+                  - generic [ref=e463]: Exploit Available
+              - cell "Critical" [ref=e464]:
+                - generic [ref=e465]: Critical
+              - cell "92%" [ref=e466]:
+                - emphasis [ref=e469]: 92%
+              - cell "Open" [ref=e470]:
+                - generic [ref=e473]: Open
+              - cell "Actions for HAY-SCA-6" [ref=e474]:
+                - button "Actions for HAY-SCA-6" [ref=e475] [cursor=pointer]:
+                  - img [ref=e476]
+            - row "Select HAY-SCA-7 Path Traversal in tar-fs analytics-pipeline • main tar-fs v2.1.1 CVE-2024-39332 Indirect 41% PoC Validated High 78% In Progress Actions for HAY-SCA-7" [ref=e480]:
+              - cell "Select HAY-SCA-7" [ref=e481]:
+                - checkbox "Select HAY-SCA-7" [ref=e482] [cursor=pointer]
+              - cell "Path Traversal in tar-fs analytics-pipeline • main" [ref=e483]:
+                - generic [ref=e484]:
+                  - strong [ref=e485]: Path Traversal in tar-fs
+                  - generic [ref=e486]: analytics-pipeline • main
+              - cell "tar-fs v2.1.1" [ref=e487]:
+                - generic [ref=e488]:
+                  - strong [ref=e489]: tar-fs
+                  - generic [ref=e490]: v2.1.1
+              - cell "CVE-2024-39332" [ref=e491]:
+                - button "CVE-2024-39332" [ref=e492] [cursor=pointer]:
+                  - generic [ref=e493]: CVE-2024-39332
+                  - img [ref=e494]
+              - cell "Indirect" [ref=e497]:
+                - generic [ref=e498]: Indirect
+              - cell "41%" [ref=e500]:
+                - generic [ref=e501]: 41%
+              - cell "PoC Validated" [ref=e502]:
+                - generic [ref=e503]:
+                  - img [ref=e504]
+                  - generic [ref=e507]: PoC Validated
+              - cell "High" [ref=e508]:
+                - generic [ref=e509]: High
+              - cell "78%" [ref=e510]:
+                - emphasis [ref=e513]: 78%
+              - cell "In Progress" [ref=e514]:
+                - generic [ref=e517]: In Progress
+              - cell "Actions for HAY-SCA-7" [ref=e518]:
+                - button "Actions for HAY-SCA-7" [ref=e519] [cursor=pointer]:
+                  - img [ref=e520]
+            - row "Select HAY-SCA-9 Log4Shell (JNDI Lookup) edge-proxy • main log4j-core v2.14.1 CVE-2021-44228 Reachable 99% Exploit Available Critical 99% Resolved Actions for HAY-SCA-9" [ref=e524]:
+              - cell "Select HAY-SCA-9" [ref=e525]:
+                - checkbox "Select HAY-SCA-9" [ref=e526] [cursor=pointer]
+              - cell "Log4Shell (JNDI Lookup) edge-proxy • main" [ref=e527]:
+                - generic [ref=e528]:
+                  - strong [ref=e529]: Log4Shell (JNDI Lookup)
+                  - generic [ref=e530]: edge-proxy • main
+              - cell "log4j-core v2.14.1" [ref=e531]:
+                - generic [ref=e532]:
+                  - strong [ref=e533]: log4j-core
+                  - generic [ref=e534]: v2.14.1
+              - cell "CVE-2021-44228" [ref=e535]:
+                - button "CVE-2021-44228" [ref=e536] [cursor=pointer]:
+                  - generic [ref=e537]: CVE-2021-44228
+                  - img [ref=e538]
+              - cell "Reachable" [ref=e541]:
+                - generic [ref=e542]: Reachable
+              - cell "99%" [ref=e544]:
+                - generic [ref=e545]: 99%
+              - cell "Exploit Available" [ref=e546]:
+                - generic [ref=e547]:
+                  - img [ref=e548]
+                  - generic [ref=e551]: Exploit Available
+              - cell "Critical" [ref=e552]:
+                - generic [ref=e553]: Critical
+              - cell "99%" [ref=e554]:
+                - emphasis [ref=e557]: 99%
+              - cell "Resolved" [ref=e558]:
+                - generic [ref=e559]:
+                  - img [ref=e560]
+                  - generic [ref=e562]: Resolved
+              - cell "Actions for HAY-SCA-9" [ref=e563]:
+                - button "Actions for HAY-SCA-9" [ref=e564] [cursor=pointer]:
+                  - img [ref=e565]
+            - row "Select HAY-SCA-10 XML External Entity (XXE) in xmldom checkout-web • main xmldom v0.6.0 CVE-2022-39353 Reachable 38% PoC Validated High 88% In Progress Actions for HAY-SCA-10" [ref=e569]:
+              - cell "Select HAY-SCA-10" [ref=e570]:
+                - checkbox "Select HAY-SCA-10" [ref=e571] [cursor=pointer]
+              - cell "XML External Entity (XXE) in xmldom checkout-web • main" [ref=e572]:
+                - generic [ref=e573]:
+                  - strong [ref=e574]: XML External Entity (XXE) in xmldom
+                  - generic [ref=e575]: checkout-web • main
+              - cell "xmldom v0.6.0" [ref=e576]:
+                - generic [ref=e577]:
+                  - strong [ref=e578]: xmldom
+                  - generic [ref=e579]: v0.6.0
+              - cell "CVE-2022-39353" [ref=e580]:
+                - button "CVE-2022-39353" [ref=e581] [cursor=pointer]:
+                  - generic [ref=e582]: CVE-2022-39353
+                  - img [ref=e583]
+              - cell "Reachable" [ref=e586]:
+                - generic [ref=e587]: Reachable
+              - cell "38%" [ref=e589]:
+                - generic [ref=e590]: 38%
+              - cell "PoC Validated" [ref=e591]:
+                - generic [ref=e592]:
+                  - img [ref=e593]
+                  - generic [ref=e596]: PoC Validated
+              - cell "High" [ref=e597]:
+                - generic [ref=e598]: High
+              - cell "88%" [ref=e599]:
+                - emphasis [ref=e602]: 88%
+              - cell "In Progress" [ref=e603]:
+                - generic [ref=e606]: In Progress
+              - cell "Actions for HAY-SCA-10" [ref=e607]:
+                - button "Actions for HAY-SCA-10" [ref=e608] [cursor=pointer]:
+                  - img [ref=e609]
+        - generic [ref=e613]:
+          - generic [ref=e614]: Showing 1-10 of 1,240 findings
+          - generic [ref=e615]:
+            - button "Previous page" [disabled] [ref=e616]:
+              - img [ref=e617]
+            - button "1" [ref=e619] [cursor=pointer]
+            - button "2" [ref=e620] [cursor=pointer]
+            - generic [ref=e621]: …
+            - button "124" [ref=e622] [cursor=pointer]
+            - button "Next page" [ref=e623] [cursor=pointer]:
+              - img [ref=e624]

@@ -1,0 +1,379 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay AI" [ref=e1626] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay AI
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Exposure Posture
+      - img [ref=e1648]
+      - generic [ref=e1650]: Exposure Posture Summary
+    - main [ref=e1651]:
+      - generic [ref=e1652]:
+        - generic [ref=e1653]:
+          - button "Last 28 Days" [ref=e1655] [cursor=pointer]:
+            - img [ref=e1656]
+            - generic [ref=e1659]: Last 28 Days
+            - img [ref=e1660]
+          - button "Filter" [ref=e1663] [cursor=pointer]:
+            - img [ref=e1664]
+            - generic [ref=e1666]: Filter
+        - button "Save View" [ref=e1667] [cursor=pointer]:
+          - img [ref=e1668]
+          - generic [ref=e1671]: Save View
+      - generic [ref=e1672]:
+        - article [ref=e1673]:
+          - img
+          - generic [ref=e1674]:
+            - generic [ref=e1675]: Risk Exposure Index
+            - img [ref=e1676]
+          - generic [ref=e1679]:
+            - strong [ref=e1680]: "720"
+            - generic [ref=e1681]: / 850
+          - generic [ref=e1684]:
+            - generic [ref=e1685]: +5.2%
+            - generic [ref=e1686]: vs last 30 days
+        - article [ref=e1687]:
+          - img
+          - generic [ref=e1689]: Exploitability Coverage
+          - generic [ref=e1690]:
+            - strong [ref=e1691]: 12%
+            - generic [ref=e1692]: of findings
+          - paragraph [ref=e1693]: Have validated exploit paths
+          - generic [ref=e1694]:
+            - button "15 PATHS" [ref=e1695] [cursor=pointer]:
+              - strong [ref=e1696]: "15"
+              - generic [ref=e1697]: PATHS
+            - button "3 CRITICAL" [ref=e1698] [cursor=pointer]:
+              - strong [ref=e1699]: "3"
+              - generic [ref=e1700]: CRITICAL
+        - article [ref=e1701]:
+          - generic [ref=e1702]:
+            - generic [ref=e1703]: Control Effectiveness
+            - img [ref=e1704]
+          - generic [ref=e1707]:
+            - strong [ref=e1708]: 84%
+            - generic [ref=e1709]: Effective
+          - paragraph [ref=e1710]: Derived from BAS & regression
+          - generic [ref=e1711]:
+            - generic [ref=e1713]:
+              - generic [ref=e1714]: Endpoint Protection
+              - strong [ref=e1715]: 92%
+            - generic [ref=e1719]:
+              - generic [ref=e1720]: Network Segmentation
+              - strong [ref=e1721]: 68%
+        - article [ref=e1724]:
+          - img
+          - generic [ref=e1726]: Compliance Readiness
+          - generic [ref=e1727]:
+            - button "SOC 2 98%" [ref=e1728] [cursor=pointer]:
+              - generic [ref=e1729]: SOC 2
+              - strong [ref=e1730]: 98%
+            - button "PCI-DSS 100%" [ref=e1731] [cursor=pointer]:
+              - generic [ref=e1732]: PCI-DSS
+              - strong [ref=e1733]: 100%
+            - button "NIST 82%" [ref=e1734] [cursor=pointer]:
+              - generic [ref=e1735]: NIST
+              - strong [ref=e1736]: 82%
+            - button "View All" [ref=e1737] [cursor=pointer]:
+              - img [ref=e1738]
+              - generic [ref=e1740]: View All
+      - generic [ref=e1741]:
+        - article [ref=e1742]:
+          - img [ref=e1743]
+          - img [ref=e1748]
+          - generic [ref=e1752]:
+            - heading "Executive Insights" [level=2] [ref=e1753]
+            - paragraph [ref=e1754]:
+              - text: Analysis of recent scans indicates
+              - strong [ref=e1755]: 3 exploitable attack paths
+              - text: that directly impact revenue-critical services in the Production environment. The primary vector involves a misconfigured container (CVE-2024-2118) combined with weak API controls.
+            - generic [ref=e1756]:
+              - generic [ref=e1757]: "Confidence: High (94%)"
+              - button "Read full analysis" [ref=e1758] [cursor=pointer]:
+                - generic [ref=e1759]: Read full analysis
+                - img [ref=e1760]
+        - article [ref=e1762]:
+          - heading "Executive Actions" [level=3] [ref=e1763]
+          - generic [ref=e1764]:
+            - button "Export Executive PDF" [ref=e1765] [cursor=pointer]:
+              - generic [ref=e1766]:
+                - img [ref=e1768]
+                - generic [ref=e1771]: Export Executive PDF
+              - img [ref=e1772]
+            - button "Schedule Compliance Scan" [ref=e1774] [cursor=pointer]:
+              - generic [ref=e1775]:
+                - img [ref=e1777]
+                - generic [ref=e1780]: Schedule Compliance Scan
+              - img [ref=e1781]
+            - button "View Security Details" [ref=e1783] [cursor=pointer]:
+              - generic [ref=e1784]:
+                - img [ref=e1786]
+                - generic [ref=e1790]: View Security Details
+              - img [ref=e1791]
+      - generic [ref=e1793]:
+        - article [ref=e1794]:
+          - generic [ref=e1795]:
+            - generic [ref=e1796]:
+              - generic [ref=e1797]:
+                - heading "Risk & Exposure Trends" [level=3] [ref=e1798]
+                - img [ref=e1799]
+              - paragraph [ref=e1802]: Correlated with Release Markers
+            - generic [ref=e1803]:
+              - generic [ref=e1804]: Risk Score
+              - generic [ref=e1806]: Exposure
+          - generic [ref=e1808]:
+            - img [ref=e1809]:
+              - generic [ref=e1812]: v2.1.0
+              - generic [ref=e1814]: v2.1.1
+            - generic [ref=e1827]:
+              - generic [ref=e1828]: Week 1
+              - generic [ref=e1829]: Week 2
+              - generic [ref=e1830]: Week 3
+              - generic [ref=e1831]: Week 4
+              - generic [ref=e1832]: Today
+        - article [ref=e1833]:
+          - generic [ref=e1834]:
+            - heading "Compliance Snapshot" [level=3] [ref=e1836]
+            - button [ref=e1837] [cursor=pointer]:
+              - img [ref=e1838]
+          - generic [ref=e1842]:
+            - button "PCI PCI-DSS v4.0 Validated 2h ago 100% Pass" [ref=e1843] [cursor=pointer]:
+              - generic [ref=e1844]:
+                - generic [ref=e1845]: PCI
+                - generic [ref=e1846]:
+                  - strong [ref=e1847]: PCI-DSS v4.0
+                  - generic [ref=e1848]: Validated 2h ago
+              - generic [ref=e1849]:
+                - strong [ref=e1850]: 100%
+                - generic [ref=e1851]: Pass
+            - button "SOC SOC 2 Type II Validated 1d ago 92% At Risk" [ref=e1852] [cursor=pointer]:
+              - generic [ref=e1853]:
+                - generic [ref=e1854]: SOC
+                - generic [ref=e1855]:
+                  - strong [ref=e1856]: SOC 2 Type II
+                  - generic [ref=e1857]: Validated 1d ago
+              - generic [ref=e1858]:
+                - strong [ref=e1859]: 92%
+                - generic [ref=e1860]: At Risk
+            - button "ISO ISO 27001 Validated 5h ago -- Pending" [ref=e1861] [cursor=pointer]:
+              - generic [ref=e1862]:
+                - generic [ref=e1863]: ISO
+                - generic [ref=e1864]:
+                  - strong [ref=e1865]: ISO 27001
+                  - generic [ref=e1866]: Validated 5h ago
+              - generic [ref=e1867]:
+                - strong [ref=e1868]: "--"
+                - generic [ref=e1869]: Pending
+      - generic [ref=e1870]:
+        - article [ref=e1871]:
+          - generic [ref=e1872]:
+            - heading "Validated Findings" [level=3] [ref=e1873]
+            - generic [ref=e1874]:
+              - button "Count" [ref=e1875] [cursor=pointer]
+              - button "Severity" [ref=e1876] [cursor=pointer]
+          - generic [ref=e1877]:
+            - img [ref=e1879]:
+              - generic [ref=e1885]: "210"
+              - generic [ref=e1886]: TOTAL
+            - generic [ref=e1887]:
+              - generic [ref=e1888]:
+                - generic [ref=e1889]: Critical
+                - strong [ref=e1891]: "12"
+              - generic [ref=e1892]:
+                - generic [ref=e1893]: High
+                - strong [ref=e1895]: "28"
+              - generic [ref=e1896]:
+                - generic [ref=e1897]: Medium
+                - strong [ref=e1899]: "45"
+        - article [ref=e1900]:
+          - generic [ref=e1901]:
+            - generic [ref=e1902]:
+              - heading "Disposition Status" [level=3] [ref=e1903]
+              - paragraph [ref=e1904]: Resolution actions taken
+            - generic [ref=e1905]:
+              - strong [ref=e1906]: "262"
+              - generic [ref=e1907]: +12% vs last 30d
+          - generic [ref=e1908]:
+            - button "Fixed 45% (124)" [ref=e1909] [cursor=pointer]:
+              - generic [ref=e1910]:
+                - generic [ref=e1911]: Fixed
+                - generic [ref=e1913]:
+                  - strong [ref=e1914]: 45%
+                  - generic [ref=e1915]: (124)
+            - button "Accepted 25% (68)" [ref=e1918] [cursor=pointer]:
+              - generic [ref=e1919]:
+                - generic [ref=e1920]: Accepted
+                - generic [ref=e1922]:
+                  - strong [ref=e1923]: 25%
+                  - generic [ref=e1924]: (68)
+            - button "False Positive 18% (42)" [ref=e1927] [cursor=pointer]:
+              - generic [ref=e1928]:
+                - generic [ref=e1929]: False Positive
+                - generic [ref=e1931]:
+                  - strong [ref=e1932]: 18%
+                  - generic [ref=e1933]: (42)
+            - button "Deferred 12% (28)" [ref=e1936] [cursor=pointer]:
+              - generic [ref=e1937]:
+                - generic [ref=e1938]: Deferred
+                - generic [ref=e1940]:
+                  - strong [ref=e1941]: 12%
+                  - generic [ref=e1942]: (28)
+        - article [ref=e1945]:
+          - generic [ref=e1946]:
+            - generic [ref=e1947]:
+              - heading "Resolution Velocity" [level=3] [ref=e1948]
+              - generic [ref=e1949]:
+                - generic [ref=e1950]: MTTR (24h)
+                - generic [ref=e1952]: MTTV (4h)
+            - button [ref=e1954] [cursor=pointer]:
+              - img [ref=e1955]
+          - generic [ref=e1959]:
+            - img [ref=e1960]
+            - generic [ref=e1972]:
+              - generic [ref=e1973]: Week 1
+              - generic [ref=e1974]: Week 2
+              - generic [ref=e1975]: Week 3
+              - generic [ref=e1976]: Week 4
+      - generic [ref=e1977]:
+        - generic [ref=e1978]:
+          - heading "Top CVE Recurrence" [level=3] [ref=e1979]
+          - button "View All" [ref=e1980] [cursor=pointer]:
+            - generic [ref=e1981]: View All
+            - img [ref=e1982]
+        - generic [ref=e1984]:
+          - button "CVE-2023-4863 CRITICAL 32 Instances" [ref=e1985] [cursor=pointer]:
+            - generic [ref=e1986]:
+              - generic [ref=e1987]:
+                - generic [ref=e1988]: CVE-2023-4863
+                - generic [ref=e1989]: CRITICAL
+              - generic [ref=e1990]: 32 Instances
+          - button "CVE-2023-29325 HIGH 24 Instances" [ref=e1993] [cursor=pointer]:
+            - generic [ref=e1994]:
+              - generic [ref=e1995]:
+                - generic [ref=e1996]: CVE-2023-29325
+                - generic [ref=e1997]: HIGH
+              - generic [ref=e1998]: 24 Instances
+          - button "CVE-2021-44228 HIGH 18 Instances" [ref=e2001] [cursor=pointer]:
+            - generic [ref=e2002]:
+              - generic [ref=e2003]:
+                - generic [ref=e2004]: CVE-2021-44228
+                - generic [ref=e2005]: HIGH
+              - generic [ref=e2006]: 18 Instances

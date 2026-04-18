@@ -1,0 +1,5 @@
+[  243791ms] [ERROR] ReferenceError: HayAssist is not defined
+    at http://localhost:5173/src/App.tsx?t=1776497576565:64:25 @ http://localhost:5173/@vite/client:173
+[  243811ms] [ERROR] [hmr] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:175
+[  249632ms] [ERROR] SyntaxError: The requested module '/src/pages/Decide.tsx?t=1776497568804' does not provide an export named 'HayAI' @ http://localhost:5173/@vite/client:173
+[  249632ms] [ERROR] [hmr] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:175

@@ -1,0 +1,255 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay Assist" [ref=e148] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay Assist
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Report
+      - img [ref=e733]
+      - generic [ref=e735]: Executive Report
+    - main [ref=e1386]:
+      - generic [ref=e1387]:
+        - generic [ref=e1388]:
+          - generic [ref=e1389]:
+            - img [ref=e1390]
+            - generic [ref=e1393]: Report
+          - heading "Executive Report" [level=1] [ref=e1394]
+          - paragraph [ref=e1395]: Board-ready narrative of posture, decisions, and outcomes — assembled with evidence links.
+        - generic [ref=e1396]:
+          - button "Quarterly" [ref=e1397] [cursor=pointer]:
+            - img [ref=e1398]
+            - generic [ref=e1401]: Quarterly
+          - button "Draft with Hay" [ref=e1402] [cursor=pointer]:
+            - img [ref=e1403]
+            - generic [ref=e1407]: Draft with Hay
+          - button "Export PDF" [ref=e1408] [cursor=pointer]:
+            - img [ref=e1409]
+            - generic [ref=e1412]: Export PDF
+      - generic [ref=e1413]:
+        - generic [ref=e1414]:
+          - article [ref=e1415]:
+            - generic [ref=e1416]:
+              - generic [ref=e1417]: Posture score
+              - img [ref=e1418]
+            - generic [ref=e1421]:
+              - strong [ref=e1422]: 720 / 850
+              - generic [ref=e1423]:
+                - img [ref=e1424]
+                - text: "+18"
+          - article [ref=e1427]:
+            - generic [ref=e1428]:
+              - generic [ref=e1429]: Critical exposure windows
+              - img [ref=e1430]
+            - generic [ref=e1433]:
+              - strong [ref=e1434]: 3 open
+              - generic [ref=e1435]:
+                - img [ref=e1436]
+                - text: "-2"
+          - article [ref=e1439]:
+            - generic [ref=e1440]:
+              - generic [ref=e1441]: Remediation velocity
+              - img [ref=e1442]
+            - generic [ref=e1445]:
+              - strong [ref=e1446]: 2.4 days
+              - generic [ref=e1447]:
+                - img [ref=e1448]
+                - text: "-0.3 day"
+          - article [ref=e1451]:
+            - generic [ref=e1452]:
+              - generic [ref=e1453]: Compliance readiness
+              - img [ref=e1454]
+            - generic [ref=e1457]:
+              - strong [ref=e1458]: 87%
+              - generic [ref=e1459]:
+                - img [ref=e1460]
+                - text: +2.4%
+        - generic [ref=e1463]:
+          - article [ref=e1464]:
+            - generic [ref=e1466]:
+              - heading "Sections" [level=3] [ref=e1467]
+              - paragraph [ref=e1468]: Drafted automatically from today’s evidence
+            - list [ref=e1469]:
+              - listitem [ref=e1470]:
+                - generic [ref=e1471]: "01"
+                - generic [ref=e1472]:
+                  - strong [ref=e1473]: Risk posture headline
+                  - paragraph [ref=e1474]: Auto-drafted · reviewed by section owner
+                - button "Review" [ref=e1475] [cursor=pointer]:
+                  - text: Review
+                  - img [ref=e1476]
+              - listitem [ref=e1478]:
+                - generic [ref=e1479]: "02"
+                - generic [ref=e1480]:
+                  - strong [ref=e1481]: Top 5 exposure windows
+                  - paragraph [ref=e1482]: Auto-drafted · reviewed by section owner
+                - button "Review" [ref=e1483] [cursor=pointer]:
+                  - text: Review
+                  - img [ref=e1484]
+              - listitem [ref=e1486]:
+                - generic [ref=e1487]: "03"
+                - generic [ref=e1488]:
+                  - strong [ref=e1489]: Decisions made
+                  - paragraph [ref=e1490]: Auto-drafted · reviewed by section owner
+                - button "Review" [ref=e1491] [cursor=pointer]:
+                  - text: Review
+                  - img [ref=e1492]
+              - listitem [ref=e1494]:
+                - generic [ref=e1495]: "04"
+                - generic [ref=e1496]:
+                  - strong [ref=e1497]: Remediation outcomes
+                  - paragraph [ref=e1498]: Auto-drafted · reviewed by section owner
+                - button "Review" [ref=e1499] [cursor=pointer]:
+                  - text: Review
+                  - img [ref=e1500]
+              - listitem [ref=e1502]:
+                - generic [ref=e1503]: "05"
+                - generic [ref=e1504]:
+                  - strong [ref=e1505]: Forward look (30d)
+                  - paragraph [ref=e1506]: Auto-drafted · reviewed by section owner
+                - button "Review" [ref=e1507] [cursor=pointer]:
+                  - text: Review
+                  - img [ref=e1508]
+            - generic [ref=e1510]:
+              - generic [ref=e1511]:
+                - img [ref=e1512]
+                - text: Reviewers will be notified after the draft is approved.
+              - button "Send for review" [ref=e1514] [cursor=pointer]:
+                - generic [ref=e1515]: Send for review
+                - img [ref=e1516]
+          - complementary [ref=e1518]:
+            - generic [ref=e1520]:
+              - heading "Recent shipments" [level=3] [ref=e1521]
+              - paragraph [ref=e1522]: All formats are audit-logged
+            - list [ref=e1523]:
+              - listitem [ref=e1524]:
+                - img [ref=e1525]
+                - generic [ref=e1528]:
+                  - strong [ref=e1529]: Q1 2026 Executive Narrative
+                  - text: Hay Assist · reviewed by CISO
+                - generic [ref=e1530]: shipped
+                - generic [ref=e1531]: 2026-04-03
+              - listitem [ref=e1532]:
+                - img [ref=e1533]
+                - generic [ref=e1536]:
+                  - strong [ref=e1537]: Q4 2025 Board Pack
+                  - text: Hay Assist · CISO
+                - generic [ref=e1538]: shipped
+                - generic [ref=e1539]: 2026-01-18

@@ -1,0 +1,331 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay Assist" [ref=e148] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay Assist
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Exposure Posture
+      - img [ref=e733]
+      - generic [ref=e735]: Active Validation Summary
+    - main [ref=e736]:
+      - generic [ref=e737]:
+        - generic [ref=e738]:
+          - generic [ref=e739]:
+            - img [ref=e740]
+            - generic [ref=e743]: Exposure Posture
+          - heading "Active Validation Summary" [level=1] [ref=e744]
+          - paragraph [ref=e745]: Monitor exploit-chain validations in-flight across prod and staging. Every run is re-playable, evidence is retained for 90 days.
+        - generic [ref=e746]:
+          - button "Filters" [ref=e747] [cursor=pointer]:
+            - img [ref=e748]
+            - generic [ref=e750]: Filters
+          - button "Export evidence" [ref=e751] [cursor=pointer]:
+            - img [ref=e752]
+            - generic [ref=e755]: Export evidence
+          - button "New validation" [ref=e756] [cursor=pointer]:
+            - img [ref=e757]
+            - generic [ref=e759]: New validation
+      - generic [ref=e760]:
+        - generic [ref=e761]:
+          - article [ref=e762]:
+            - generic [ref=e763]:
+              - generic [ref=e764]: Validations today
+              - img [ref=e765]
+            - generic [ref=e768]:
+              - strong [ref=e769]: "214"
+              - generic [ref=e770]:
+                - img [ref=e771]
+                - text: +12%
+            - paragraph [ref=e774]: vs. last 24h
+          - article [ref=e775]:
+            - generic [ref=e776]:
+              - generic [ref=e777]: Critical exploit chains
+              - img [ref=e778]
+            - generic [ref=e781]:
+              - strong [ref=e782]: "9"
+              - generic [ref=e783]:
+                - img [ref=e784]
+                - text: "+3"
+            - paragraph [ref=e787]: actively replaying
+          - article [ref=e788]:
+            - generic [ref=e789]:
+              - generic [ref=e790]: Mean time to validate
+              - img [ref=e791]
+            - generic [ref=e794]:
+              - strong [ref=e795]: 6m 14s
+              - generic [ref=e796]:
+                - img [ref=e797]
+                - text: "-48s"
+            - paragraph [ref=e800]: rolling 7d
+          - article [ref=e801]:
+            - generic [ref=e802]:
+              - generic [ref=e803]: Coverage of top-10 assets
+              - img [ref=e804]
+            - generic [ref=e807]:
+              - strong [ref=e808]: 96%
+              - generic [ref=e809]:
+                - img [ref=e810]
+                - text: +4%
+            - paragraph [ref=e813]: MITRE ATT&CK
+        - generic [ref=e814]:
+          - article [ref=e815]:
+            - generic [ref=e816]:
+              - generic [ref=e817]:
+                - heading "Validation stream" [level=3] [ref=e818]
+                - paragraph [ref=e819]:
+                  - img [ref=e820]
+                  - text: live queue · refreshes every 15s
+              - generic [ref=e822]:
+                - button "All 5" [ref=e823] [cursor=pointer]:
+                  - generic [ref=e824]: All
+                  - emphasis [ref=e825]: "5"
+                - button "Running 1" [ref=e826] [cursor=pointer]:
+                  - generic [ref=e827]: Running
+                  - emphasis [ref=e828]: "1"
+                - button "Passed 2" [ref=e829] [cursor=pointer]:
+                  - generic [ref=e830]: Passed
+                  - emphasis [ref=e831]: "2"
+                - button "Failed 1" [ref=e832] [cursor=pointer]:
+                  - generic [ref=e833]: Failed
+                  - emphasis [ref=e834]: "1"
+                - button "Blocked 1" [ref=e835] [cursor=pointer]:
+                  - generic [ref=e836]: Blocked
+                  - emphasis [ref=e837]: "1"
+            - textbox "Filter by run ID, asset, or scenario" [ref=e839]
+            - table [ref=e841]:
+              - rowgroup [ref=e842]:
+                - row "Run Target Scenario Severity Progress Status" [ref=e843]:
+                  - columnheader "Run" [ref=e844]
+                  - columnheader "Target" [ref=e845]
+                  - columnheader "Scenario" [ref=e846]
+                  - columnheader "Severity" [ref=e847]
+                  - columnheader "Progress" [ref=e848]
+                  - columnheader "Status" [ref=e849]
+                  - columnheader [ref=e850]
+              - rowgroup [ref=e851]:
+                - row "RUN-8821 orders-api / prod-us-east Credential harvesting chain critical Step 4 of 7 running Details" [ref=e852]:
+                  - cell "RUN-8821" [ref=e853]:
+                    - strong [ref=e854]: RUN-8821
+                  - cell "orders-api / prod-us-east" [ref=e855]
+                  - cell "Credential harvesting chain" [ref=e856]
+                  - cell "critical" [ref=e857]:
+                    - generic [ref=e858]: critical
+                  - cell "Step 4 of 7" [ref=e859]:
+                    - generic [ref=e860]: Step 4 of 7
+                  - cell "running" [ref=e861]:
+                    - generic [ref=e862]: running
+                  - cell "Details" [ref=e863]:
+                    - button "Details" [ref=e864] [cursor=pointer]:
+                      - text: Details
+                      - img [ref=e865]
+                - row "RUN-8820 checkout-web / eu-west Session fixation replay medium Completed passed Details" [ref=e867]:
+                  - cell "RUN-8820" [ref=e868]:
+                    - strong [ref=e869]: RUN-8820
+                  - cell "checkout-web / eu-west" [ref=e870]
+                  - cell "Session fixation replay" [ref=e871]
+                  - cell "medium" [ref=e872]:
+                    - generic [ref=e873]: medium
+                  - cell "Completed" [ref=e874]:
+                    - generic [ref=e875]: Completed
+                  - cell "passed" [ref=e876]:
+                    - generic [ref=e877]: passed
+                  - cell "Details" [ref=e878]:
+                    - button "Details" [ref=e879] [cursor=pointer]:
+                      - text: Details
+                      - img [ref=e880]
+                - row "RUN-8819 auth-service / prod-us-east JWT tampering exploit critical Failed at step 5 failed Details" [ref=e882]:
+                  - cell "RUN-8819" [ref=e883]:
+                    - strong [ref=e884]: RUN-8819
+                  - cell "auth-service / prod-us-east" [ref=e885]
+                  - cell "JWT tampering exploit" [ref=e886]
+                  - cell "critical" [ref=e887]:
+                    - generic [ref=e888]: critical
+                  - cell "Failed at step 5" [ref=e889]:
+                    - generic [ref=e890]: Failed at step 5
+                  - cell "failed" [ref=e891]:
+                    - generic [ref=e892]: failed
+                  - cell "Details" [ref=e893]:
+                    - button "Details" [ref=e894] [cursor=pointer]:
+                      - text: Details
+                      - img [ref=e895]
+                - row "RUN-8818 payments-gateway / prod-us-east Pre-prod waiting on approver high Awaiting owner blocked Details" [ref=e897]:
+                  - cell "RUN-8818" [ref=e898]:
+                    - strong [ref=e899]: RUN-8818
+                  - cell "payments-gateway / prod-us-east" [ref=e900]
+                  - cell "Pre-prod waiting on approver" [ref=e901]
+                  - cell "high" [ref=e902]:
+                    - generic [ref=e903]: high
+                  - cell "Awaiting owner" [ref=e904]:
+                    - generic [ref=e905]: Awaiting owner
+                  - cell "blocked" [ref=e906]:
+                    - generic [ref=e907]: blocked
+                  - cell "Details" [ref=e908]:
+                    - button "Details" [ref=e909] [cursor=pointer]:
+                      - text: Details
+                      - img [ref=e910]
+                - row "RUN-8817 pricing-engine / staging IDOR validation low Completed passed Details" [ref=e912]:
+                  - cell "RUN-8817" [ref=e913]:
+                    - strong [ref=e914]: RUN-8817
+                  - cell "pricing-engine / staging" [ref=e915]
+                  - cell "IDOR validation" [ref=e916]
+                  - cell "low" [ref=e917]:
+                    - generic [ref=e918]: low
+                  - cell "Completed" [ref=e919]:
+                    - generic [ref=e920]: Completed
+                  - cell "passed" [ref=e921]:
+                    - generic [ref=e922]: passed
+                  - cell "Details" [ref=e923]:
+                    - button "Details" [ref=e924] [cursor=pointer]:
+                      - text: Details
+                      - img [ref=e925]
+          - complementary [ref=e927]:
+            - generic [ref=e929]:
+              - heading "Owner routing" [level=3] [ref=e930]
+              - paragraph [ref=e931]: Who is picking up the pager when things break
+            - list [ref=e932]:
+              - listitem [ref=e933]:
+                - generic [ref=e934]:
+                  - strong [ref=e935]: Platform Security
+                  - text: Zeke A., Kofi M.
+                - generic [ref=e936]:
+                  - emphasis [ref=e937]: 3 active
+                  - generic [ref=e938]: on-call
+              - listitem [ref=e939]:
+                - generic [ref=e940]:
+                  - strong [ref=e941]: Identity
+                  - text: Priya R.
+                - generic [ref=e942]:
+                  - emphasis [ref=e943]: 2 active
+                  - generic [ref=e944]: on-call
+              - listitem [ref=e945]:
+                - generic [ref=e946]:
+                  - strong [ref=e947]: Payments Risk
+                  - text: Escalation
+                - generic [ref=e948]:
+                  - emphasis [ref=e949]: 1 active
+                  - generic [ref=e950]: escalating
+              - listitem [ref=e951]:
+                - generic [ref=e952]:
+                  - strong [ref=e953]: Detection Eng
+                  - text: Tolu O., Linh D.
+                - generic [ref=e954]:
+                  - emphasis [ref=e955]: 4 active
+                  - generic [ref=e956]: on-call

@@ -1,0 +1,327 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Application & Supply Chain" [ref=e92] [cursor=pointer]
+          - button "All Signals" [ref=e93] [cursor=pointer]
+          - button "Asset Coverage" [ref=e94] [cursor=pointer]
+          - button "Discovery Runs" [ref=e95] [cursor=pointer]
+          - button "Integrations" [ref=e96] [cursor=pointer]
+          - button "BYOS · Ingest History" [ref=e97] [cursor=pointer]
+          - button "Asset Inventory" [ref=e98] [cursor=pointer]
+      - generic [ref=e99]:
+        - button "Monitor (Genesis)" [ref=e100] [cursor=pointer]:
+          - generic [ref=e101]: Monitor (Genesis)
+          - img [ref=e102]
+        - generic [ref=e104]: Genesis
+      - generic [ref=e105]:
+        - button "Decide" [ref=e106] [cursor=pointer]:
+          - generic [ref=e107]: Decide
+          - img [ref=e108]
+        - generic [ref=e110]: Decisions
+      - generic [ref=e111]:
+        - button "Codefabrics" [ref=e112] [cursor=pointer]:
+          - generic [ref=e113]: Codefabrics
+          - img [ref=e114]
+        - generic [ref=e116]: Governance
+      - generic [ref=e117]:
+        - button "Report" [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]: Report
+          - img [ref=e120]
+        - generic [ref=e122]: Exports
+      - button "Account" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Account
+        - img [ref=e126]
+      - button "Notifications" [ref=e129] [cursor=pointer]:
+        - generic [ref=e130]: Notifications
+        - img [ref=e131]
+      - generic [ref=e133]:
+        - generic [ref=e134]: Logout
+        - button "Log out" [ref=e135] [cursor=pointer]:
+          - img [ref=e136]
+          - generic [ref=e138]: Log out
+      - button "Explore" [ref=e139] [cursor=pointer]:
+        - generic [ref=e140]: Explore
+        - img [ref=e141]
+  - generic [ref=e143]:
+    - banner [ref=e144]:
+      - generic [ref=e150]:
+        - img [ref=e151]
+        - textbox "Search" [ref=e154]:
+          - /placeholder: Search workspace...
+      - generic [ref=e155]:
+        - button "Hay AI" [ref=e157] [cursor=pointer]:
+          - img [ref=e158]
+          - generic [ref=e162]: Hay AI
+        - button "Notifications" [ref=e164] [cursor=pointer]:
+          - img [ref=e165]
+        - button "Account avatar Hayrok Inc." [ref=e170] [cursor=pointer]:
+          - generic [ref=e171]:
+            - img "Account avatar" [ref=e172]
+            - generic [ref=e173]: Hayrok Inc.
+          - img [ref=e174]
+    - generic [ref=e177]:
+      - button "Home" [ref=e178] [cursor=pointer]:
+        - img [ref=e179]
+      - generic [ref=e181]:
+        - img [ref=e182]
+        - generic [ref=e626]: Detect
+      - generic [ref=e184]:
+        - img [ref=e185]
+        - generic [ref=e627]: Exposure Signals
+      - generic [ref=e187]:
+        - img [ref=e188]
+        - generic [ref=e628]: Application and Supply Chain
+      - generic [ref=e190]:
+        - img [ref=e191]
+        - generic [ref=e629]: Results
+    - main [ref=e193]:
+      - generic [ref=e194]:
+        - heading "Application & Supply Chain Findings" [level=1] [ref=e195]
+        - button "Export Data" [ref=e196] [cursor=pointer]:
+          - img [ref=e197]
+          - generic [ref=e200]: Export Data
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - img [ref=e204]
+          - generic [ref=e207]:
+            - text: "Total:"
+            - strong [ref=e208]: "184"
+        - generic [ref=e209]:
+          - img [ref=e211]
+          - generic [ref=e214]:
+            - text: "Critical/High:"
+            - strong [ref=e215]: "78"
+        - generic [ref=e216]:
+          - img [ref=e218]
+          - generic [ref=e221]:
+            - text: "Likely Exploitable:"
+            - strong [ref=e222]: "41"
+        - generic [ref=e223]:
+          - img [ref=e225]
+          - generic [ref=e229]:
+            - text: "New:"
+            - strong [ref=e230]: "11"
+        - generic [ref=e231]:
+          - img [ref=e233]
+          - generic [ref=e235]:
+            - text: "Validation Candidates:"
+            - strong [ref=e236]: "6"
+      - generic [ref=e237]:
+        - tablist [ref=e238]:
+          - tab "SCA" [ref=e239] [cursor=pointer]
+          - tab "IaC" [ref=e240] [cursor=pointer]
+          - tab "Secrets" [selected] [ref=e241] [cursor=pointer]
+          - tab "Containers & Images" [ref=e242] [cursor=pointer]
+          - tab "AI/ML/LLM" [ref=e243] [cursor=pointer]
+        - button "View Insights" [ref=e244] [cursor=pointer]
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - img [ref=e247]
+          - textbox "Search secret, repo, or file..." [ref=e889]
+        - generic [ref=e251]:
+          - button "Repo" [ref=e253] [cursor=pointer]:
+            - generic [ref=e254]: Repo
+            - img [ref=e255]
+          - button "Env" [ref=e258] [cursor=pointer]:
+            - generic [ref=e259]: Env
+            - img [ref=e260]
+          - button "Severity (2) Clear Severity" [ref=e263] [cursor=pointer]:
+            - generic [ref=e264]: Severity (2)
+            - button "Clear Severity" [ref=e265]:
+              - img [ref=e266]
+          - button "Confidence" [ref=e269] [cursor=pointer]:
+            - generic [ref=e270]: Confidence
+            - img [ref=e271]
+          - button "Status" [ref=e274] [cursor=pointer]:
+            - generic [ref=e275]: Status
+            - img [ref=e276]
+          - button "Fix Available" [ref=e279] [cursor=pointer]:
+            - generic [ref=e280]: Fix Available
+            - img [ref=e281]
+          - button "Clear All" [ref=e284] [cursor=pointer]
+      - generic [ref=e285]:
+        - table [ref=e287]:
+          - rowgroup [ref=e288]:
+            - row "Select all Finding Type Leak Window Exposure Severity Confidence Status row actions" [ref=e890]:
+              - columnheader "Select all" [ref=e290]:
+                - checkbox "Select all" [ref=e291] [cursor=pointer]
+              - columnheader "Finding" [ref=e292]
+              - columnheader "Type" [ref=e891]
+              - columnheader "Leak Window" [ref=e892]
+              - columnheader "Exposure" [ref=e893]
+              - columnheader "Severity" [ref=e298]
+              - columnheader "Confidence" [ref=e299]
+              - columnheader "Status" [ref=e300]
+              - columnheader "row actions" [ref=e301]
+          - rowgroup [ref=e302]:
+            - row "Select HAY-SEC-1 AWS access key committed to main payments-gateway • prod AWS Key .circleci/config.yml 41% Public Critical 98% Open Actions for HAY-SEC-1" [ref=e894]:
+              - cell "Select HAY-SEC-1" [ref=e895]:
+                - checkbox "Select HAY-SEC-1" [ref=e896] [cursor=pointer]
+              - cell "AWS access key committed to main payments-gateway • prod" [ref=e897]:
+                - generic [ref=e898]:
+                  - strong [ref=e899]: AWS access key committed to main
+                  - generic [ref=e900]: payments-gateway • prod
+              - cell "AWS Key .circleci/config.yml" [ref=e901]:
+                - generic [ref=e902]:
+                  - strong [ref=e903]: AWS Key
+                  - generic [ref=e904]: .circleci/config.yml
+              - cell "41%" [ref=e905]:
+                - generic [ref=e906]: 41%
+              - cell "Public" [ref=e907]:
+                - generic [ref=e908]: Public
+              - cell "Critical" [ref=e910]:
+                - generic [ref=e911]: Critical
+              - cell "98%" [ref=e912]:
+                - emphasis [ref=e915]: 98%
+              - cell "Open" [ref=e916]:
+                - generic [ref=e919]: Open
+              - cell "Actions for HAY-SEC-1" [ref=e920]:
+                - button "Actions for HAY-SEC-1" [ref=e921] [cursor=pointer]:
+                  - img [ref=e922]
+            - row "Select HAY-SEC-2 Stripe live secret in env sample orders-api • prod Stripe Key .env.sample 2% Public Critical 96% In Progress Actions for HAY-SEC-2" [ref=e926]:
+              - cell "Select HAY-SEC-2" [ref=e927]:
+                - checkbox "Select HAY-SEC-2" [ref=e928] [cursor=pointer]
+              - cell "Stripe live secret in env sample orders-api • prod" [ref=e929]:
+                - generic [ref=e930]:
+                  - strong [ref=e931]: Stripe live secret in env sample
+                  - generic [ref=e932]: orders-api • prod
+              - cell "Stripe Key .env.sample" [ref=e933]:
+                - generic [ref=e934]:
+                  - strong [ref=e935]: Stripe Key
+                  - generic [ref=e936]: .env.sample
+              - cell "2%" [ref=e937]:
+                - generic [ref=e938]: 2%
+              - cell "Public" [ref=e939]:
+                - generic [ref=e940]: Public
+              - cell "Critical" [ref=e942]:
+                - generic [ref=e943]: Critical
+              - cell "96%" [ref=e944]:
+                - emphasis [ref=e947]: 96%
+              - cell "In Progress" [ref=e948]:
+                - generic [ref=e951]: In Progress
+              - cell "Actions for HAY-SEC-2" [ref=e952]:
+                - button "Actions for HAY-SEC-2" [ref=e953] [cursor=pointer]:
+                  - img [ref=e954]
+            - row "Select HAY-SEC-3 Database connection string in docker-compose identity-broker • prod Database URL docker-compose.prod.yml 6% Private High 82% Open Actions for HAY-SEC-3" [ref=e958]:
+              - cell "Select HAY-SEC-3" [ref=e959]:
+                - checkbox "Select HAY-SEC-3" [ref=e960] [cursor=pointer]
+              - cell "Database connection string in docker-compose identity-broker • prod" [ref=e961]:
+                - generic [ref=e962]:
+                  - strong [ref=e963]: Database connection string in docker-compose
+                  - generic [ref=e964]: identity-broker • prod
+              - cell "Database URL docker-compose.prod.yml" [ref=e965]:
+                - generic [ref=e966]:
+                  - strong [ref=e967]: Database URL
+                  - generic [ref=e968]: docker-compose.prod.yml
+              - cell "6%" [ref=e969]:
+                - generic [ref=e970]: 6%
+              - cell "Private" [ref=e971]:
+                - generic [ref=e972]: Private
+              - cell "High" [ref=e974]:
+                - generic [ref=e975]: High
+              - cell "82%" [ref=e976]:
+                - emphasis [ref=e979]: 82%
+              - cell "Open" [ref=e980]:
+                - generic [ref=e983]: Open
+              - cell "Actions for HAY-SEC-3" [ref=e984]:
+                - button "Actions for HAY-SEC-3" [ref=e985] [cursor=pointer]:
+                  - img [ref=e986]
+            - row "Select HAY-SEC-4 GitHub fine-grained PAT in README checkout-web • prod GitHub Token README.md 18% Public High 68% Open Actions for HAY-SEC-4" [ref=e990]:
+              - cell "Select HAY-SEC-4" [ref=e991]:
+                - checkbox "Select HAY-SEC-4" [ref=e992] [cursor=pointer]
+              - cell "GitHub fine-grained PAT in README checkout-web • prod" [ref=e993]:
+                - generic [ref=e994]:
+                  - strong [ref=e995]: GitHub fine-grained PAT in README
+                  - generic [ref=e996]: checkout-web • prod
+              - cell "GitHub Token README.md" [ref=e997]:
+                - generic [ref=e998]:
+                  - strong [ref=e999]: GitHub Token
+                  - generic [ref=e1000]: README.md
+              - cell "18%" [ref=e1001]:
+                - generic [ref=e1002]: 18%
+              - cell "Public" [ref=e1003]:
+                - generic [ref=e1004]: Public
+              - cell "High" [ref=e1006]:
+                - generic [ref=e1007]: High
+              - cell "68%" [ref=e1008]:
+                - emphasis [ref=e1011]: 68%
+              - cell "Open" [ref=e1012]:
+                - generic [ref=e1015]: Open
+              - cell "Actions for HAY-SEC-4" [ref=e1016]:
+                - button "Actions for HAY-SEC-4" [ref=e1017] [cursor=pointer]:
+                  - img [ref=e1018]
+        - generic [ref=e613]:
+          - generic [ref=e614]: Showing 1-10 of 184 findings
+          - generic [ref=e615]:
+            - button "Previous page" [disabled] [ref=e616]:
+              - img [ref=e617]
+            - button "1" [ref=e619] [cursor=pointer]
+            - button "2" [ref=e620] [cursor=pointer]
+            - generic [ref=e621]: …
+            - button "19" [ref=e1022] [cursor=pointer]
+            - button "Next page" [ref=e623] [cursor=pointer]:
+              - img [ref=e624]

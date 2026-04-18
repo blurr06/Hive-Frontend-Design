@@ -1,0 +1,253 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay Assist" [ref=e148] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay Assist
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Account
+      - img [ref=e733]
+      - generic [ref=e735]: Profile
+    - main [ref=e1244]:
+      - generic [ref=e1245]:
+        - generic [ref=e1246]:
+          - generic [ref=e1247]:
+            - img [ref=e1248]
+            - generic [ref=e1251]: Account
+          - heading "Profile" [level=1] [ref=e1252]
+          - paragraph [ref=e1253]: Your identity, notification preferences, and active sessions across every device.
+        - button "Save changes" [ref=e1255] [cursor=pointer]:
+          - img [ref=e1256]
+          - generic [ref=e1259]: Save changes
+      - generic [ref=e1261]:
+        - article [ref=e1262]:
+          - generic [ref=e1264]:
+            - heading "Identity" [level=3] [ref=e1265]
+            - paragraph [ref=e1266]: Shown across decisions, approvals, and reports
+          - generic [ref=e1267]:
+            - generic [ref=e1268]: EI
+            - generic [ref=e1269]:
+              - generic [ref=e1270]:
+                - generic [ref=e1271]: Full name
+                - textbox "Full name" [ref=e1272]: Ebuka Igwegbe
+              - generic [ref=e1273]:
+                - generic [ref=e1274]: Title
+                - textbox "Title" [ref=e1275]: Head of Platform Security
+              - generic [ref=e1276]:
+                - generic [ref=e1277]: Email
+                - textbox "Email" [ref=e1278]: ebuka@hayrok.com
+          - generic [ref=e1279]:
+            - generic [ref=e1280]:
+              - img [ref=e1281]
+              - text: Managed via SSO · Okta
+            - button "Open SSO" [ref=e1284] [cursor=pointer]:
+              - text: Open SSO
+              - img [ref=e1285]
+        - article [ref=e1287]:
+          - generic [ref=e1289]:
+            - heading "Security" [level=3] [ref=e1290]
+            - paragraph [ref=e1291]: Hardware keys, MFA, and recent events
+          - list [ref=e1292]:
+            - listitem [ref=e1293]:
+              - generic [ref=e1294]:
+                - strong [ref=e1295]: Hardware MFA
+                - generic [ref=e1296]: YubiKey 5C NFC · enrolled 2025-08-12
+              - generic [ref=e1297]: active
+            - listitem [ref=e1298]:
+              - generic [ref=e1299]:
+                - strong [ref=e1300]: Backup codes
+                - generic [ref=e1301]: 6 of 10 codes remaining
+              - button "Regenerate" [ref=e1302] [cursor=pointer]:
+                - text: Regenerate
+                - img [ref=e1303]
+            - listitem [ref=e1305]:
+              - generic [ref=e1306]:
+                - strong [ref=e1307]: Recent sign-ins
+                - generic [ref=e1308]: 3 devices · 0 anomalies detected
+              - button "View log" [ref=e1309] [cursor=pointer]:
+                - text: View log
+                - img [ref=e1310]
+        - article [ref=e1312]:
+          - generic [ref=e1314]:
+            - heading "Active sessions" [level=3] [ref=e1315]
+            - paragraph [ref=e1316]: Sign out of any device remotely
+          - list [ref=e1317]:
+            - listitem [ref=e1318]:
+              - generic [ref=e1319]:
+                - strong [ref=e1320]:
+                  - text: Macbook Pro · Chrome 124
+                  - generic [ref=e1321]: this device
+                - generic [ref=e1322]: New York, US · 74.96.214.11
+              - generic [ref=e1323]: now
+            - listitem [ref=e1324]:
+              - generic [ref=e1325]:
+                - strong [ref=e1326]: iPhone 15 · Hayrok app
+                - generic [ref=e1327]: New York, US · 74.96.214.11
+              - generic [ref=e1328]: 28m ago
+              - button "Sign out" [ref=e1329] [cursor=pointer]
+            - listitem [ref=e1330]:
+              - generic [ref=e1331]:
+                - strong [ref=e1332]: Windows · Edge 123
+                - generic [ref=e1333]: Lagos, NG · 197.210.84.22
+              - generic [ref=e1334]: 2d ago
+              - button "Sign out" [ref=e1335] [cursor=pointer]
+        - article [ref=e1336]:
+          - generic [ref=e1338]:
+            - heading "Notification preferences" [level=3] [ref=e1339]
+            - paragraph [ref=e1340]: Same surface you get from the bell in the top bar
+          - list [ref=e1341]:
+            - listitem [ref=e1342]:
+              - generic [ref=e1343]:
+                - strong [ref=e1344]: Weekly posture digest
+                - generic [ref=e1345]: Monday AM summary of drift, decisions, and posture score.
+              - generic [ref=e1346]:
+                - generic [ref=e1347]: email
+                - button [pressed] [ref=e1348] [cursor=pointer]
+            - listitem [ref=e1350]:
+              - generic [ref=e1351]:
+                - strong [ref=e1352]: Critical findings
+                - generic [ref=e1353]: Every validated critical finding — immediately.
+              - generic [ref=e1354]:
+                - generic [ref=e1355]: push + email
+                - button [pressed] [ref=e1356] [cursor=pointer]
+            - listitem [ref=e1358]:
+              - generic [ref=e1359]:
+                - strong [ref=e1360]: Approval requests
+                - generic [ref=e1361]: When you are the named approver.
+              - generic [ref=e1362]:
+                - generic [ref=e1363]: push
+                - button [pressed] [ref=e1364] [cursor=pointer]
+            - listitem [ref=e1366]:
+              - generic [ref=e1367]:
+                - strong [ref=e1368]: Hay Assist summaries
+                - generic [ref=e1369]: When Hay produces an auto-drafted report.
+              - generic [ref=e1370]:
+                - generic [ref=e1371]: email
+                - button [ref=e1372] [cursor=pointer]
+            - listitem [ref=e1374]:
+              - generic [ref=e1375]:
+                - strong [ref=e1376]: Mentions & comments
+                - generic [ref=e1377]: When someone tags you on a decision or finding.
+              - generic [ref=e1378]:
+                - generic [ref=e1379]: in-app
+                - button [pressed] [ref=e1380] [cursor=pointer]
+          - button "Notification history" [ref=e1383] [cursor=pointer]:
+            - text: Notification history
+            - img [ref=e1384]

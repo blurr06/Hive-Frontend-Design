@@ -1,0 +1,555 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay Assist" [ref=e148] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay Assist
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Home
+    - main [ref=e175]:
+      - generic [ref=e176]:
+        - generic [ref=e177]:
+          - generic [ref=e180]: Monitor (Genesis)
+          - heading "Risk Intelligence Platform" [level=1] [ref=e181]
+          - paragraph [ref=e182]: Unified view of exposure, validation, remediation, and control posture across your production estate.
+        - generic [ref=e183]:
+          - button "Last 24 hours" [ref=e184] [cursor=pointer]:
+            - img [ref=e185]
+            - generic [ref=e188]: Last 24 hours
+          - button "Open Exposure Summary" [ref=e189] [cursor=pointer]:
+            - generic [ref=e190]: Open Exposure Summary
+            - img [ref=e191]
+          - button "Export Report" [ref=e193] [cursor=pointer]:
+            - img [ref=e194]
+            - generic [ref=e197]: Export Report
+      - generic [ref=e198]:
+        - article [ref=e199]:
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - heading "Overall Exposure Posture" [level=3] [ref=e202]
+              - paragraph [ref=e203]: Aggregated across Genesis + Codefabrics
+            - generic [ref=e204]: Critical
+          - generic [ref=e205]:
+            - generic [ref=e206]:
+              - img [ref=e208]
+              - generic [ref=e212]:
+                - strong [ref=e213]: "720"
+                - generic [ref=e214]: / 850
+            - generic [ref=e215]:
+              - generic [ref=e216]:
+                - generic [ref=e217]: Δ 7 days
+                - strong [ref=e218]:
+                  - img [ref=e219]
+                  - text: +5.2%
+              - generic [ref=e222]:
+                - generic [ref=e223]: Active paths
+                - strong [ref=e224]: 3 critical
+              - generic [ref=e225]:
+                - generic [ref=e226]: Next review
+                - strong [ref=e227]: Today 18:00
+          - button "Open full Exposure Summary" [ref=e229] [cursor=pointer]:
+            - generic [ref=e230]: Open full Exposure Summary
+            - img [ref=e231]
+        - article [ref=e233]:
+          - generic [ref=e234]:
+            - generic [ref=e235]:
+              - heading "Validated Findings" [level=3] [ref=e236]
+              - paragraph [ref=e237]: By severity • last 7 days
+            - button "Filter" [ref=e238] [cursor=pointer]:
+              - img [ref=e239]
+          - generic [ref=e243]:
+            - button "Critical 8 +2 this week" [ref=e244] [cursor=pointer]:
+              - generic [ref=e245]: Critical
+              - strong [ref=e246]: "8"
+              - generic [ref=e247]: +2 this week
+            - button "High 14 -3 this week" [ref=e248] [cursor=pointer]:
+              - generic [ref=e249]: High
+              - strong [ref=e250]: "14"
+              - generic [ref=e251]: "-3 this week"
+            - button "Medium 42 +5 this week" [ref=e252] [cursor=pointer]:
+              - generic [ref=e253]: Medium
+              - strong [ref=e254]: "42"
+              - generic [ref=e255]: +5 this week
+            - button "Low 156 +12 this week" [ref=e256] [cursor=pointer]:
+              - generic [ref=e257]: Low
+              - strong [ref=e258]: "156"
+              - generic [ref=e259]: +12 this week
+          - generic [ref=e260]:
+            - generic [ref=e261]: 220 total validated • 18 revalidated today
+            - button "See all findings" [ref=e262] [cursor=pointer]:
+              - generic [ref=e263]: See all findings
+              - img [ref=e264]
+        - article [ref=e266]:
+          - generic [ref=e268]:
+            - heading "Surface Breakdown" [level=3] [ref=e269]
+            - paragraph [ref=e270]: Distribution by validated attack surface
+          - generic [ref=e271]:
+            - img "Surface breakdown" [ref=e273]:
+              - generic [ref=e279]: 100%
+              - generic [ref=e280]: of surface
+            - list [ref=e281]:
+              - listitem [ref=e282]:
+                - button "Web Applications 35%" [ref=e283] [cursor=pointer]:
+                  - generic [ref=e285]: Web Applications
+                  - strong [ref=e286]: 35%
+              - listitem [ref=e287]:
+                - button "APIs 25%" [ref=e288] [cursor=pointer]:
+                  - generic [ref=e290]: APIs
+                  - strong [ref=e291]: 25%
+              - listitem [ref=e292]:
+                - button "Cloud Infrastructure 22%" [ref=e293] [cursor=pointer]:
+                  - generic [ref=e295]: Cloud Infrastructure
+                  - strong [ref=e296]: 22%
+              - listitem [ref=e297]:
+                - button "Endpoints 18%" [ref=e298] [cursor=pointer]:
+                  - generic [ref=e300]: Endpoints
+                  - strong [ref=e301]: 18%
+      - generic [ref=e302]:
+        - article [ref=e303]:
+          - generic [ref=e304]:
+            - generic [ref=e305]:
+              - heading "Live Security Validation Feed" [level=3] [ref=e306]
+              - paragraph [ref=e307]: Streaming from Genesis + Codefabrics
+            - button "All runs" [ref=e308] [cursor=pointer]:
+              - generic [ref=e309]: All runs
+              - img [ref=e310]
+          - list [ref=e312]:
+            - listitem [ref=e313]:
+              - 'button "Active Pentest Running • 00:43:21 Pentest Run: E-commerce Production Scenario 03 of 08 — probing authenticated checkout flow for privilege escalation." [ref=e314] [cursor=pointer]':
+                - img [ref=e316]
+                - generic [ref=e319]:
+                  - generic [ref=e320]:
+                    - generic [ref=e321]: Active Pentest
+                    - generic [ref=e322]: Running • 00:43:21
+                  - strong [ref=e323]: "Pentest Run: E-commerce Production"
+                  - generic [ref=e324]: Scenario 03 of 08 — probing authenticated checkout flow for privilege escalation.
+                - img [ref=e325]
+            - listitem [ref=e327]:
+              - 'button "Signal Correlation Triaged • 6 min ago SIEM Alert: Unusual Service Principal Hay linked the alert to an open validation run, auto-suppressed 4 duplicate events." [ref=e328] [cursor=pointer]':
+                - img [ref=e330]
+                - generic [ref=e332]:
+                  - generic [ref=e333]:
+                    - generic [ref=e334]: Signal Correlation
+                    - generic [ref=e335]: Triaged • 6 min ago
+                  - strong [ref=e336]: "SIEM Alert: Unusual Service Principal"
+                  - generic [ref=e337]: Hay linked the alert to an open validation run, auto-suppressed 4 duplicate events.
+                - img [ref=e338]
+            - listitem [ref=e340]:
+              - 'button "Scheduled Run Completed • 22 min ago Compliance Scan: PCI-DSS v4.0 All 247 controls evaluated. 3 exceptions auto-routed to the compliance workspace." [ref=e341] [cursor=pointer]':
+                - img [ref=e343]
+                - generic [ref=e346]:
+                  - generic [ref=e347]:
+                    - generic [ref=e348]: Scheduled Run
+                    - generic [ref=e349]: Completed • 22 min ago
+                  - strong [ref=e350]: "Compliance Scan: PCI-DSS v4.0"
+                  - generic [ref=e351]: All 247 controls evaluated. 3 exceptions auto-routed to the compliance workspace.
+                - img [ref=e352]
+            - listitem [ref=e354]:
+              - 'button "Monitor Completed • 1h ago Genesis Sync: Posture Deltas Flushed 12 new findings surfaced to Active Validation, 2 drift events queued for Approvals." [ref=e355] [cursor=pointer]':
+                - img [ref=e357]
+                - generic [ref=e361]:
+                  - generic [ref=e362]:
+                    - generic [ref=e363]: Monitor
+                    - generic [ref=e364]: Completed • 1h ago
+                  - strong [ref=e365]: "Genesis Sync: Posture Deltas Flushed"
+                  - generic [ref=e366]: 12 new findings surfaced to Active Validation, 2 drift events queued for Approvals.
+                - img [ref=e367]
+        - generic [ref=e369]:
+          - article [ref=e370]:
+            - generic [ref=e371]:
+              - generic [ref=e372]:
+                - heading "External Threat Context" [level=3] [ref=e373]
+                - paragraph [ref=e374]: Codefabrics signal intel
+              - button "More" [ref=e375] [cursor=pointer]:
+                - img [ref=e376]
+            - list [ref=e380]:
+              - listitem [ref=e381]:
+                - button "CVE-2024-3400 PAN-OS GlobalProtect — weaponized in the wild" [ref=e382] [cursor=pointer]:
+                  - img [ref=e383]
+                  - generic [ref=e386]:
+                    - strong [ref=e387]: CVE-2024-3400
+                    - generic [ref=e388]: PAN-OS GlobalProtect — weaponized in the wild
+                  - img [ref=e389]
+              - listitem [ref=e391]:
+                - button "Threat Actor • Midnight Blizzard Targeting Azure tenants with OAuth consent phishing" [ref=e392] [cursor=pointer]:
+                  - img [ref=e393]
+                  - generic [ref=e396]:
+                    - strong [ref=e397]: Threat Actor • Midnight Blizzard
+                    - generic [ref=e398]: Targeting Azure tenants with OAuth consent phishing
+                  - img [ref=e399]
+              - listitem [ref=e401]:
+                - button "Ransomware • Akira Exploiting Cisco ASA VPN with brute force clusters" [ref=e402] [cursor=pointer]:
+                  - img [ref=e403]
+                  - generic [ref=e406]:
+                    - strong [ref=e407]: Ransomware • Akira
+                    - generic [ref=e408]: Exploiting Cisco ASA VPN with brute force clusters
+                  - img [ref=e409]
+          - article [ref=e411]:
+            - generic [ref=e412]:
+              - img [ref=e414]
+              - generic [ref=e418]:
+                - strong [ref=e419]: Hay Assist
+                - generic [ref=e420]: Ask anything about this workspace
+            - generic [ref=e421]:
+              - button "Why did the Critical exposure trend up this week?" [ref=e422] [cursor=pointer]
+              - 'button "Draft a 3-slide executive brief on Pentest Run #412." [ref=e423] [cursor=pointer]'
+              - button "What is the next remediation I should approve?" [ref=e424] [cursor=pointer]
+            - generic [ref=e425]:
+              - textbox "Ask Hay Assist" [ref=e426]:
+                - /placeholder: Type your question...
+              - button "Send" [ref=e427] [cursor=pointer]:
+                - img [ref=e428]
+      - generic [ref=e430]:
+        - article [ref=e431]:
+          - generic [ref=e432]:
+            - generic [ref=e433]:
+              - heading "Asset Inventory" [level=3] [ref=e434]
+              - paragraph [ref=e435]:
+                - strong [ref=e436]: 1,248
+                - text: assets monitored •
+                - generic [ref=e437]:
+                  - img [ref=e438]
+                  - text: 12 new
+            - generic [ref=e441]:
+              - button "All" [ref=e442] [cursor=pointer]
+              - button "Critical" [ref=e443] [cursor=pointer]
+              - button "At Risk" [ref=e444] [cursor=pointer]
+              - button "New" [ref=e445] [cursor=pointer]
+          - table [ref=e447]:
+            - rowgroup [ref=e448]:
+              - row "Asset Group Severity Status Owner Last seen" [ref=e449]:
+                - columnheader "Asset" [ref=e450]
+                - columnheader "Group" [ref=e451]
+                - columnheader "Severity" [ref=e452]
+                - columnheader "Status" [ref=e453]
+                - columnheader "Owner" [ref=e454]
+                - columnheader "Last seen" [ref=e455]
+            - rowgroup [ref=e456]:
+              - row "prod-checkout-api APIs Critical Compromised payments-core 2m ago" [ref=e457] [cursor=pointer]:
+                - cell "prod-checkout-api" [ref=e458]:
+                  - generic [ref=e459]:
+                    - img [ref=e460]
+                    - generic [ref=e463]: prod-checkout-api
+                - cell "APIs" [ref=e464]
+                - cell "Critical" [ref=e465]
+                - cell "Compromised" [ref=e466]:
+                  - generic [ref=e467]: Compromised
+                - cell "payments-core" [ref=e468]
+                - cell "2m ago" [ref=e469]
+              - row "edge-gateway-01 Endpoints High At Risk platform-ops 11m ago" [ref=e470] [cursor=pointer]:
+                - cell "edge-gateway-01" [ref=e471]:
+                  - generic [ref=e472]:
+                    - img [ref=e473]
+                    - generic [ref=e476]: edge-gateway-01
+                - cell "Endpoints" [ref=e477]
+                - cell "High" [ref=e478]
+                - cell "At Risk" [ref=e479]:
+                  - generic [ref=e480]: At Risk
+                - cell "platform-ops" [ref=e481]
+                - cell "11m ago" [ref=e482]
+              - row "billing-pipeline-λ Cloud Infrastructure High Validated billing-squad 27m ago" [ref=e483] [cursor=pointer]:
+                - cell "billing-pipeline-λ" [ref=e484]:
+                  - generic [ref=e485]:
+                    - img [ref=e486]
+                    - generic [ref=e489]: billing-pipeline-λ
+                - cell "Cloud Infrastructure" [ref=e490]
+                - cell "High" [ref=e491]
+                - cell "Validated" [ref=e492]:
+                  - generic [ref=e493]: Validated
+                - cell "billing-squad" [ref=e494]
+                - cell "27m ago" [ref=e495]
+              - row "customer-portal.web Web Applications Medium Validated experience-team 1h ago" [ref=e496] [cursor=pointer]:
+                - cell "customer-portal.web" [ref=e497]:
+                  - generic [ref=e498]:
+                    - img [ref=e499]
+                    - generic [ref=e502]: customer-portal.web
+                - cell "Web Applications" [ref=e503]
+                - cell "Medium" [ref=e504]
+                - cell "Validated" [ref=e505]:
+                  - generic [ref=e506]: Validated
+                - cell "experience-team" [ref=e507]
+                - cell "1h ago" [ref=e508]
+              - row "analytics-warehouse Cloud Infrastructure Medium Healthy data-platform 2h ago" [ref=e509] [cursor=pointer]:
+                - cell "analytics-warehouse" [ref=e510]:
+                  - generic [ref=e511]:
+                    - img [ref=e512]
+                    - generic [ref=e515]: analytics-warehouse
+                - cell "Cloud Infrastructure" [ref=e516]
+                - cell "Medium" [ref=e517]
+                - cell "Healthy" [ref=e518]:
+                  - generic [ref=e519]: Healthy
+                - cell "data-platform" [ref=e520]
+                - cell "2h ago" [ref=e521]
+              - row "vendor-partner-api APIs Low Healthy integrations 3h ago" [ref=e522] [cursor=pointer]:
+                - cell "vendor-partner-api" [ref=e523]:
+                  - generic [ref=e524]:
+                    - img [ref=e525]
+                    - generic [ref=e528]: vendor-partner-api
+                - cell "APIs" [ref=e529]
+                - cell "Low" [ref=e530]
+                - cell "Healthy" [ref=e531]:
+                  - generic [ref=e532]: Healthy
+                - cell "integrations" [ref=e533]
+                - cell "3h ago" [ref=e534]
+          - button "Open Asset Inventory" [ref=e536] [cursor=pointer]:
+            - generic [ref=e537]: Open Asset Inventory
+            - img [ref=e538]
+        - article [ref=e540]:
+          - generic [ref=e541]:
+            - generic [ref=e542]:
+              - heading "Attack Surface Graph" [level=3] [ref=e543]
+              - paragraph [ref=e544]: Validated exploit paths to revenue-critical services
+            - generic [ref=e545]:
+              - button "Zoom in" [ref=e546] [cursor=pointer]:
+                - img [ref=e547]
+              - button "Zoom out" [ref=e550] [cursor=pointer]:
+                - img [ref=e551]
+              - button "Expand" [ref=e554] [cursor=pointer]:
+                - img [ref=e555]
+          - generic [ref=e557]:
+            - img "Attack surface graph" [ref=e559]:
+              - generic [ref=e581] [cursor=pointer]:
+                - generic: prod
+              - generic [ref=e583] [cursor=pointer]:
+                - generic: api
+              - generic [ref=e585] [cursor=pointer]:
+                - generic: edge
+              - generic [ref=e587] [cursor=pointer]:
+                - generic: s3
+              - generic [ref=e589] [cursor=pointer]:
+                - generic: lb
+              - generic [ref=e591] [cursor=pointer]:
+                - generic: db
+            - list [ref=e597]:
+              - listitem [ref=e598]: Validated Vulnerable
+              - listitem [ref=e600]: Asset / Service
+              - listitem [ref=e602]: Attack Path
+              - listitem [ref=e604]: Dependency
+      - generic [ref=e606]:
+        - article [ref=e607]:
+          - generic [ref=e608]:
+            - generic [ref=e609]:
+              - heading "Remediation Status" [level=3] [ref=e610]
+              - paragraph [ref=e611]: Decisions • approvals • active work
+            - button "All remediations" [ref=e612] [cursor=pointer]:
+              - generic [ref=e613]: All remediations
+              - img [ref=e614]
+          - generic [ref=e616]:
+            - button "Open 14 5 past SLA" [ref=e617] [cursor=pointer]:
+              - generic [ref=e618]: Open
+              - strong [ref=e619]: "14"
+              - generic [ref=e620]: 5 past SLA
+            - button "In Progress 5 with engineering" [ref=e621] [cursor=pointer]:
+              - generic [ref=e622]: In Progress
+              - strong [ref=e623]: "5"
+              - generic [ref=e624]: with engineering
+            - button "Closed 3 last 7 days" [ref=e625] [cursor=pointer]:
+              - generic [ref=e626]: Closed
+              - strong [ref=e627]: "3"
+              - generic [ref=e628]: last 7 days
+          - generic [ref=e629]:
+            - generic [ref=e630]:
+              - strong [ref=e631]: Top queue
+              - button "New approval" [ref=e632] [cursor=pointer]:
+                - img [ref=e633]
+                - generic [ref=e635]: New approval
+            - list [ref=e636]:
+              - listitem [ref=e637]:
+                - button "Critical Rotate exposed checkout API key payments-core • Due in 4h" [ref=e638] [cursor=pointer]:
+                  - generic [ref=e639]: Critical
+                  - generic [ref=e640]:
+                    - strong [ref=e641]: Rotate exposed checkout API key
+                    - generic [ref=e642]: payments-core • Due in 4h
+                  - img [ref=e643]
+              - listitem [ref=e645]:
+                - button "Critical Patch GlobalProtect appliances (CVE-2024-3400) platform-ops • Due in 1d" [ref=e646] [cursor=pointer]:
+                  - generic [ref=e647]: Critical
+                  - generic [ref=e648]:
+                    - strong [ref=e649]: Patch GlobalProtect appliances (CVE-2024-3400)
+                    - generic [ref=e650]: platform-ops • Due in 1d
+                  - img [ref=e651]
+              - listitem [ref=e653]:
+                - button "High Disable legacy SMBv1 share on vendor-portal integrations • Due in 2d" [ref=e654] [cursor=pointer]:
+                  - generic [ref=e655]: High
+                  - generic [ref=e656]:
+                    - strong [ref=e657]: Disable legacy SMBv1 share on vendor-portal
+                    - generic [ref=e658]: integrations • Due in 2d
+                  - img [ref=e659]
+        - article [ref=e661]:
+          - generic [ref=e662]:
+            - generic [ref=e663]:
+              - heading "Control Validation Coverage" [level=3] [ref=e664]
+              - paragraph [ref=e665]: Framework-aware control health
+            - generic [ref=e666]:
+              - button "MITRE D3FEND" [ref=e667] [cursor=pointer]
+              - button "PCI DSS" [ref=e668] [cursor=pointer]
+              - button "NIST CSF" [ref=e669] [cursor=pointer]
+          - list [ref=e670]:
+            - listitem [ref=e671]:
+              - button "Endpoint Protection All tests passed 100% Pass" [ref=e672] [cursor=pointer]:
+                - generic [ref=e673]:
+                  - img [ref=e675]
+                  - generic [ref=e678]:
+                    - strong [ref=e679]: Endpoint Protection
+                    - generic [ref=e680]: All tests passed
+                - generic [ref=e681]:
+                  - strong [ref=e682]: 100%
+                  - generic [ref=e683]:
+                    - img [ref=e684]
+                    - generic [ref=e686]: Pass
+            - listitem [ref=e687]:
+              - button "Email Filtering 2 Failed Phishing 75% Fail" [ref=e688] [cursor=pointer]:
+                - generic [ref=e689]:
+                  - img [ref=e691]
+                  - generic [ref=e694]:
+                    - strong [ref=e695]: Email Filtering
+                    - generic [ref=e696]: 2 Failed Phishing
+                - generic [ref=e697]:
+                  - strong [ref=e698]: 75%
+                  - generic [ref=e699]:
+                    - img [ref=e700]
+                    - generic [ref=e703]: Fail
+            - listitem [ref=e704]:
+              - button "Data Loss Prevention Pending rerun — Pending" [ref=e705] [cursor=pointer]:
+                - generic [ref=e706]:
+                  - img [ref=e708]
+                  - generic [ref=e711]:
+                    - strong [ref=e712]: Data Loss Prevention
+                    - generic [ref=e713]: Pending rerun
+                - generic [ref=e714]:
+                  - strong [ref=e715]: —
+                  - generic [ref=e716]:
+                    - img [ref=e717]
+                    - generic [ref=e720]: Pending
+            - listitem [ref=e721]:
+              - button "Network Segmentation Validated 1h ago 92% Pass" [ref=e722] [cursor=pointer]:
+                - generic [ref=e723]:
+                  - img [ref=e725]
+                  - generic [ref=e729]:
+                    - strong [ref=e730]: Network Segmentation
+                    - generic [ref=e731]: Validated 1h ago
+                - generic [ref=e732]:
+                  - strong [ref=e733]: 92%
+                  - generic [ref=e734]:
+                    - img [ref=e735]
+                    - generic [ref=e737]: Pass
+          - button "Tune control mapping" [ref=e739] [cursor=pointer]:
+            - img [ref=e740]
+            - generic [ref=e743]: Tune control mapping

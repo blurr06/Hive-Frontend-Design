@@ -1,0 +1,183 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay AI" [ref=e1626] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay AI
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Decide
+      - img [ref=e1648]
+      - generic [ref=e1650]: Hay AI
+    - main [ref=e2009]:
+      - generic [ref=e2010]:
+        - generic [ref=e2011]:
+          - generic [ref=e2012]:
+            - img [ref=e2013]
+            - generic [ref=e2017]: Hay AI · Decide
+          - heading "Hay AI" [level=1] [ref=e2018]
+          - paragraph [ref=e2019]: Your co-pilot for risk decisions — grounded in your posture, your scenarios, and your policies.
+        - button "New thread" [ref=e2021] [cursor=pointer]:
+          - img [ref=e2022]
+          - generic [ref=e2026]: New thread
+      - generic [ref=e2028]:
+        - article [ref=e2029]:
+          - generic [ref=e2031]:
+            - heading "Conversation" [level=3] [ref=e2032]
+            - paragraph [ref=e2033]: Every response cites findings and controls
+          - list [ref=e2034]:
+            - listitem [ref=e2035]:
+              - generic [ref=e2036]:
+                - strong [ref=e2037]: You
+                - generic [ref=e2038]: 1m ago
+              - paragraph [ref=e2039]: Show me the top 3 exposures I should fix first this week and why.
+            - listitem [ref=e2040]:
+              - generic [ref=e2041]:
+                - strong [ref=e2042]: Hay AI
+                - generic [ref=e2043]: just now
+              - paragraph [ref=e2044]: "Based on today’s validations, the ranked list is: 1) JWT replay on auth-service — critical, internet-exposed, 4 validation failures in 48h. 2) Public ACL on analytics-exports — auto-reverts keep reapplying; suggests a Terraform drift source. 3) Webhook forgery on payments-gateway — partner-exposed with HMAC rotation paused. Each one has an owner and an ETA in Remediation Management."
+          - generic [ref=e2045]:
+            - textbox "Ask about any posture, scenario, or decision…" [ref=e2046]
+            - button "Send" [ref=e2047] [cursor=pointer]:
+              - generic [ref=e2048]: Send
+              - img [ref=e2049]
+        - complementary [ref=e2051]:
+          - generic [ref=e2053]:
+            - heading "Suggested prompts" [level=3] [ref=e2054]
+            - paragraph [ref=e2055]: Built from today’s posture signal
+          - list [ref=e2056]:
+            - listitem [ref=e2057]:
+              - button "Draft a risk acceptance letter for DEC-2213" [ref=e2058] [cursor=pointer]:
+                - img [ref=e2059]
+                - generic [ref=e2063]: Draft a risk acceptance letter for DEC-2213
+            - listitem [ref=e2064]:
+              - button "Summarize the payments freeze window policy" [ref=e2065] [cursor=pointer]:
+                - img [ref=e2066]
+                - generic [ref=e2070]: Summarize the payments freeze window policy
+            - listitem [ref=e2071]:
+              - button "Build a MITRE-mapped scenario for JWT replay" [ref=e2072] [cursor=pointer]:
+                - img [ref=e2073]
+                - generic [ref=e2077]: Build a MITRE-mapped scenario for JWT replay
+            - listitem [ref=e2078]:
+              - button "What would auto-mitigating libwebp upgrade cost in engineer time?" [ref=e2079] [cursor=pointer]:
+                - img [ref=e2080]
+                - generic [ref=e2084]: What would auto-mitigating libwebp upgrade cost in engineer time?
+          - generic [ref=e2085]:
+            - img [ref=e2086]
+            - generic [ref=e2089]: Assistant output is evidence-linked but always reviewer-approved before it changes state.

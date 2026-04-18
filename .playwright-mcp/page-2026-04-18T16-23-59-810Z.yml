@@ -1,0 +1,335 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Application & Supply Chain" [ref=e92] [cursor=pointer]
+          - button "All Signals" [ref=e93] [cursor=pointer]
+          - button "Asset Coverage" [ref=e94] [cursor=pointer]
+          - button "Discovery Runs" [ref=e95] [cursor=pointer]
+          - button "Integrations" [ref=e96] [cursor=pointer]
+          - button "BYOS · Ingest History" [ref=e97] [cursor=pointer]
+          - button "Asset Inventory" [ref=e98] [cursor=pointer]
+      - generic [ref=e99]:
+        - button "Monitor (Genesis)" [ref=e100] [cursor=pointer]:
+          - generic [ref=e101]: Monitor (Genesis)
+          - img [ref=e102]
+        - generic [ref=e104]: Genesis
+      - generic [ref=e105]:
+        - button "Decide" [ref=e106] [cursor=pointer]:
+          - generic [ref=e107]: Decide
+          - img [ref=e108]
+        - generic [ref=e110]: Decisions
+      - generic [ref=e111]:
+        - button "Codefabrics" [ref=e112] [cursor=pointer]:
+          - generic [ref=e113]: Codefabrics
+          - img [ref=e114]
+        - generic [ref=e116]: Governance
+      - generic [ref=e117]:
+        - button "Report" [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]: Report
+          - img [ref=e120]
+        - generic [ref=e122]: Exports
+      - button "Account" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Account
+        - img [ref=e126]
+      - button "Notifications" [ref=e129] [cursor=pointer]:
+        - generic [ref=e130]: Notifications
+        - img [ref=e131]
+      - generic [ref=e133]:
+        - generic [ref=e134]: Logout
+        - button "Log out" [ref=e135] [cursor=pointer]:
+          - img [ref=e136]
+          - generic [ref=e138]: Log out
+      - button "Explore" [ref=e139] [cursor=pointer]:
+        - generic [ref=e140]: Explore
+        - img [ref=e141]
+  - generic [ref=e143]:
+    - banner [ref=e144]:
+      - generic [ref=e150]:
+        - img [ref=e151]
+        - textbox "Search" [ref=e154]:
+          - /placeholder: Search workspace...
+      - generic [ref=e155]:
+        - button "Hay AI" [ref=e157] [cursor=pointer]:
+          - img [ref=e158]
+          - generic [ref=e162]: Hay AI
+        - button "Notifications" [ref=e164] [cursor=pointer]:
+          - img [ref=e165]
+        - button "Account avatar Hayrok Inc." [ref=e170] [cursor=pointer]:
+          - generic [ref=e171]:
+            - img "Account avatar" [ref=e172]
+            - generic [ref=e173]: Hayrok Inc.
+          - img [ref=e174]
+    - generic [ref=e177]:
+      - button "Home" [ref=e178] [cursor=pointer]:
+        - img [ref=e179]
+      - generic [ref=e181]:
+        - img [ref=e182]
+        - generic [ref=e626]: Detect
+      - generic [ref=e184]:
+        - img [ref=e185]
+        - generic [ref=e627]: Exposure Signals
+      - generic [ref=e187]:
+        - img [ref=e188]
+        - generic [ref=e628]: Application and Supply Chain
+      - generic [ref=e190]:
+        - img [ref=e191]
+        - generic [ref=e629]: Results
+    - main [ref=e193]:
+      - generic [ref=e194]:
+        - heading "Application & Supply Chain Findings" [level=1] [ref=e195]
+        - button "Export Data" [ref=e196] [cursor=pointer]:
+          - img [ref=e197]
+          - generic [ref=e200]: Export Data
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - img [ref=e204]
+          - generic [ref=e207]:
+            - text: "Total:"
+            - strong [ref=e208]: "96"
+        - generic [ref=e209]:
+          - img [ref=e211]
+          - generic [ref=e214]:
+            - text: "Critical/High:"
+            - strong [ref=e215]: "34"
+        - generic [ref=e216]:
+          - img [ref=e218]
+          - generic [ref=e221]:
+            - text: "Likely Exploitable:"
+            - strong [ref=e222]: "12"
+        - generic [ref=e223]:
+          - img [ref=e225]
+          - generic [ref=e229]:
+            - text: "New:"
+            - strong [ref=e230]: "6"
+        - generic [ref=e231]:
+          - img [ref=e233]
+          - generic [ref=e235]:
+            - text: "Validation Candidates:"
+            - strong [ref=e236]: "4"
+      - generic [ref=e237]:
+        - tablist [ref=e238]:
+          - tab "SCA" [ref=e239] [cursor=pointer]
+          - tab "IaC" [ref=e240] [cursor=pointer]
+          - tab "Secrets" [ref=e241] [cursor=pointer]
+          - tab "Containers & Images" [ref=e242] [cursor=pointer]
+          - tab "AI/ML/LLM" [selected] [ref=e243] [cursor=pointer]
+        - button "View Insights" [ref=e244] [cursor=pointer]
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - img [ref=e247]
+          - textbox "Search model, asset, or category..." [ref=e1207]
+        - generic [ref=e251]:
+          - button "Repo" [ref=e253] [cursor=pointer]:
+            - generic [ref=e254]: Repo
+            - img [ref=e255]
+          - button "Env" [ref=e258] [cursor=pointer]:
+            - generic [ref=e259]: Env
+            - img [ref=e260]
+          - button "Severity (2) Clear Severity" [ref=e263] [cursor=pointer]:
+            - generic [ref=e264]: Severity (2)
+            - button "Clear Severity" [ref=e265]:
+              - img [ref=e266]
+          - button "Confidence" [ref=e269] [cursor=pointer]:
+            - generic [ref=e270]: Confidence
+            - img [ref=e271]
+          - button "Status" [ref=e274] [cursor=pointer]:
+            - generic [ref=e275]: Status
+            - img [ref=e276]
+          - button "Fix Available" [ref=e279] [cursor=pointer]:
+            - generic [ref=e280]: Fix Available
+            - img [ref=e281]
+          - button "Clear All" [ref=e284] [cursor=pointer]
+      - generic [ref=e285]:
+        - table [ref=e287]:
+          - rowgroup [ref=e288]:
+            - row "Select all Finding Model / Asset OWASP Category Severity Confidence Status row actions" [ref=e1208]:
+              - columnheader "Select all" [ref=e290]:
+                - checkbox "Select all" [ref=e291] [cursor=pointer]
+              - columnheader "Finding" [ref=e292]
+              - columnheader "Model / Asset" [ref=e1209]
+              - columnheader "OWASP" [ref=e1210]
+              - columnheader "Category" [ref=e1211]
+              - columnheader "Severity" [ref=e298]
+              - columnheader "Confidence" [ref=e299]
+              - columnheader "Status" [ref=e300]
+              - columnheader "row actions" [ref=e301]
+          - rowgroup [ref=e302]:
+            - row "Select HAY-AIM-1 Indirect prompt injection via PDF ingestion customer-chatbot • prod hay-gpt-4o · embeddings-v3 Prompt Injection LLM01 Prompt Injection Critical 95% Open Actions for HAY-AIM-1" [ref=e1212]:
+              - cell "Select HAY-AIM-1" [ref=e1213]:
+                - checkbox "Select HAY-AIM-1" [ref=e1214] [cursor=pointer]
+              - cell "Indirect prompt injection via PDF ingestion customer-chatbot • prod" [ref=e1215]:
+                - generic [ref=e1216]:
+                  - strong [ref=e1217]: Indirect prompt injection via PDF ingestion
+                  - generic [ref=e1218]: customer-chatbot • prod
+              - cell "hay-gpt-4o · embeddings-v3 Prompt Injection" [ref=e1219]:
+                - generic [ref=e1220]:
+                  - strong [ref=e1221]: hay-gpt-4o · embeddings-v3
+                  - generic [ref=e1222]: Prompt Injection
+              - cell "LLM01" [ref=e1223]:
+                - button "LLM01" [ref=e1224] [cursor=pointer]:
+                  - generic [ref=e1225]: LLM01
+                  - img [ref=e1226]
+              - cell "Prompt Injection" [ref=e1229]:
+                - generic [ref=e1230]: Prompt Injection
+              - cell "Critical" [ref=e1232]:
+                - generic [ref=e1233]: Critical
+              - cell "95%" [ref=e1234]:
+                - emphasis [ref=e1237]: 95%
+              - cell "Open" [ref=e1238]:
+                - generic [ref=e1241]: Open
+              - cell "Actions for HAY-AIM-1" [ref=e1242]:
+                - button "Actions for HAY-AIM-1" [ref=e1243] [cursor=pointer]:
+                  - img [ref=e1244]
+            - row "Select HAY-AIM-2 Training corpus contaminated (12 poisoned docs) support-agent • prod fine-tune / support-v4 Data Poisoning LLM03 Data Poisoning High 80% In Progress Actions for HAY-AIM-2" [ref=e1248]:
+              - cell "Select HAY-AIM-2" [ref=e1249]:
+                - checkbox "Select HAY-AIM-2" [ref=e1250] [cursor=pointer]
+              - cell "Training corpus contaminated (12 poisoned docs) support-agent • prod" [ref=e1251]:
+                - generic [ref=e1252]:
+                  - strong [ref=e1253]: Training corpus contaminated (12 poisoned docs)
+                  - generic [ref=e1254]: support-agent • prod
+              - cell "fine-tune / support-v4 Data Poisoning" [ref=e1255]:
+                - generic [ref=e1256]:
+                  - strong [ref=e1257]: fine-tune / support-v4
+                  - generic [ref=e1258]: Data Poisoning
+              - cell "LLM03" [ref=e1259]:
+                - button "LLM03" [ref=e1260] [cursor=pointer]:
+                  - generic [ref=e1261]: LLM03
+                  - img [ref=e1262]
+              - cell "Data Poisoning" [ref=e1265]:
+                - generic [ref=e1266]: Data Poisoning
+              - cell "High" [ref=e1268]:
+                - generic [ref=e1269]: High
+              - cell "80%" [ref=e1270]:
+                - emphasis [ref=e1273]: 80%
+              - cell "In Progress" [ref=e1274]:
+                - generic [ref=e1277]: In Progress
+              - cell "Actions for HAY-AIM-2" [ref=e1278]:
+                - button "Actions for HAY-AIM-2" [ref=e1279] [cursor=pointer]:
+                  - img [ref=e1280]
+            - row "Select HAY-AIM-3 Model extraction via high-frequency API queries risk-copilot • prod hay-gpt-4o · prod-endpoint Model Extraction LLM04 Model Extraction High 74% Open Actions for HAY-AIM-3" [ref=e1284]:
+              - cell "Select HAY-AIM-3" [ref=e1285]:
+                - checkbox "Select HAY-AIM-3" [ref=e1286] [cursor=pointer]
+              - cell "Model extraction via high-frequency API queries risk-copilot • prod" [ref=e1287]:
+                - generic [ref=e1288]:
+                  - strong [ref=e1289]: Model extraction via high-frequency API queries
+                  - generic [ref=e1290]: risk-copilot • prod
+              - cell "hay-gpt-4o · prod-endpoint Model Extraction" [ref=e1291]:
+                - generic [ref=e1292]:
+                  - strong [ref=e1293]: hay-gpt-4o · prod-endpoint
+                  - generic [ref=e1294]: Model Extraction
+              - cell "LLM04" [ref=e1295]:
+                - button "LLM04" [ref=e1296] [cursor=pointer]:
+                  - generic [ref=e1297]: LLM04
+                  - img [ref=e1298]
+              - cell "Model Extraction" [ref=e1301]:
+                - generic [ref=e1302]: Model Extraction
+              - cell "High" [ref=e1304]:
+                - generic [ref=e1305]: High
+              - cell "74%" [ref=e1306]:
+                - emphasis [ref=e1309]: 74%
+              - cell "Open" [ref=e1310]:
+                - generic [ref=e1313]: Open
+              - cell "Actions for HAY-AIM-3" [ref=e1314]:
+                - button "Actions for HAY-AIM-3" [ref=e1315] [cursor=pointer]:
+                  - img [ref=e1316]
+            - row "Select HAY-AIM-4 Plugin loads unvalidated URL content customer-chatbot • prod plugin / browse-tool Insecure Plugin LLM07 Insecure Plugin Critical 92% Open Actions for HAY-AIM-4" [ref=e1320]:
+              - cell "Select HAY-AIM-4" [ref=e1321]:
+                - checkbox "Select HAY-AIM-4" [ref=e1322] [cursor=pointer]
+              - cell "Plugin loads unvalidated URL content customer-chatbot • prod" [ref=e1323]:
+                - generic [ref=e1324]:
+                  - strong [ref=e1325]: Plugin loads unvalidated URL content
+                  - generic [ref=e1326]: customer-chatbot • prod
+              - cell "plugin / browse-tool Insecure Plugin" [ref=e1327]:
+                - generic [ref=e1328]:
+                  - strong [ref=e1329]: plugin / browse-tool
+                  - generic [ref=e1330]: Insecure Plugin
+              - cell "LLM07" [ref=e1331]:
+                - button "LLM07" [ref=e1332] [cursor=pointer]:
+                  - generic [ref=e1333]: LLM07
+                  - img [ref=e1334]
+              - cell "Insecure Plugin" [ref=e1337]:
+                - generic [ref=e1338]: Insecure Plugin
+              - cell "Critical" [ref=e1340]:
+                - generic [ref=e1341]: Critical
+              - cell "92%" [ref=e1342]:
+                - emphasis [ref=e1345]: 92%
+              - cell "Open" [ref=e1346]:
+                - generic [ref=e1349]: Open
+              - cell "Actions for HAY-AIM-4" [ref=e1350]:
+                - button "Actions for HAY-AIM-4" [ref=e1351] [cursor=pointer]:
+                  - img [ref=e1352]
+        - generic [ref=e613]:
+          - generic [ref=e614]: Showing 1-10 of 96 findings
+          - generic [ref=e615]:
+            - button "Previous page" [disabled] [ref=e616]:
+              - img [ref=e617]
+            - button "1" [ref=e619] [cursor=pointer]
+            - button "2" [ref=e620] [cursor=pointer]
+            - generic [ref=e621]: …
+            - button "10" [ref=e1356] [cursor=pointer]
+            - button "Next page" [ref=e623] [cursor=pointer]:
+              - img [ref=e624]

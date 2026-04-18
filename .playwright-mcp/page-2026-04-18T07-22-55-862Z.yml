@@ -1,0 +1,339 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay Assist" [ref=e148] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay Assist
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Validations
+      - img [ref=e207]
+      - generic [ref=e209]: Validation Runs
+    - main [ref=e210]:
+      - generic [ref=e211]:
+        - generic [ref=e212]:
+          - generic [ref=e213]:
+            - img [ref=e214]
+            - generic [ref=e217]: Validations
+          - heading "Validation Runs" [level=1] [ref=e218]
+          - paragraph [ref=e219]: Every replay of every scenario, timestamped and owner-attributed. Re-trigger with one click — evidence is retained for 90 days.
+        - generic [ref=e220]:
+          - button "Advanced filters" [ref=e221] [cursor=pointer]:
+            - img [ref=e222]
+            - generic [ref=e224]: Advanced filters
+          - button "Export CSV" [ref=e225] [cursor=pointer]:
+            - img [ref=e226]
+            - generic [ref=e229]: Export CSV
+          - button "Run validation" [ref=e230] [cursor=pointer]:
+            - img [ref=e231]
+            - generic [ref=e233]: Run validation
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - article [ref=e236]:
+            - generic [ref=e237]:
+              - generic [ref=e238]: Runs (24h)
+              - img [ref=e239]
+            - generic [ref=e242]:
+              - strong [ref=e243]: "482"
+              - generic [ref=e244]:
+                - img [ref=e245]
+                - text: +6%
+            - paragraph [ref=e248]: rolling window
+          - article [ref=e249]:
+            - generic [ref=e250]:
+              - generic [ref=e251]: Passing
+              - img [ref=e252]
+            - generic [ref=e255]:
+              - strong [ref=e256]: 91.4%
+              - generic [ref=e257]:
+                - img [ref=e258]
+                - text: +0.8%
+            - paragraph [ref=e261]: target ≥ 90%
+          - article [ref=e262]:
+            - generic [ref=e263]:
+              - generic [ref=e264]: Critical failures
+              - img [ref=e265]
+            - generic [ref=e268]:
+              - strong [ref=e269]: "7"
+              - generic [ref=e270]:
+                - img [ref=e271]
+                - text: "-2"
+            - paragraph [ref=e274]: escalated to owner
+          - article [ref=e275]:
+            - generic [ref=e276]:
+              - generic [ref=e277]: Median duration
+              - img [ref=e278]
+            - generic [ref=e281]:
+              - strong [ref=e282]: 3m 44s
+              - generic [ref=e283]:
+                - img [ref=e284]
+                - text: "-12s"
+            - paragraph [ref=e287]: runtime trend
+        - generic [ref=e288]:
+          - article [ref=e289]:
+            - generic [ref=e290]:
+              - generic [ref=e291]:
+                - heading "Runs" [level=3] [ref=e292]
+                - paragraph [ref=e293]: Click a row for the exploit chain and evidence trail
+              - generic [ref=e294]:
+                - button "All 8" [ref=e295] [cursor=pointer]:
+                  - generic [ref=e296]: All
+                  - emphasis [ref=e297]: "8"
+                - button "Running 1" [ref=e298] [cursor=pointer]:
+                  - generic [ref=e299]: Running
+                  - emphasis [ref=e300]: "1"
+                - button "Passed 4" [ref=e301] [cursor=pointer]:
+                  - generic [ref=e302]: Passed
+                  - emphasis [ref=e303]: "4"
+                - button "Failed 2" [ref=e304] [cursor=pointer]:
+                  - generic [ref=e305]: Failed
+                  - emphasis [ref=e306]: "2"
+                - button "Queued 1" [ref=e307] [cursor=pointer]:
+                  - generic [ref=e308]: Queued
+                  - emphasis [ref=e309]: "1"
+            - textbox "Search run, asset, or scenario" [ref=e311]
+            - table [ref=e313]:
+              - rowgroup [ref=e314]:
+                - row "Run Asset Scenario Severity Status Started" [ref=e315]:
+                  - columnheader "Run" [ref=e316]
+                  - columnheader "Asset" [ref=e317]
+                  - columnheader "Scenario" [ref=e318]
+                  - columnheader "Severity" [ref=e319]
+                  - columnheader "Status" [ref=e320]
+                  - columnheader "Started" [ref=e321]
+              - rowgroup [ref=e322]:
+                - row "RUN-8821 orders-api Credential harvest chain critical running 2m ago" [ref=e323]:
+                  - cell "RUN-8821" [ref=e324]:
+                    - strong [ref=e325]: RUN-8821
+                  - cell "orders-api" [ref=e326]
+                  - cell "Credential harvest chain" [ref=e327]
+                  - cell "critical" [ref=e328]:
+                    - generic [ref=e329]: critical
+                  - cell "running" [ref=e330]:
+                    - generic [ref=e331]: running
+                  - cell "2m ago" [ref=e332]
+                - row "RUN-8820 checkout-web Session fixation replay medium passed 18s ago" [ref=e333]:
+                  - cell "RUN-8820" [ref=e334]:
+                    - strong [ref=e335]: RUN-8820
+                  - cell "checkout-web" [ref=e336]
+                  - cell "Session fixation replay" [ref=e337]
+                  - cell "medium" [ref=e338]:
+                    - generic [ref=e339]: medium
+                  - cell "passed" [ref=e340]:
+                    - generic [ref=e341]: passed
+                  - cell "18s ago" [ref=e342]
+                - row "RUN-8819 auth-service JWT tampering exploit critical failed 4m ago" [ref=e343]:
+                  - cell "RUN-8819" [ref=e344]:
+                    - strong [ref=e345]: RUN-8819
+                  - cell "auth-service" [ref=e346]
+                  - cell "JWT tampering exploit" [ref=e347]
+                  - cell "critical" [ref=e348]:
+                    - generic [ref=e349]: critical
+                  - cell "failed" [ref=e350]:
+                    - generic [ref=e351]: failed
+                  - cell "4m ago" [ref=e352]
+                - row "RUN-8818 payments-gateway Webhook forgery high queued queued" [ref=e353]:
+                  - cell "RUN-8818" [ref=e354]:
+                    - strong [ref=e355]: RUN-8818
+                  - cell "payments-gateway" [ref=e356]
+                  - cell "Webhook forgery" [ref=e357]
+                  - cell "high" [ref=e358]:
+                    - generic [ref=e359]: high
+                  - cell "queued" [ref=e360]:
+                    - generic [ref=e361]: queued
+                  - cell "queued" [ref=e362]
+                - row "RUN-8817 pricing-engine IDOR validation low passed 11m ago" [ref=e363]:
+                  - cell "RUN-8817" [ref=e364]:
+                    - strong [ref=e365]: RUN-8817
+                  - cell "pricing-engine" [ref=e366]
+                  - cell "IDOR validation" [ref=e367]
+                  - cell "low" [ref=e368]:
+                    - generic [ref=e369]: low
+                  - cell "passed" [ref=e370]:
+                    - generic [ref=e371]: passed
+                  - cell "11m ago" [ref=e372]
+                - row "RUN-8816 analytics-exports S3 bucket exposure medium passed 23m ago" [ref=e373]:
+                  - cell "RUN-8816" [ref=e374]:
+                    - strong [ref=e375]: RUN-8816
+                  - cell "analytics-exports" [ref=e376]
+                  - cell "S3 bucket exposure" [ref=e377]
+                  - cell "medium" [ref=e378]:
+                    - generic [ref=e379]: medium
+                  - cell "passed" [ref=e380]:
+                    - generic [ref=e381]: passed
+                  - cell "23m ago" [ref=e382]
+                - row "RUN-8815 identity-broker SAML response tampering high failed 41m ago" [ref=e383]:
+                  - cell "RUN-8815" [ref=e384]:
+                    - strong [ref=e385]: RUN-8815
+                  - cell "identity-broker" [ref=e386]
+                  - cell "SAML response tampering" [ref=e387]
+                  - cell "high" [ref=e388]:
+                    - generic [ref=e389]: high
+                  - cell "failed" [ref=e390]:
+                    - generic [ref=e391]: failed
+                  - cell "41m ago" [ref=e392]
+                - row "RUN-8814 edge-proxy Rate-limit bypass low passed 52m ago" [ref=e393]:
+                  - cell "RUN-8814" [ref=e394]:
+                    - strong [ref=e395]: RUN-8814
+                  - cell "edge-proxy" [ref=e396]
+                  - cell "Rate-limit bypass" [ref=e397]
+                  - cell "low" [ref=e398]:
+                    - generic [ref=e399]: low
+                  - cell "passed" [ref=e400]:
+                    - generic [ref=e401]: passed
+                  - cell "52m ago" [ref=e402]
+          - complementary [ref=e403]:
+            - generic [ref=e404]:
+              - generic [ref=e405]:
+                - heading "RUN-8821" [level=3] [ref=e406]
+                - paragraph [ref=e407]:
+                  - img [ref=e408]
+                  - text: Credential harvest chain
+              - generic [ref=e412]: running
+            - generic [ref=e413]:
+              - term [ref=e414]: Asset
+              - definition [ref=e415]: orders-api
+              - term [ref=e416]: Owner
+              - definition [ref=e417]: Platform Sec
+              - term [ref=e418]: Duration
+              - definition [ref=e419]: 04:12
+              - term [ref=e420]: Severity
+              - definition [ref=e421]:
+                - generic [ref=e422]: critical
+            - heading "Exploit chain" [level=4] [ref=e423]
+            - list [ref=e424]:
+              - listitem [ref=e425]:
+                - generic [ref=e427]: Recon · subdomain enumeration (passed)
+              - listitem [ref=e428]:
+                - generic [ref=e430]: Credential stuffing (passed)
+              - listitem [ref=e431]:
+                - generic [ref=e433]: Session pinning (passed)
+              - listitem [ref=e434]:
+                - generic [ref=e436]: Privilege escalation (running)
+              - listitem [ref=e437]:
+                - generic [ref=e439]: Data exfil attempt
+              - listitem [ref=e440]:
+                - generic [ref=e442]: Telemetry check
+              - listitem [ref=e443]:
+                - generic [ref=e445]: Cleanup & evidence
+            - generic [ref=e446]:
+              - button "Re-run" [ref=e447] [cursor=pointer]
+              - button "View findings" [ref=e448] [cursor=pointer]:
+                - generic [ref=e449]: View findings
+                - img [ref=e450]

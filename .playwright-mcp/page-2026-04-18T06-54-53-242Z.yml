@@ -1,0 +1,310 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay Assist" [ref=e148] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay Assist
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Detect (Codefabrics)
+      - img [ref=e733]
+      - generic [ref=e735]: Risk Signals
+    - main [ref=e1540]:
+      - generic [ref=e1541]:
+        - generic [ref=e1542]:
+          - generic [ref=e1543]:
+            - img [ref=e1544]
+            - generic [ref=e1547]: Detect (Codefabrics)
+          - heading "Risk Signals" [level=1] [ref=e1548]
+          - paragraph [ref=e1549]: Weak signals from Genesis, Codefabrics, and partner telemetry that haven't yet earned a verdict. Triage, link to validations, or tune out noise.
+        - generic [ref=e1550]:
+          - button "Filters" [ref=e1551] [cursor=pointer]:
+            - img [ref=e1552]
+            - generic [ref=e1554]: Filters
+          - button "Export" [ref=e1555] [cursor=pointer]:
+            - img [ref=e1556]
+            - generic [ref=e1559]: Export
+          - button "New detection" [ref=e1560] [cursor=pointer]:
+            - img [ref=e1561]
+            - generic [ref=e1563]: New detection
+      - generic [ref=e1564]:
+        - generic [ref=e1565]:
+          - article [ref=e1566]:
+            - generic [ref=e1567]:
+              - generic [ref=e1568]: Signals today
+              - img [ref=e1569]
+            - generic [ref=e1572]:
+              - strong [ref=e1573]: 1,284
+              - generic [ref=e1574]:
+                - img [ref=e1575]
+                - text: +8%
+            - paragraph [ref=e1578]: rolling 24h
+          - article [ref=e1579]:
+            - generic [ref=e1580]:
+              - generic [ref=e1581]: Promoted to findings
+              - img [ref=e1582]
+            - generic [ref=e1585]:
+              - strong [ref=e1586]: "62"
+              - generic [ref=e1587]:
+                - img [ref=e1588]
+                - text: "+9"
+            - paragraph [ref=e1591]: after validation
+          - article [ref=e1592]:
+            - generic [ref=e1593]:
+              - generic [ref=e1594]: Suppressed as noise
+              - img [ref=e1595]
+            - strong [ref=e1599]: "214"
+            - paragraph [ref=e1600]: tuning rules in place
+          - article [ref=e1601]:
+            - generic [ref=e1602]:
+              - generic [ref=e1603]: Mean triage time
+              - img [ref=e1604]
+            - generic [ref=e1607]:
+              - strong [ref=e1608]: 11m
+              - generic [ref=e1609]:
+                - img [ref=e1610]
+                - text: "-2m"
+            - paragraph [ref=e1613]: p50 · 7d
+        - generic [ref=e1614]:
+          - article [ref=e1615]:
+            - generic [ref=e1616]:
+              - generic [ref=e1617]:
+                - heading "Signal stream" [level=3] [ref=e1618]
+                - paragraph [ref=e1619]: Confidence-scored and source-attributed
+              - generic [ref=e1620]:
+                - button "All 7" [ref=e1621] [cursor=pointer]:
+                  - generic [ref=e1622]: All
+                  - emphasis [ref=e1623]: "7"
+                - button "Open 3" [ref=e1624] [cursor=pointer]:
+                  - generic [ref=e1625]: Open
+                  - emphasis [ref=e1626]: "3"
+                - button "Triaged 3" [ref=e1627] [cursor=pointer]:
+                  - generic [ref=e1628]: Triaged
+                  - emphasis [ref=e1629]: "3"
+                - button "Suppressed 1" [ref=e1630] [cursor=pointer]:
+                  - generic [ref=e1631]: Suppressed
+                  - emphasis [ref=e1632]: "1"
+            - textbox "Search signal, asset, or source" [ref=e1634]
+            - list [ref=e1635]:
+              - listitem [ref=e1636]:
+                - generic [ref=e1637]:
+                  - generic [ref=e1638]: SIG-9142
+                  - strong [ref=e1639]: Anomalous token exchange from new ASN
+                  - generic [ref=e1640]: Genesis · behavioral · auth-service
+                - generic [ref=e1641]:
+                  - generic [ref=e1642]:
+                    - generic [ref=e1643]: confidence
+                    - emphasis [ref=e1646]: 94%
+                  - generic [ref=e1647]: critical
+                  - generic [ref=e1648]: 3m ago
+              - listitem [ref=e1649]:
+                - generic [ref=e1650]:
+                  - generic [ref=e1651]: SIG-9141
+                  - strong [ref=e1652]: "SBOM drift: log4j-core downgraded"
+                  - generic [ref=e1653]: Codefabrics · build · orders-api
+                - generic [ref=e1654]:
+                  - generic [ref=e1655]:
+                    - generic [ref=e1656]: confidence
+                    - emphasis [ref=e1659]: 88%
+                  - generic [ref=e1660]: high
+                  - generic [ref=e1661]: 11m ago
+              - listitem [ref=e1662]:
+                - generic [ref=e1663]:
+                  - generic [ref=e1664]: SIG-9140
+                  - strong [ref=e1665]: Public S3 policy applied to analytics-exports
+                  - generic [ref=e1666]: Cloud posture · analytics-exports
+                - generic [ref=e1667]:
+                  - generic [ref=e1668]:
+                    - generic [ref=e1669]: confidence
+                    - emphasis [ref=e1672]: 97%
+                  - generic [ref=e1673]: high
+                  - generic [ref=e1674]: 28m ago
+              - listitem [ref=e1675]:
+                - generic [ref=e1676]:
+                  - generic [ref=e1677]: SIG-9139
+                  - strong [ref=e1678]: Secrets pushed to main
+                  - generic [ref=e1679]: Source Guard · payments-gateway
+                - generic [ref=e1680]:
+                  - generic [ref=e1681]:
+                    - generic [ref=e1682]: confidence
+                    - emphasis [ref=e1685]: 99%
+                  - generic [ref=e1686]: critical
+                  - generic [ref=e1687]: 41m ago
+              - listitem [ref=e1688]:
+                - generic [ref=e1689]:
+                  - generic [ref=e1690]: SIG-9138
+                  - strong [ref=e1691]: Zero-day exposure window (curl)
+                  - generic [ref=e1692]: Threat intel · edge-proxy
+                - generic [ref=e1693]:
+                  - generic [ref=e1694]:
+                    - generic [ref=e1695]: confidence
+                    - emphasis [ref=e1698]: 71%
+                  - generic [ref=e1699]: medium
+                  - generic [ref=e1700]: 1h ago
+              - listitem [ref=e1701]:
+                - generic [ref=e1702]:
+                  - generic [ref=e1703]: SIG-9137
+                  - strong [ref=e1704]: Low-and-slow auth brute force
+                  - generic [ref=e1705]: Genesis · behavioral · identity-broker
+                - generic [ref=e1706]:
+                  - generic [ref=e1707]:
+                    - generic [ref=e1708]: confidence
+                    - emphasis [ref=e1711]: 64%
+                  - generic [ref=e1712]: medium
+                  - generic [ref=e1713]: 2h ago
+              - listitem [ref=e1714]:
+                - generic [ref=e1715]:
+                  - generic [ref=e1716]: SIG-9136
+                  - strong [ref=e1717]: Cron job writes to /etc without change record
+                  - generic [ref=e1718]: Host telemetry · ops-runner-12
+                - generic [ref=e1719]:
+                  - generic [ref=e1720]:
+                    - generic [ref=e1721]: confidence
+                    - emphasis [ref=e1724]: 58%
+                  - generic [ref=e1725]: low
+                  - generic [ref=e1726]: 3h ago
+          - complementary [ref=e1727]:
+            - generic [ref=e1729]:
+              - heading "Source health" [level=3] [ref=e1730]
+              - paragraph [ref=e1731]: Where signals are flowing from right now
+            - list [ref=e1732]:
+              - listitem [ref=e1733]:
+                - emphasis [ref=e1734]
+                - strong [ref=e1735]: Genesis · behavioral
+                - generic [ref=e1736]: 412 / hr
+              - listitem [ref=e1737]:
+                - emphasis [ref=e1738]
+                - strong [ref=e1739]: Codefabrics · build
+                - generic [ref=e1740]: 168 / hr
+              - listitem [ref=e1741]:
+                - emphasis [ref=e1742]
+                - strong [ref=e1743]: Cloud posture
+                - generic [ref=e1744]: 94 / hr
+              - listitem [ref=e1745]:
+                - emphasis [ref=e1746]
+                - strong [ref=e1747]: Threat intel
+                - generic [ref=e1748]: 51 / hr
+              - listitem [ref=e1749]:
+                - emphasis [ref=e1750]
+                - strong [ref=e1751]: Host telemetry
+                - generic [ref=e1752]: 2,104 / hr
+              - listitem [ref=e1753]:
+                - emphasis [ref=e1754]
+                - strong [ref=e1755]: Source Guard
+                - generic [ref=e1756]: 38 / hr

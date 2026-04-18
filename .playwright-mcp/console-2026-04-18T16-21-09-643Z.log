@@ -1,0 +1,2 @@
+[    1244ms] [ERROR] Failed to load resource: net::ERR_INSUFFICIENT_RESOURCES @ http://localhost:5173/src/assets/hayrok-mark.png:0
+[    1363ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5173/favicon.ico:0

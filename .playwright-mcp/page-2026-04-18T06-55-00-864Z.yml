@@ -1,0 +1,241 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Risk Signals" [ref=e92] [cursor=pointer]
+          - button "Asset Inventory" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - button "Monitor (Genesis)" [ref=e95] [cursor=pointer]:
+          - generic [ref=e96]: Monitor (Genesis)
+          - img [ref=e97]
+        - generic [ref=e99]: Genesis
+      - generic [ref=e100]:
+        - button "Decide" [ref=e101] [cursor=pointer]:
+          - generic [ref=e102]: Decide
+          - img [ref=e103]
+        - generic [ref=e105]: Decisions
+      - generic [ref=e106]:
+        - button "Codefabrics" [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]: Codefabrics
+          - img [ref=e109]
+        - generic [ref=e111]: Governance
+      - generic [ref=e112]:
+        - button "Report" [ref=e113] [cursor=pointer]:
+          - generic [ref=e114]: Report
+          - img [ref=e115]
+        - generic [ref=e117]: Exports
+      - button "Account" [ref=e119] [cursor=pointer]:
+        - generic [ref=e120]: Account
+        - img [ref=e121]
+      - button "Notifications" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Notifications
+        - img [ref=e126]
+      - generic [ref=e128]:
+        - generic [ref=e129]: Logout
+        - button "Log out" [ref=e130] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e133]: Log out
+      - button "Explore" [ref=e134] [cursor=pointer]:
+        - generic [ref=e135]: Explore
+        - img [ref=e136]
+  - generic [ref=e138]:
+    - banner [ref=e139]:
+      - generic [ref=e141]:
+        - img [ref=e142]
+        - textbox "Search" [ref=e145]:
+          - /placeholder: Search workspace...
+      - generic [ref=e146]:
+        - button "Hay Assist" [ref=e148] [cursor=pointer]:
+          - img [ref=e149]
+          - generic [ref=e153]: Hay Assist
+        - button "Notifications" [ref=e155] [cursor=pointer]:
+          - img [ref=e156]
+        - button "Account avatar Hayrok Inc." [ref=e161] [cursor=pointer]:
+          - generic [ref=e162]:
+            - img "Account avatar" [ref=e163]
+            - generic [ref=e164]: Hayrok Inc.
+          - img [ref=e165]
+    - generic [ref=e168]:
+      - button "Home" [ref=e169] [cursor=pointer]:
+        - img [ref=e170]
+      - img [ref=e172]
+      - generic [ref=e174]: Decide
+      - img [ref=e733]
+      - generic [ref=e735]: Remediation Management
+    - main [ref=e1757]:
+      - generic [ref=e1758]:
+        - generic [ref=e1759]:
+          - generic [ref=e1760]:
+            - img [ref=e1761]
+            - generic [ref=e1764]: Decide
+          - heading "Remediation Management" [level=1] [ref=e1765]
+          - paragraph [ref=e1766]: Track every fix from the moment it's opened to the moment it ships. Owner-attributed, ETA-honest.
+        - generic [ref=e1767]:
+          - button "Export" [ref=e1768] [cursor=pointer]:
+            - img [ref=e1769]
+            - generic [ref=e1772]: Export
+          - button "Kanban view" [ref=e1773] [cursor=pointer]:
+            - img [ref=e1774]
+            - generic [ref=e1778]: Kanban view
+      - generic [ref=e1779]:
+        - generic [ref=e1780]:
+          - article [ref=e1781]:
+            - generic [ref=e1782]:
+              - generic [ref=e1783]: In-flight
+              - img [ref=e1784]
+            - generic [ref=e1787]:
+              - strong [ref=e1788]: "38"
+              - generic [ref=e1789]:
+                - img [ref=e1790]
+                - text: "-4"
+            - paragraph [ref=e1793]: tracked to ETA
+          - article [ref=e1794]:
+            - generic [ref=e1795]:
+              - generic [ref=e1796]: P0 remediations
+              - img [ref=e1797]
+            - generic [ref=e1800]:
+              - strong [ref=e1801]: "6"
+              - generic [ref=e1802]:
+                - img [ref=e1803]
+                - text: "-1"
+            - paragraph [ref=e1806]: 48h SLA
+          - article [ref=e1807]:
+            - generic [ref=e1808]:
+              - generic [ref=e1809]: Blocked
+              - img [ref=e1810]
+            - generic [ref=e1813]:
+              - strong [ref=e1814]: "5"
+              - generic [ref=e1815]:
+                - img [ref=e1816]
+                - text: "+1"
+            - paragraph [ref=e1819]: owner review
+          - article [ref=e1820]:
+            - generic [ref=e1821]:
+              - generic [ref=e1822]: Mean time to resolve
+              - img [ref=e1823]
+            - generic [ref=e1826]:
+              - strong [ref=e1827]: 2.4d
+              - generic [ref=e1828]:
+                - img [ref=e1829]
+                - text: "-0.3d"
+            - paragraph [ref=e1832]: P0/P1 rolling
+        - article [ref=e1833]:
+          - generic [ref=e1834]:
+            - generic [ref=e1835]:
+              - heading "Remediation tracker" [level=3] [ref=e1836]
+              - paragraph [ref=e1837]: One place for execs, owners, and auditors to see the truth
+            - textbox "Search remediation" [ref=e1839]
+          - list [ref=e1840]:
+            - listitem [ref=e1841]:
+              - generic [ref=e1842]:
+                - generic [ref=e1843]: P0
+                - generic [ref=e1844]:
+                  - strong [ref=e1845]: Rotate all long-lived JWT signing keys
+                  - generic [ref=e1846]: RM-3312 · Identity · Priya R.
+                - generic [ref=e1847]: in-flight
+              - generic [ref=e1848]:
+                - emphasis [ref=e1849]: 72%
+                - generic [ref=e1850]: Tomorrow 18:00 UTC
+            - listitem [ref=e1851]:
+              - generic [ref=e1852]:
+                - generic [ref=e1853]: P0
+                - generic [ref=e1854]:
+                  - strong [ref=e1855]: Convert analytics-exports to VPC endpoint
+                  - generic [ref=e1856]: RM-3311 · Data Platform · Zeke A.
+                - generic [ref=e1857]: in-flight
+              - generic [ref=e1858]:
+                - emphasis [ref=e1859]: 44%
+                - generic [ref=e1860]: Fri 12:00 UTC
+            - listitem [ref=e1861]:
+              - generic [ref=e1862]:
+                - generic [ref=e1863]: P1
+                - generic [ref=e1864]:
+                  - strong [ref=e1865]: Upgrade libwebp across base images
+                  - generic [ref=e1866]: RM-3310 · Platform · Linh D.
+                - generic [ref=e1867]: in-flight
+              - generic [ref=e1868]:
+                - emphasis [ref=e1869]: 90%
+                - generic [ref=e1870]: Today 22:00 UTC
+            - listitem [ref=e1871]:
+              - generic [ref=e1872]:
+                - generic [ref=e1873]: P1
+                - generic [ref=e1874]:
+                  - strong [ref=e1875]: Replace static webhook secrets with HMAC
+                  - generic [ref=e1876]: RM-3309 · Payments Risk · Kofi M.
+                - generic [ref=e1877]: blocked
+              - generic [ref=e1878]:
+                - emphasis [ref=e1879]: 18%
+                - generic [ref=e1880]: Next week
+            - listitem [ref=e1881]:
+              - generic [ref=e1882]:
+                - generic [ref=e1883]: P1
+                - generic [ref=e1884]:
+                  - strong [ref=e1885]: Harden SAML binding on identity-broker
+                  - generic [ref=e1886]: RM-3308 · Identity · Priya R.
+                - generic [ref=e1887]: done
+              - generic [ref=e1888]:
+                - emphasis [ref=e1889]: 100%
+                - generic [ref=e1890]: Shipped
