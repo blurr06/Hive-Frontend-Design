@@ -1,7 +1,8 @@
 import { PageShell } from '../layout/PageShell'
+import { HayAiInlineText, HayAiLogo, isHayAiLabel } from '../lib/hayAiBrand'
 import { useToast } from '../lib/toast'
 import { ActionButton, KPI, StatusPill } from './primitives'
-import { CalendarIcon, CheckIcon, ChevronRightIcon, DocumentIcon, ExportIcon, SparklesIcon } from '../lib/icons'
+import { CalendarIcon, CheckIcon, ChevronRightIcon, DocumentIcon, ExportIcon } from '../lib/icons'
 
 const reportMeta = {
   executive: {
@@ -62,8 +63,8 @@ function ReportPage({ kind }: { kind: keyof typeof reportMeta }) {
           <ActionButton icon={<CalendarIcon />} onClick={() => show('Period set to quarterly.')}>
             Quarterly
           </ActionButton>
-          <ActionButton icon={<SparklesIcon />} onClick={() => show('Hay AI is drafting the narrative…')}>
-            Draft with Hay
+          <ActionButton icon={<HayAiLogo variant="light" size={16} alt="" />} onClick={() => show('Hay AI is drafting the narrative…')}>
+            Draft with Hay AI
           </ActionButton>
           <ActionButton tone="primary" icon={<ExportIcon />} onClick={() => show(`${meta.title} exported as PDF.`)}>
             Export PDF
@@ -125,7 +126,7 @@ function ReportPage({ kind }: { kind: keyof typeof reportMeta }) {
                   <DocumentIcon />
                   <div>
                     <strong>{r.name}</strong>
-                    <span>{r.author}</span>
+                    <span>{isHayAiLabel(r.author) ? <HayAiInlineText text={r.author} variant="light" size={13} /> : r.author}</span>
                   </div>
                   <StatusPill tone="green">{r.state}</StatusPill>
                   <span className="muted-soft">{r.shipped}</span>

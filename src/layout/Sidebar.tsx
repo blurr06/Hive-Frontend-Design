@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import hayrokMark from '../assets/hayrok-mark.png'
 import hiveBee from '../assets/hive-bee.png'
 import {
@@ -11,6 +11,7 @@ import {
   ShieldIcon,
   UsersIcon,
 } from '../lib/icons'
+import { HayAiLogo, isHayAiLabel } from '../lib/hayAiBrand'
 import { useRouter } from '../lib/router'
 import { useToast } from '../lib/toast'
 import { homeItem, navGroups, portals, type PortalKey } from '../data/nav'
@@ -29,10 +30,39 @@ type Props = {
 export function Sidebar({ open, onClose }: Props) {
   const { path, navigate } = useRouter()
   const { show } = useToast()
+  const isHome = path === '/' || path === ''
   const [selectedPortal, setSelectedPortal] = useState<PortalKey>('user')
-  const [expanded, setExpanded] = useState<Record<string, boolean>>(() =>
-    Object.fromEntries(navGroups.map((g) => [g.id, g.id === 'exposure' || g.id === 'validations' || g.id === 'detect'])),
-  )
+
+  const visibleGroups = useMemo(() => {
+    if (!isHome) return navGroups
+
+    return [
+      { ...navGroups.find((group) => group.id === 'exposure')!, items: navGroups.find((group) => group.id === 'exposure')!.items },
+      { ...navGroups.find((group) => group.id === 'validations')!, items: navGroups.find((group) => group.id === 'validations')!.items },
+      {
+        ...navGroups.find((group) => group.id === 'detect')!,
+        items: navGroups.find((group) => group.id === 'detect')!.items.filter((item) => item.id === 'all-signals' || item.id === 'asset-inventory'),
+      },
+      { ...navGroups.find((group) => group.id === 'monitor')!, items: navGroups.find((group) => group.id === 'monitor')!.items },
+      ...navGroups.filter((group) => !['exposure', 'validations', 'detect', 'monitor'].includes(group.id)),
+    ]
+  }, [isHome])
+
+  const buildExpanded = (currentPath: string, groups = visibleGroups) => {
+    if (currentPath === '/' || currentPath === '') {
+      return Object.fromEntries(groups.map((group) => [group.id, group.id === 'validations' || group.id === 'detect']))
+    }
+
+    return Object.fromEntries(
+      groups.map((group) => [group.id, group.items.some((item) => item.path === currentPath) || group.id === 'validations' || group.id === 'detect']),
+    )
+  }
+
+  const [expanded, setExpanded] = useState<Record<string, boolean>>(() => buildExpanded(path, visibleGroups))
+
+  useEffect(() => {
+    setExpanded(buildExpanded(path, visibleGroups))
+  }, [path, visibleGroups])
 
   const handlePortal = (key: PortalKey, label: string, locked: boolean) => {
     if (locked) {
@@ -114,7 +144,7 @@ export function Sidebar({ open, onClose }: Props) {
           </button>
         </section>
 
-        {navGroups.map((group) => {
+        {visibleGroups.map((group) => {
           const isOpen = expanded[group.id]
           return (
             <section key={group.id} className="sidebar-block">
@@ -127,7 +157,6 @@ export function Sidebar({ open, onClose }: Props) {
                 <span className="sidebar-label">{group.title}</span>
                 <ChevronDownIcon className={isOpen ? 'is-open' : ''} />
               </button>
-              {group.subtitle ? <div className="sidebar-group-name">{group.subtitle}</div> : null}
               {isOpen ? (
                 <div className="sidebar-stack">
                   {group.items.map((item) => (
@@ -137,7 +166,14 @@ export function Sidebar({ open, onClose }: Props) {
                       onClick={() => go(item.path, item.label)}
                       type="button"
                     >
-                      {item.label}
+                      {isHayAiLabel(item.label) ? (
+                        <span className="sidebar-brand-link">
+                          <HayAiLogo variant="dark" size={16} alt="" />
+                          <span>{item.label}</span>
+                        </span>
+                      ) : (
+                        item.label
+                      )}
                     </button>
                   ))}
                 </div>

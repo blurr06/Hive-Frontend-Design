@@ -7,6 +7,7 @@ import { Notifications, Profile } from './pages/Account'
 import { Organizations as CodefabricsOrganizations, Policies as CodefabricsPolicies } from './pages/Codefabrics'
 import { Approvals, HayAI, Remediation, RiskDecisions } from './pages/Decide'
 import { AssetInventory, RiskSignals } from './pages/Detect'
+import { AssetCoverage, ByosIngestHistory, DiscoveryRuns, Integrations } from './pages/DetectOps'
 import { ApplicationFindings } from './pages/DetectFindings'
 import { ActiveValidation, ComplianceReadiness, GlobalSBOM, RiskDecision, SupplyChainGovernance } from './pages/Exposure'
 import { ExposureSummary } from './pages/ExposureSummary'
@@ -40,6 +41,10 @@ const routes: Record<string, () => JSX.Element> = {
   '/validations/findings': ValidatedFindings,
   '/validations/blocked': BlockedPolicy,
   '/detect/signals': RiskSignals,
+  '/detect/coverage': AssetCoverage,
+  '/detect/discovery': DiscoveryRuns,
+  '/detect/integrations': Integrations,
+  '/detect/byos': ByosIngestHistory,
   '/detect/inventory': AssetInventory,
   '/detect/findings': ApplicationFindings,
   '/detect/findings/sca': ApplicationFindings,
@@ -79,6 +84,7 @@ function Route({ path }: { path: string }) {
 function App() {
   const { path } = useRouter()
   const [sidebarOpen, setSidebarOpen] = useState(false)
+  const isHome = path === '/' || path === ''
 
   return (
     <div className="app-frame">
@@ -89,9 +95,9 @@ function App() {
       />
       <div className="dashboard-shell">
         <Sidebar open={sidebarOpen} onClose={() => setSidebarOpen(false)} />
-        <div className="workspace">
+        <div className={`workspace ${isHome ? 'is-home' : ''}`}>
           <Topbar onOpenSidebar={() => setSidebarOpen(true)} />
-          <Breadcrumb />
+          {!isHome ? <Breadcrumb /> : null}
           <Route path={path} />
         </div>
       </div>

@@ -1,202 +1,445 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { PageShell } from '../layout/PageShell'
 import { useRouter } from '../lib/router'
 import { useToast } from '../lib/toast'
-import { ActionButton, KPI, SearchControl, StatusPill, Tabs } from './primitives'
+import { ActionButton, KPI, StatusPill, Tabs } from './primitives'
 import {
   CalendarIcon,
   CheckIcon,
   ChevronRightIcon,
-  DetailsIcon,
   ExportIcon,
   FilterIcon,
+  InfoIcon,
   LockIcon,
   PlusIcon,
-  RunIcon,
+  SearchIcon,
   WarningIcon,
 } from '../lib/icons'
 
 /* ------------------------------ Validation Runs ------------------------------ */
 
-type Run = {
+type ValidationMode = 'BAS' | 'Pentest' | 'Compliance'
+type ValidationStatus = 'Completed' | 'Failed' | 'In Progress'
+type ValidationOutcome = 'Blocked' | 'Allowed' | 'Mitigating'
+type ValidationEnv = 'Production' | 'Staging'
+type ValidationAssetGroup = 'Databases' | 'Web Apps' | 'Storage' | 'Infrastructure'
+type ValidationTimeFilter = 'Last 24h' | 'Last 7d' | 'Last 30d'
+
+type ValidationResult = {
+  timestamp: string
   id: string
+  mode: ValidationMode
   asset: string
-  owner: string
-  scenario: string
-  duration: string
-  status: 'running' | 'passed' | 'failed' | 'queued'
-  severity: 'critical' | 'high' | 'medium' | 'low'
-  started: string
+  assetDetail: string
+  assetGroup: ValidationAssetGroup
+  env: ValidationEnv
+  status: ValidationStatus
+  outcome: ValidationOutcome
+  timeWindow: ValidationTimeFilter
 }
 
-const runs: Run[] = [
-  { id: 'RUN-8821', asset: 'orders-api', owner: 'Platform Sec', scenario: 'Credential harvest chain', duration: '04:12', status: 'running', severity: 'critical', started: '2m ago' },
-  { id: 'RUN-8820', asset: 'checkout-web', owner: 'Identity', scenario: 'Session fixation replay', duration: '02:47', status: 'passed', severity: 'medium', started: '18s ago' },
-  { id: 'RUN-8819', asset: 'auth-service', owner: 'Identity', scenario: 'JWT tampering exploit', duration: '05:31', status: 'failed', severity: 'critical', started: '4m ago' },
-  { id: 'RUN-8818', asset: 'payments-gateway', owner: 'Payments Risk', scenario: 'Webhook forgery', duration: '00:00', status: 'queued', severity: 'high', started: 'queued' },
-  { id: 'RUN-8817', asset: 'pricing-engine', owner: 'Platform Sec', scenario: 'IDOR validation', duration: '01:58', status: 'passed', severity: 'low', started: '11m ago' },
-  { id: 'RUN-8816', asset: 'analytics-exports', owner: 'Data Platform', scenario: 'S3 bucket exposure', duration: '03:22', status: 'passed', severity: 'medium', started: '23m ago' },
-  { id: 'RUN-8815', asset: 'identity-broker', owner: 'Identity', scenario: 'SAML response tampering', duration: '06:04', status: 'failed', severity: 'high', started: '41m ago' },
-  { id: 'RUN-8814', asset: 'edge-proxy', owner: 'Edge', scenario: 'Rate-limit bypass', duration: '02:11', status: 'passed', severity: 'low', started: '52m ago' },
+const validationResults: ValidationResult[] = [
+  {
+    timestamp: '2023-11-20 10:24',
+    id: '#BAS-9842',
+    mode: 'BAS',
+    asset: 'CustomerDB_Prod',
+    assetDetail: 'AWS RDS / PostgreSQL',
+    assetGroup: 'Databases',
+    env: 'Production',
+    status: 'Completed',
+    outcome: 'Blocked',
+    timeWindow: 'Last 24h',
+  },
+  {
+    timestamp: '2023-11-20 09:45',
+    id: '#PT-2210',
+    mode: 'Pentest',
+    asset: 'Web-API-v2',
+    assetDetail: 'Azure App Service',
+    assetGroup: 'Web Apps',
+    env: 'Staging',
+    status: 'Failed',
+    outcome: 'Allowed',
+    timeWindow: 'Last 24h',
+  },
+  {
+    timestamp: '2023-11-20 08:12',
+    id: '#CMP-503',
+    mode: 'Compliance',
+    asset: 'S3_Public_Buckets',
+    assetDetail: 'AWS S3 Storage',
+    assetGroup: 'Storage',
+    env: 'Production',
+    status: 'In Progress',
+    outcome: 'Mitigating',
+    timeWindow: 'Last 24h',
+  },
+  {
+    timestamp: '2023-11-19 23:10',
+    id: '#BAS-9841',
+    mode: 'BAS',
+    asset: 'AuthServer_East',
+    assetDetail: 'EC2 / Linux',
+    assetGroup: 'Infrastructure',
+    env: 'Production',
+    status: 'Completed',
+    outcome: 'Blocked',
+    timeWindow: 'Last 7d',
+  },
+  {
+    timestamp: '2023-11-19 22:55',
+    id: '#CMP-502',
+    mode: 'Compliance',
+    asset: 'K8s_Cluster_Main',
+    assetDetail: 'EKS / Kubernetes',
+    assetGroup: 'Infrastructure',
+    env: 'Production',
+    status: 'Completed',
+    outcome: 'Blocked',
+    timeWindow: 'Last 7d',
+  },
+]
+
+const validationFilterConfig = {
+  mode: {
+    label: 'Mode',
+    defaultValue: 'All',
+    options: ['All', 'BAS', 'Pentest', 'Compliance'] as const,
+  },
+  asset: {
+    label: 'Asset',
+    defaultValue: 'All Types',
+    options: ['All Types', 'Databases', 'Web Apps', 'Storage', 'Infrastructure'] as const,
+  },
+  status: {
+    label: 'Status',
+    defaultValue: 'All Status',
+    options: ['All Status', 'Completed', 'Failed', 'In Progress'] as const,
+  },
+  env: {
+    label: 'Env',
+    defaultValue: 'All',
+    options: ['All', 'Production', 'Staging'] as const,
+  },
+  time: {
+    label: 'Time',
+    defaultValue: 'Last 24h',
+    options: ['Last 24h', 'Last 7d', 'Last 30d'] as const,
+  },
+}
+
+type ValidationFilterKey = keyof typeof validationFilterConfig
+
+type ValidationFilterState = {
+  mode: (typeof validationFilterConfig.mode.options)[number]
+  asset: (typeof validationFilterConfig.asset.options)[number]
+  status: (typeof validationFilterConfig.status.options)[number]
+  env: (typeof validationFilterConfig.env.options)[number]
+  time: (typeof validationFilterConfig.time.options)[number]
+}
+
+const defaultValidationFilters: ValidationFilterState = {
+  mode: 'All',
+  asset: 'All Types',
+  status: 'All Status',
+  env: 'All',
+  time: 'Last 24h',
+}
+
+const failingControls = [
+  { rank: '#1', title: 'Brute-force SSH Prevention', copy: 'Failing on 12 assets', tone: 'red' as const },
+  { rank: '#2', title: 'Privilege Escalation via K8s', copy: 'Failing on 8 assets', tone: 'red' as const },
+  { rank: '#3', title: 'S3 Bucket MFA Delete', copy: 'Failing on 5 assets', tone: 'amber' as const },
 ]
 
 export function ValidationRuns() {
   const { navigate } = useRouter()
   const { show } = useToast()
-  const [tab, setTab] = useState('all')
+  const filterBarRef = useRef<HTMLDivElement>(null)
   const [query, setQuery] = useState('')
-  const [selected, setSelected] = useState<string | null>(runs[0].id)
+  const [page, setPage] = useState(1)
+  const [selected, setSelected] = useState<string>(validationResults[0]?.id ?? '')
+  const [openFilter, setOpenFilter] = useState<ValidationFilterKey | null>(null)
+  const [filters, setFilters] = useState<ValidationFilterState>(defaultValidationFilters)
 
   const filtered = useMemo(() => {
-    return runs.filter((r) => {
-      if (tab !== 'all' && r.status !== tab) return false
-      if (!query) return true
-      const q = query.toLowerCase()
-      return r.id.toLowerCase().includes(q) || r.asset.toLowerCase().includes(q) || r.scenario.toLowerCase().includes(q)
-    })
-  }, [tab, query])
+    return validationResults.filter((result) => {
+      if (filters.mode !== 'All' && result.mode !== filters.mode) return false
+      if (filters.asset !== 'All Types' && result.assetGroup !== filters.asset) return false
+      if (filters.status !== 'All Status' && result.status !== filters.status) return false
+      if (filters.env !== 'All' && result.env !== filters.env) return false
+      if (filters.time === 'Last 24h' && result.timeWindow !== 'Last 24h') return false
+      if (filters.time === 'Last 7d' && result.timeWindow === 'Last 30d') return false
 
-  const current = runs.find((r) => r.id === selected) ?? runs[0]
+      if (!query.trim()) return true
+      const search = query.trim().toLowerCase()
+      return (
+        result.id.toLowerCase().includes(search) ||
+        result.asset.toLowerCase().includes(search) ||
+        result.assetDetail.toLowerCase().includes(search) ||
+        result.mode.toLowerCase().includes(search)
+      )
+    })
+  }, [filters, query])
+
+  useEffect(() => {
+    const handleOutsideClick = (event: MouseEvent) => {
+      if (!filterBarRef.current) return
+      if (!filterBarRef.current.contains(event.target as Node)) {
+        setOpenFilter(null)
+      }
+    }
+    window.addEventListener('mousedown', handleOutsideClick)
+    return () => window.removeEventListener('mousedown', handleOutsideClick)
+  }, [])
+
+  useEffect(() => {
+    if (!filtered.length) return
+    if (!filtered.some((result) => result.id === selected)) {
+      setSelected(filtered[0].id)
+    }
+  }, [filtered, selected])
+
+  const updateFilter = (key: ValidationFilterKey, value: ValidationFilterState[ValidationFilterKey]) => {
+    setFilters((current) => ({ ...current, [key]: value }))
+    setOpenFilter(null)
+  }
 
   return (
-    <PageShell
-      title="Validation Runs"
-      description="Every replay of every scenario, timestamped and owner-attributed. Re-trigger with one click — evidence is retained for 90 days."
-      actions={
-        <>
-          <ActionButton icon={<FilterIcon />} onClick={() => show('Advanced filters opened.')}>
-            Advanced filters
-          </ActionButton>
-          <ActionButton icon={<ExportIcon />} onClick={() => show('CSV export queued.')}>
-            Export CSV
-          </ActionButton>
-          <ActionButton tone="primary" icon={<RunIcon />} onClick={() => show('Opening scenario picker.')}>
-            Run validation
-          </ActionButton>
-        </>
-      }
-    >
-      <section className="kpi-grid">
-        <KPI label="Runs (24h)" value="482" delta="+6%" deltaTone="green" hint="rolling window" />
-        <KPI label="Passing" value="91.4%" delta="+0.8%" deltaTone="green" hint="target ≥ 90%" />
-        <KPI label="Critical failures" value="7" delta="-2" deltaTone="green" hint="escalated to owner" />
-        <KPI label="Median duration" value="3m 44s" delta="-12s" deltaTone="green" hint="runtime trend" />
+    <main className="validation-results-page">
+      <header className="validation-results-head">
+        <div className="validation-results-title">
+          <h1>Validation Results</h1>
+          <p>Unified view of security validation across all environments</p>
+        </div>
+        <div className="validation-results-actions">
+          <button type="button" className="validation-action-button is-soft" onClick={() => show('CSV export queued.')}>
+            <ExportIcon />
+            <span>Export CSV</span>
+          </button>
+          <button type="button" className="validation-action-button is-primary" onClick={() => show('Opening new validation wizard.')}>
+            <PlusIcon />
+            <span>New Validation</span>
+          </button>
+        </div>
+      </header>
+
+      <section className="validation-results-filters" ref={filterBarRef}>
+        {(
+          Object.keys(validationFilterConfig) as ValidationFilterKey[]
+        ).map((key) => (
+          <div key={key} className="validation-filter-wrap">
+            <button
+              type="button"
+              className={`validation-filter-chip ${openFilter === key ? 'is-open' : ''}`}
+              onClick={() => setOpenFilter((current) => (current === key ? null : key))}
+            >
+              <span className="validation-filter-chip-label">{validationFilterConfig[key].label}:</span>
+              <span className="validation-filter-chip-value">{filters[key]}</span>
+              <span className="validation-filter-chip-caret" aria-hidden="true">
+                ▾
+              </span>
+            </button>
+            {openFilter === key ? (
+              <div className="validation-filter-menu">
+                {validationFilterConfig[key].options.map((option) => (
+                  <button
+                    key={option}
+                    type="button"
+                    className={`validation-filter-option ${filters[key] === option ? 'is-active' : ''}`}
+                    onClick={() => updateFilter(key, option)}
+                  >
+                    {option}
+                  </button>
+                ))}
+              </div>
+            ) : null}
+          </div>
+        ))}
       </section>
 
-      <section className="detail-row">
-        <article className="home-card">
-          <header className="home-card-head">
-            <div>
-              <h3>Runs</h3>
-              <p>Click a row for the exploit chain and evidence trail</p>
-            </div>
-            <Tabs
-              value={tab}
-              onChange={setTab}
-              options={[
-                { key: 'all', label: 'All', count: runs.length },
-                { key: 'running', label: 'Running', count: runs.filter((r) => r.status === 'running').length },
-                { key: 'passed', label: 'Passed', count: runs.filter((r) => r.status === 'passed').length },
-                { key: 'failed', label: 'Failed', count: runs.filter((r) => r.status === 'failed').length },
-                { key: 'queued', label: 'Queued', count: runs.filter((r) => r.status === 'queued').length },
-              ]}
-            />
-          </header>
-          <SearchControl value={query} onChange={setQuery} placeholder="Search run, asset, or scenario" />
-          <div className="table-wrap">
-            <table className="data-table">
+      <section className="validation-results-grid">
+        <article className="validation-table-card">
+          <div className="validation-table-toolbar">
+            <label className="validation-results-search">
+              <SearchIcon />
+              <input
+                value={query}
+                onChange={(event) => setQuery(event.target.value)}
+                placeholder="Search results by ID, Asset, or Mode..."
+              />
+            </label>
+          </div>
+
+          <div className="validation-results-table-wrap">
+            <table className="validation-results-table">
               <thead>
                 <tr>
-                  <th>Run</th>
-                  <th>Asset</th>
-                  <th>Scenario</th>
-                  <th>Severity</th>
+                  <th>Timestamp</th>
+                  <th>Result ID</th>
+                  <th>Mode</th>
+                  <th>Target Asset</th>
+                  <th>Env</th>
                   <th>Status</th>
-                  <th>Started</th>
+                  <th>Outcome</th>
+                  <th>Action</th>
                 </tr>
               </thead>
               <tbody>
-                {filtered.map((r) => (
-                  <tr key={r.id} className={r.id === selected ? 'is-selected' : ''} onClick={() => setSelected(r.id)}>
-                    <td>
-                      <strong>{r.id}</strong>
+                {filtered.length ? (
+                  filtered.map((result) => (
+                    <tr key={result.id} className={result.id === selected ? 'is-selected' : ''} onClick={() => setSelected(result.id)}>
+                      <td>{result.timestamp}</td>
+                      <td className="validation-result-id">{result.id}</td>
+                      <td>
+                        <span className={`validation-mode-pill is-${result.mode.toLowerCase().replace(' ', '-')}`}>{result.mode}</span>
+                      </td>
+                      <td>
+                        <div className="validation-asset-cell">
+                          <strong>{result.asset}</strong>
+                          <span>{result.assetDetail}</span>
+                        </div>
+                      </td>
+                      <td>
+                        <span className={`validation-env-pill is-${result.env.toLowerCase()}`}>{result.env}</span>
+                      </td>
+                      <td>
+                        <span className={`validation-status-indicator is-${result.status.toLowerCase().replace(' ', '-')}`}>
+                          <span className="validation-status-dot" aria-hidden="true" />
+                          <span>{result.status}</span>
+                        </span>
+                      </td>
+                      <td>
+                        <span className={`validation-outcome is-${result.outcome.toLowerCase()}`}>
+                          {result.outcome === 'Blocked' ? <CheckIcon /> : result.outcome === 'Allowed' ? <WarningIcon /> : <InfoIcon />}
+                          <span>{result.outcome}</span>
+                        </span>
+                      </td>
+                      <td className="validation-action-cell">
+                        <button
+                          type="button"
+                          className="validation-view-button"
+                          onClick={(event) => {
+                            event.stopPropagation()
+                            show(`${result.id} report opened.`)
+                          }}
+                        >
+                          View Report
+                        </button>
+                      </td>
+                    </tr>
+                  ))
+                ) : (
+                  <tr>
+                    <td colSpan={8} className="validation-empty-state">
+                      No validation results match the current search and filters.
                     </td>
-                    <td>{r.asset}</td>
-                    <td>{r.scenario}</td>
-                    <td>
-                      <StatusPill tone={r.severity === 'critical' ? 'red' : r.severity === 'high' ? 'amber' : r.severity === 'medium' ? 'blue' : 'slate'}>
-                        {r.severity}
-                      </StatusPill>
-                    </td>
-                    <td>
-                      <StatusPill tone={r.status === 'passed' ? 'green' : r.status === 'failed' ? 'red' : r.status === 'running' ? 'blue' : 'amber'}>
-                        {r.status}
-                      </StatusPill>
-                    </td>
-                    <td>{r.started}</td>
                   </tr>
-                ))}
+                )}
               </tbody>
             </table>
           </div>
+
+          <footer className="validation-results-footer">
+            <span>Showing {filtered.length} of 124 results</span>
+            <div className="validation-pagination">
+              {[1, 2, 3].map((value) => (
+                <button
+                  key={value}
+                  type="button"
+                  className={`validation-page-button ${page === value ? 'is-active' : ''}`}
+                  onClick={() => setPage(value)}
+                >
+                  {value}
+                </button>
+              ))}
+              <span className="validation-page-gap">…</span>
+              <button type="button" className={`validation-page-button ${page === 13 ? 'is-active' : ''}`} onClick={() => setPage(13)}>
+                13
+              </button>
+            </div>
+          </footer>
         </article>
 
-        <aside className="home-card">
-          <header className="home-card-head">
-            <div>
-              <h3>{current.id}</h3>
-              <p>
-                <DetailsIcon /> {current.scenario}
-              </p>
+        <aside className="validation-results-sidebar">
+          <article className="validation-summary-card">
+            <header className="validation-sidebar-title">24H SUMMARY</header>
+            <div className="validation-summary-top">
+              <div>
+                <span className="validation-summary-label">Total Scans</span>
+                <strong className="validation-summary-value">1,248</strong>
+              </div>
+              <span className="validation-summary-icon" aria-hidden="true">
+                <span />
+                <span />
+                <span />
+              </span>
             </div>
-            <StatusPill tone={current.status === 'passed' ? 'green' : current.status === 'failed' ? 'red' : current.status === 'running' ? 'blue' : 'amber'}>
-              {current.status}
-            </StatusPill>
-          </header>
-          <dl className="meta-list">
-            <dt>Asset</dt>
-            <dd>{current.asset}</dd>
-            <dt>Owner</dt>
-            <dd>{current.owner}</dd>
-            <dt>Duration</dt>
-            <dd>{current.duration}</dd>
-            <dt>Severity</dt>
-            <dd>
-              <StatusPill tone={current.severity === 'critical' ? 'red' : current.severity === 'high' ? 'amber' : 'blue'}>{current.severity}</StatusPill>
-            </dd>
-          </dl>
-          <h4 className="mini-title">Exploit chain</h4>
-          <ol className="chain-list">
-            {[
-              'Recon · subdomain enumeration (passed)',
-              'Credential stuffing (passed)',
-              'Session pinning (passed)',
-              'Privilege escalation (running)',
-              'Data exfil attempt',
-              'Telemetry check',
-              'Cleanup & evidence',
-            ].map((step, idx) => {
-              const tone = idx < 3 ? 'done' : idx === 3 ? 'active' : 'pending'
-              return (
-                <li key={step} className={`chain-step is-${tone}`}>
-                  <span className="chain-dot" />
-                  <span>{step}</span>
-                </li>
-              )
-            })}
-          </ol>
-          <footer className="home-card-foot">
-            <button type="button" className="ghost-button" onClick={() => show('Re-run queued.')}>
-              Re-run
+            <div className="validation-summary-progress">
+              <div className="validation-summary-progress-head">
+                <span>Success Rate</span>
+                <strong>94.2%</strong>
+              </div>
+              <div className="validation-summary-track">
+                <span className="validation-summary-fill" />
+              </div>
+            </div>
+            <div className="validation-summary-breakdown">
+              <div>
+                <span className="is-bas">BAS</span>
+                <strong>842</strong>
+              </div>
+              <div>
+                <span className="is-pentest">PT</span>
+                <strong>120</strong>
+              </div>
+              <div>
+                <span className="is-compliance">CMP</span>
+                <strong>286</strong>
+              </div>
+            </div>
+          </article>
+
+          <article className="validation-failing-card">
+            <header className="validation-sidebar-card-head">
+              <span className="validation-sidebar-title is-dark">TOP FAILING CONTROLS</span>
+              <button type="button" className="validation-card-icon-button" onClick={() => show('Failing controls detail opened.')}>
+                <InfoIcon />
+              </button>
+            </header>
+            <div className="validation-failing-list">
+              {failingControls.map((control) => (
+                <div key={control.rank} className="validation-failing-item">
+                  <span className={`validation-failing-rank is-${control.tone}`}>{control.rank}</span>
+                  <div className="validation-failing-copy">
+                    <strong>{control.title}</strong>
+                    <span>{control.copy}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <button type="button" className="validation-wide-button" onClick={() => navigate('/validations/findings')}>
+              View All Issues
             </button>
-            <button type="button" className="primary-button" onClick={() => navigate('/validations/findings')}>
-              <span>View findings</span>
-              <ChevronRightIcon />
-            </button>
-          </footer>
+          </article>
+
+          <article className="validation-health-card">
+            <header className="validation-sidebar-title is-soft">System Health</header>
+            <div className="validation-health-legend">
+              <span className="validation-health-item">
+                <span className="validation-health-dot is-green" aria-hidden="true" />
+                Validators Up
+              </span>
+              <span className="validation-health-item">
+                <span className="validation-health-dot is-blue" aria-hidden="true" />
+                Scanning
+              </span>
+            </div>
+          </article>
         </aside>
       </section>
-    </PageShell>
+    </main>
   )
 }
 

@@ -1,4 +1,5 @@
-import { ChevronRightIcon, SparklesIcon } from '../lib/icons'
+import { ChevronRightIcon } from '../lib/icons'
+import { HayAiInlineText, HayAiLogo } from '../lib/hayAiBrand'
 import { useRouter } from '../lib/router'
 import { useToast } from '../lib/toast'
 import { breadcrumbFor } from '../data/nav'
@@ -17,13 +18,17 @@ export function Placeholder({ title, description }: Props) {
     <main className="placeholder-page">
       <section className="placeholder-hero">
         <div className="placeholder-eyebrow">
-          <SparklesIcon />
+          <HayAiLogo variant="light" size={14} alt="" />
           <span>Hay AI · {crumb.group ?? 'Workspace'}</span>
         </div>
         <h1>{title}</h1>
         <p>
           {description ??
-            "Hay AI is already reasoning over this surface — the interactive dashboard is queued for the next build pass. Every routing wire, token, and data model is production-ready."}
+            <HayAiInlineText
+              text="Hay AI is already reasoning over this surface — the interactive dashboard is queued for the next build pass. Every routing wire, token, and data model is production-ready."
+              variant="light"
+              size={15}
+            />}
         </p>
         <div className="placeholder-actions">
           <button
@@ -57,7 +62,7 @@ export function Placeholder({ title, description }: Props) {
           <article key={item.step} className="placeholder-card">
             <span className="placeholder-step">0{idx + 1}</span>
             <strong>{item.step}</strong>
-            <p>{item.copy}</p>
+            <p>{item.copy.includes('Hay AI') ? <HayAiInlineText text={item.copy} variant="light" size={14} /> : item.copy}</p>
           </article>
         ))}
       </section>

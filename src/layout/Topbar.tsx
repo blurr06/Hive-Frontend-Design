@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import accountAvatar from '../assets/account-avatar.png'
-import { BellIcon, ChevronDownIcon, SearchIcon, SparklesIcon } from '../lib/icons'
+import { BellIcon, ChevronDownIcon, SearchIcon } from '../lib/icons'
+import { HayAiLockup } from '../lib/hayAiBrand'
 import { useRouter } from '../lib/router'
 import { useToast } from '../lib/toast'
 import { homeItem, navGroups } from '../data/nav'
@@ -42,13 +43,14 @@ type Props = {
 }
 
 export function Topbar({ onOpenSidebar }: Props) {
-  const { navigate } = useRouter()
+  const { navigate, path } = useRouter()
   const { show } = useToast()
   const [query, setQuery] = useState('')
   const [assistOpen, setAssistOpen] = useState(false)
   const [notificationsOpen, setNotificationsOpen] = useState(false)
   const [accountOpen, setAccountOpen] = useState(false)
   const rootRef = useRef<HTMLElement>(null)
+  const isHome = path === '/' || path === ''
 
   const searchItems = useMemo<SearchItem[]>(() => {
     const items: SearchItem[] = [{ id: homeItem.id, label: homeItem.label, section: 'Main', path: homeItem.path }]
@@ -113,7 +115,7 @@ export function Topbar({ onOpenSidebar }: Props) {
   }
 
   return (
-    <header className="topbar" ref={rootRef}>
+    <header className={`topbar ${isHome ? 'is-home' : ''}`} ref={rootRef}>
       <button aria-label="Open sidebar" className="mobile-menu-button" onClick={onOpenSidebar} type="button">
         <span />
         <span />
@@ -121,12 +123,12 @@ export function Topbar({ onOpenSidebar }: Props) {
       </button>
 
       <div className="topbar-search-wrap">
-        <label className="topbar-search">
+        <label className={`topbar-search ${isHome ? 'is-home' : ''}`}>
           <SearchIcon />
           <input
             aria-label="Search"
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search workspace..."
+            placeholder="Search"
             value={query}
           />
         </label>
@@ -153,12 +155,13 @@ export function Topbar({ onOpenSidebar }: Props) {
             }}
             type="button"
           >
-            <SparklesIcon />
-            <span>Hay AI</span>
+            <HayAiLockup label="Hay AI" size={28} variant="light" className="assist-button-lockup" />
           </button>
           {assistOpen ? (
             <div className="menu-popover assist-menu">
-              <div className="menu-title">Hay AI</div>
+              <div className="menu-title menu-title-brand">
+                <HayAiLockup label="Hay AI" size={24} variant="light" />
+              </div>
               {assistPrompts.map((prompt) => (
                 <button key={prompt} className="menu-option menu-option-multiline" onClick={() => runAssist(prompt)} type="button">
                   {prompt}
@@ -180,7 +183,6 @@ export function Topbar({ onOpenSidebar }: Props) {
             type="button"
           >
             <BellIcon />
-            <span className="notification-dot" aria-hidden />
           </button>
           {notificationsOpen ? (
             <div className="menu-popover notification-menu">

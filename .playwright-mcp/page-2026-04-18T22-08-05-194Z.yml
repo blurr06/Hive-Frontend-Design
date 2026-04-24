@@ -1,0 +1,386 @@
+- generic [ref=e4]:
+  - complementary "Primary" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img "Hayrok mark" [ref=e9]
+        - generic [ref=e10]:
+          - generic [ref=e11]: Hayrok
+          - generic [ref=e12]: HIVE
+      - button "Workspace apps" [ref=e13] [cursor=pointer]:
+        - img [ref=e14]
+    - generic [ref=e19]:
+      - generic [ref=e20]: MAIN
+      - generic [ref=e21]:
+        - generic [ref=e22]: Portal Switcher
+        - generic [ref=e23]:
+          - button "User Portal" [ref=e24] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e30]: User Portal
+          - button "Admin Portal" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Admin Portal
+            - img [ref=e37]
+          - button "Auditor Portal" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - img [ref=e42]
+              - generic [ref=e46]: Auditor Portal
+            - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e51]: Current Organization
+        - button "OA ORG A" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: OA
+            - generic [ref=e55]: ORG A
+          - img [ref=e56]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Main
+        - button "Home" [ref=e60] [cursor=pointer]
+      - generic [ref=e61]:
+        - button "Exposure Posture" [expanded] [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: Exposure Posture
+          - img [ref=e64]
+        - generic [ref=e66]: Exposure Posture
+        - generic [ref=e67]:
+          - button "Exposure Posture Summary" [ref=e68] [cursor=pointer]
+          - button "Active Validation Summary" [ref=e69] [cursor=pointer]
+          - button "Risk Decision Summary" [ref=e70] [cursor=pointer]
+          - button "Compliance Readiness Snapshot" [ref=e71] [cursor=pointer]
+          - button "Supply Chain Governance" [ref=e72] [cursor=pointer]
+          - button "Global SBOM Summary" [ref=e73] [cursor=pointer]
+      - generic [ref=e74]:
+        - button "Validations" [expanded] [ref=e75] [cursor=pointer]:
+          - generic [ref=e76]: Validations
+          - img [ref=e77]
+        - generic [ref=e79]: Monitor (Genesis)
+        - generic [ref=e80]:
+          - button "Validation Runs" [ref=e81] [cursor=pointer]
+          - button "Scheduled" [ref=e82] [cursor=pointer]
+          - button "Validated Findings" [ref=e83] [cursor=pointer]
+          - button "Blocked / Waiting (Policy)" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - button "Detect (Codefabrics)" [expanded] [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]: Detect (Codefabrics)
+          - img [ref=e88]
+        - generic [ref=e90]: Codefabrics
+        - generic [ref=e91]:
+          - button "Application & Supply Chain" [ref=e92] [cursor=pointer]
+          - button "All Signals" [ref=e93] [cursor=pointer]
+          - button "Asset Coverage" [ref=e94] [cursor=pointer]
+          - button "Discovery Runs" [ref=e95] [cursor=pointer]
+          - button "Integrations" [ref=e96] [cursor=pointer]
+          - button "BYOS · Ingest History" [ref=e97] [cursor=pointer]
+          - button "Asset Inventory" [ref=e98] [cursor=pointer]
+      - generic [ref=e99]:
+        - button "Monitor (Genesis)" [ref=e100] [cursor=pointer]:
+          - generic [ref=e101]: Monitor (Genesis)
+          - img [ref=e102]
+        - generic [ref=e104]: Genesis
+      - generic [ref=e105]:
+        - button "Decide" [ref=e106] [cursor=pointer]:
+          - generic [ref=e107]: Decide
+          - img [ref=e108]
+        - generic [ref=e110]: Decisions
+      - generic [ref=e111]:
+        - button "Codefabrics" [ref=e112] [cursor=pointer]:
+          - generic [ref=e113]: Codefabrics
+          - img [ref=e114]
+        - generic [ref=e116]: Governance
+      - generic [ref=e117]:
+        - button "Report" [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]: Report
+          - img [ref=e120]
+        - generic [ref=e122]: Exports
+      - button "Account" [ref=e124] [cursor=pointer]:
+        - generic [ref=e125]: Account
+        - img [ref=e126]
+      - button "Notifications" [ref=e129] [cursor=pointer]:
+        - generic [ref=e130]: Notifications
+        - img [ref=e131]
+      - generic [ref=e133]:
+        - generic [ref=e134]: Logout
+        - button "Log out" [ref=e135] [cursor=pointer]:
+          - img [ref=e136]
+          - generic [ref=e138]: Log out
+      - button "Explore" [ref=e139] [cursor=pointer]:
+        - generic [ref=e140]: Explore
+        - img [ref=e141]
+  - generic [ref=e143]:
+    - banner [ref=e144]:
+      - generic [ref=e146]:
+        - img [ref=e147]
+        - textbox "Search" [ref=e150]:
+          - /placeholder: Search workspace...
+      - generic [ref=e151]:
+        - button "Hay AI" [ref=e153] [cursor=pointer]:
+          - img [ref=e154]
+          - generic [ref=e158]: Hay AI
+        - button "Notifications" [ref=e160] [cursor=pointer]:
+          - img [ref=e161]
+        - button "Account avatar Hayrok Inc." [ref=e166] [cursor=pointer]:
+          - generic [ref=e167]:
+            - img "Account avatar" [ref=e168]
+            - generic [ref=e169]: Hayrok Inc.
+          - img [ref=e170]
+    - generic [ref=e173]:
+      - button "Home" [ref=e174] [cursor=pointer]:
+        - img [ref=e175]
+      - img [ref=e177]
+      - generic [ref=e179]: Home
+    - main [ref=e180]:
+      - generic [ref=e181]:
+        - generic [ref=e182]:
+          - generic [ref=e183]: HIVE
+          - heading "Security Validation Platform" [level=1] [ref=e184]
+        - generic [ref=e185]:
+          - button "Export" [ref=e186] [cursor=pointer]:
+            - img [ref=e187]
+            - generic [ref=e190]: Export
+          - button "Run a Scan" [ref=e192] [cursor=pointer]:
+            - img [ref=e193]
+            - generic [ref=e196]: Run a Scan
+      - generic [ref=e197]:
+        - generic [ref=e198]:
+          - generic [ref=e199]: Control Engine
+          - generic [ref=e202]: Active
+          - generic [ref=e203]: RUNNING
+        - generic [ref=e204]:
+          - generic [ref=e205]: Detection Sync
+          - generic [ref=e208]: Active
+          - generic [ref=e209]: CONNECTED
+        - generic [ref=e210]:
+          - generic [ref=e211]: Path Analyzer
+          - generic [ref=e214]: Validating
+          - generic [ref=e215]: PROCESSING
+        - generic [ref=e216]:
+          - generic [ref=e217]: Hay Assist
+          - generic [ref=e220]: Online
+          - generic [ref=e221]: LISTENING
+      - generic [ref=e222]:
+        - article [ref=e223]:
+          - generic [ref=e224]:
+            - generic [ref=e225]:
+              - img [ref=e227]
+              - generic [ref=e230]:
+                - strong [ref=e231]: Are we exposed?
+                - paragraph [ref=e232]: Yes. 14 net-new risk vectors detected. Public VPN Hub is currently unpatched.
+            - generic [ref=e233]:
+              - img [ref=e235]
+              - generic [ref=e238]:
+                - strong [ref=e239]: Do our defenses work?
+                - paragraph [ref=e240]: Partially. Control validation at 98%, but EDR drift detected in EMEA.
+            - generic [ref=e241]:
+              - img [ref=e243]
+              - generic [ref=e246]:
+                - strong [ref=e247]: Are attackers able to exploit us?
+                - paragraph [ref=e248]: Likely. 3 critical attack paths confirmed to sensitive DB clusters.
+            - generic [ref=e249]:
+              - img [ref=e251]
+              - generic [ref=e253]:
+                - strong [ref=e254]: Where should we focus first?
+                - paragraph [ref=e255]: Remediate 'shop.example.com' attack path and isolate vulnerable DB Cluster.
+        - generic [ref=e256]:
+          - article [ref=e257]:
+            - generic [ref=e258]: Org Risk Score
+            - generic [ref=e259]: "742"
+            - generic [ref=e260]:
+              - img [ref=e261]
+              - generic [ref=e263]: "-12% Improved"
+          - article [ref=e264]:
+            - generic [ref=e265]: Critical Paths
+            - generic [ref=e266]: "03"
+            - generic [ref=e267]:
+              - img [ref=e268]
+              - generic [ref=e270]: Active Threat
+      - generic [ref=e271]:
+        - article [ref=e272]:
+          - generic [ref=e274]: TREND ANALYTICS
+          - generic [ref=e275]:
+            - generic [ref=e277]:
+              - generic [ref=e278]: Exposure (Exploitable Vulnerabilities)
+              - generic [ref=e279]: ↓ 15%
+            - generic [ref=e283]:
+              - generic [ref=e284]: Control Effectiveness (% Blocked)
+              - generic [ref=e285]: ↑ 8%
+            - generic [ref=e289]:
+              - generic [ref=e290]: Detection Coverage (% Detected)
+              - generic [ref=e291]: ↑ 4%
+          - generic [ref=e294]:
+            - generic [ref=e295]: CISO Insight
+            - paragraph [ref=e296]: "\"Exposure is trending down while control strength grows. However, detection gaps are widening— visibility is currently our weakest link.\""
+        - article [ref=e297]:
+          - generic [ref=e299]: ASSET RISK DISTRIBUTION
+          - generic [ref=e300]:
+            - generic [ref=e301]:
+              - generic [ref=e302]:
+                - img [ref=e304]
+                - generic [ref=e307]: API Services
+              - generic [ref=e308]: CRITICAL
+            - generic [ref=e309]:
+              - generic [ref=e310]:
+                - img [ref=e312]
+                - generic [ref=e317]: Web Applications
+              - generic [ref=e318]: HIGH
+            - generic [ref=e319]:
+              - generic [ref=e320]:
+                - img [ref=e322]
+                - generic [ref=e325]: Cloud Infrastructure
+              - generic [ref=e326]: MEDIUM
+            - generic [ref=e327]:
+              - generic [ref=e328]:
+                - img [ref=e330]
+                - generic [ref=e333]: AI/ML Models
+              - generic [ref=e334]: LOW
+        - article [ref=e335]:
+          - generic [ref=e337]: COVERAGE METRICS
+          - generic [ref=e338]:
+            - generic [ref=e339]:
+              - generic [ref=e340]: 78%
+              - generic [ref=e341]: VALIDATION COVERED
+            - generic [ref=e342]:
+              - generic [ref=e343]: 22%
+              - generic [ref=e344]: UNVALIDATION ASSETS
+          - generic [ref=e345]:
+            - generic [ref=e346]:
+              - generic [ref=e347]: WAF
+              - generic [ref=e348]: CONNECTED
+            - generic [ref=e349]:
+              - generic [ref=e350]: SIEM
+              - generic [ref=e351]: PARTIAL
+            - generic [ref=e352]:
+              - generic [ref=e353]: EDR
+              - generic [ref=e354]: CONNECTED
+            - generic [ref=e355]:
+              - generic [ref=e356]: Cloud Logs
+              - generic [ref=e357]: CONNECTED
+      - generic [ref=e358]:
+        - generic [ref=e359]:
+          - generic [ref=e360]:
+            - img [ref=e361]
+            - generic [ref=e366]: Active Strategic Attack Path
+          - generic [ref=e367]:
+            - generic [ref=e368]:
+              - generic [ref=e369]: Path Status
+              - generic [ref=e370]: CONFIRMED
+            - generic [ref=e371]:
+              - generic [ref=e372]: Risk Level
+              - generic [ref=e373]: CRITICAL
+            - generic [ref=e374]:
+              - generic [ref=e375]: Total Steps
+              - generic [ref=e376]: 5 STAGES
+        - generic [ref=e377]:
+          - generic [ref=e378]:
+            - generic [ref=e379]:
+              - img [ref=e381]
+              - generic [ref=e384]: Internet
+            - img [ref=e386]
+          - generic [ref=e388]:
+            - generic [ref=e389]:
+              - img [ref=e391]
+              - generic [ref=e396]: shop.example.com
+            - img [ref=e398]
+          - generic [ref=e400]:
+            - generic [ref=e401]:
+              - img [ref=e403]
+              - generic [ref=e406]: payments-api
+            - img [ref=e408]
+          - generic [ref=e410]:
+            - generic [ref=e411]:
+              - img [ref=e413]
+              - generic [ref=e416]: IAM Role
+            - img [ref=e418]
+          - generic [ref=e421]:
+            - img [ref=e423]
+            - generic [ref=e426]: Payments Database
+      - generic [ref=e427]:
+        - article [ref=e428]:
+          - generic [ref=e430]: TOP RISKY ASSETS
+          - generic [ref=e431]:
+            - generic [ref=e432]:
+              - generic [ref=e433]: Asset
+              - generic [ref=e434]: Environment
+              - generic [ref=e435]: Risk Score Drivers
+            - generic [ref=e436]:
+              - generic [ref=e437]: payments-api
+              - generic [ref=e438]:
+                - text: Production (AWS)
+                - emphasis [ref=e439]: "942"
+              - generic [ref=e440]: SQLi, Over-privileged IAM
+            - generic [ref=e441]:
+              - generic [ref=e442]: vpn-edge-01
+              - generic [ref=e443]:
+                - text: External Gateway
+                - emphasis [ref=e444]: "815"
+              - generic [ref=e445]: Outdated OS, Exploit avail.
+            - generic [ref=e446]:
+              - generic [ref=e447]: customer-db-clust
+              - generic [ref=e448]:
+                - text: Internal Data
+                - emphasis [ref=e449]: "780"
+              - generic [ref=e450]: Public Exposure, Drift
+        - generic [ref=e451]:
+          - generic [ref=e452]: COVERAGE METRICS
+          - generic [ref=e453]:
+            - article [ref=e454]:
+              - generic [ref=e455]:
+                - strong [ref=e456]: SQL INJECTION — PAYMENTS-API
+                - button "VIEW DETAILS" [ref=e457] [cursor=pointer]
+              - paragraph [ref=e458]: "Impact: Full Database Compromise"
+              - generic [ref=e459]:
+                - generic [ref=e460]:
+                  - generic [ref=e461]: ●
+                  - text: Exploitable
+                - generic [ref=e462]:
+                  - generic [ref=e463]: ✗
+                  - text: Control Failed
+                - generic [ref=e464]:
+                  - generic [ref=e465]: ◎
+                  - text: Detection Missing
+            - article [ref=e466]:
+              - generic [ref=e467]:
+                - strong [ref=e468]: CREDENTIAL LEAK — DEV VPC
+                - button "VIEW DETAILS" [ref=e469] [cursor=pointer]
+              - paragraph [ref=e470]: "Impact: Lateral Movement to Prod"
+              - generic [ref=e471]:
+                - generic [ref=e472]:
+                  - generic [ref=e473]: ●
+                  - text: Exploitable
+                - generic [ref=e474]:
+                  - generic [ref=e475]: ✓
+                  - text: Control Active
+                - generic [ref=e476]:
+                  - generic [ref=e477]: ◎
+                  - text: Detection Missing
+      - generic [ref=e478]:
+        - generic [ref=e479]:
+          - heading "Orchestrate Remediation with Hay Assist AI" [level=2] [ref=e480]
+          - paragraph [ref=e481]: Our AI models have synthesized the current risk landscape into priority remediation paths. Each path includes pre-validated automation scripts for immediate deployment.
+          - generic [ref=e482]:
+            - button "EXPLORE PATH A" [ref=e483] [cursor=pointer]
+            - button "VIEW LOGIC MODEL" [ref=e484] [cursor=pointer]
+        - generic [ref=e485]:
+          - 'button "AUTOMATION READY CVE-2023-4521 Hotpatch Impact: 142 Assets" [ref=e486] [cursor=pointer]':
+            - generic [ref=e487]:
+              - img [ref=e489]
+              - generic [ref=e491]: AUTOMATION READY
+            - generic [ref=e492]: CVE-2023-4521 Hotpatch
+            - generic [ref=e493]: "Impact: 142 Assets"
+          - 'button "POLICY DRIFT Re-align S3 Buckets Impact: 12 Buckets" [ref=e494] [cursor=pointer]':
+            - generic [ref=e495]:
+              - img [ref=e497]
+              - generic [ref=e499]: POLICY DRIFT
+            - generic [ref=e500]: Re-align S3 Buckets
+            - generic [ref=e501]: "Impact: 12 Buckets"
+          - 'button "IAM VALIDATION Revoke Shadow Admins Impact: 4 Identity Roots" [ref=e502] [cursor=pointer]':
+            - generic [ref=e503]:
+              - img [ref=e505]
+              - generic [ref=e508]: IAM VALIDATION
+            - generic [ref=e509]: Revoke Shadow Admins
+            - generic [ref=e510]: "Impact: 4 Identity Roots"
+          - 'button "SEGMENT REPAIR Isolate Dev VPC Impact: Risk Score -40" [ref=e511] [cursor=pointer]':
+            - generic [ref=e512]:
+              - img [ref=e514]
+              - generic [ref=e516]: SEGMENT REPAIR
+            - generic [ref=e517]: Isolate Dev VPC
+            - generic [ref=e518]: "Impact: Risk Score -40"

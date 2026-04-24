@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { PageShell } from '../layout/PageShell'
 import { useRouter } from '../lib/router'
 import { useToast } from '../lib/toast'
+import { HayAiInlineText, isHayAiLabel } from '../lib/hayAiBrand'
 import { ActionButton, StatusPill } from './primitives'
 import { BellIcon, CheckIcon, ChevronRightIcon, EmailIcon, LockIcon, SaveIcon, ShieldCheckIcon } from '../lib/icons'
 
@@ -151,7 +152,7 @@ export function Profile() {
             {preferenceRows.map((p) => (
               <li key={p.id}>
                 <div>
-                  <strong>{p.label}</strong>
+                  <strong>{isHayAiLabel(p.label) ? <HayAiInlineText text={p.label} variant="light" size={14} /> : p.label}</strong>
                   <span>{p.description}</span>
                 </div>
                 <div className="preference-meta">
@@ -226,7 +227,7 @@ export function Notifications() {
             </span>
             <div className="notif-main">
               <div className="notif-head">
-                <strong>{n.title}</strong>
+                <strong>{isHayAiLabel(n.title) ? <HayAiInlineText text={n.title} variant="light" size={14} /> : n.title}</strong>
                 {!n.read ? <span className="notif-unread">new</span> : null}
               </div>
               <p>{n.body}</p>

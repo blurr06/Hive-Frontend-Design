@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { PageShell } from '../layout/PageShell'
+import { HayAiInlineText, HayAiLogo } from '../lib/hayAiBrand'
 import { useToast } from '../lib/toast'
 import { ActionButton, KPI, SearchControl, StatusPill, Tabs } from './primitives'
 import { CheckIcon, ChevronRightIcon, ExportIcon, FilterIcon, PlusIcon, SparklesIcon, WarningIcon, WorkflowIcon } from '../lib/icons'
@@ -38,8 +39,8 @@ export function RiskDecisions() {
           <ActionButton icon={<FilterIcon />} onClick={() => show('Decision filters opened.')}>
             Filters
           </ActionButton>
-          <ActionButton tone="primary" icon={<SparklesIcon />} onClick={() => show('Hay AI drafted recommendations.')}>
-            Draft with Hay
+          <ActionButton tone="primary" icon={<HayAiLogo variant="light" size={16} alt="" />} onClick={() => show('Hay AI drafted recommendations.')}>
+            Draft with Hay AI
           </ActionButton>
         </>
       }
@@ -325,7 +326,7 @@ export function HayAI() {
     <PageShell
       title="Hay AI"
       description="Your co-pilot for risk decisions — grounded in your posture, your scenarios, and your policies."
-      actions={<ActionButton icon={<SparklesIcon />} onClick={() => show('New thread started.')}>New thread</ActionButton>}
+      actions={<ActionButton icon={<HayAiLogo variant="light" size={16} alt="" />} onClick={() => show('New thread started.')}>New thread</ActionButton>}
     >
       <section className="assist-layout">
         <article className="home-card assist-thread-card">
@@ -339,7 +340,7 @@ export function HayAI() {
             {thread.map((msg, i) => (
               <li key={i} className={`assist-message is-${msg.role}`}>
                 <div className="assist-message-meta">
-                  <strong>{msg.role === 'assist' ? 'Hay AI' : 'You'}</strong>
+                  <strong>{msg.role === 'assist' ? <HayAiInlineText text="Hay AI" variant="light" size={13} /> : 'You'}</strong>
                   <span>{msg.when}</span>
                 </div>
                 <p>{msg.body}</p>

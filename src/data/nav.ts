@@ -122,6 +122,18 @@ export function breadcrumbFor(path: string): { group?: string; item?: string; tr
       trail: ['Detect', 'Exposure Signals', 'Application and Supply Chain', 'Results'],
     }
   }
+  if (path === '/detect/coverage') {
+    return { group: 'Detect', item: 'Asset Coverage', trail: ['Detect', 'Exposure Signals', 'Asset Coverage'] }
+  }
+  if (path === '/detect/discovery') {
+    return { group: 'Detect', item: 'Discovery Runs', trail: ['Detect', 'Discovery Runs', 'Discovery Runs'] }
+  }
+  if (path === '/detect/integrations') {
+    return { group: 'Detect', item: 'Integrations', trail: ['Detect', 'Exposure Signals', 'Integrations'] }
+  }
+  if (path === '/detect/byos') {
+    return { group: 'Detect', item: 'Ingest History', trail: ['Detect', 'Exposure Signals', 'Ingest History'] }
+  }
   for (const group of navGroups) {
     const match = group.items.find((i) => i.path === path)
     if (match) return { group: group.title, item: match.label }
